@@ -7,11 +7,16 @@
     "lint": "markdownlint \"**/*.md\" --config .markdownlint.json --ignore node_modules --ignore legacy",
     "validate": "python tools/validate_corpus.py --root .",
     "export:tsv": "python tools/export_tsv.py --root .",
+    "export:json": "python tools/export_json.py --root .",
+    "site:dev": "npm run export:json && vitepress dev app",
+    "site:build": "npm run export:json && vitepress build app",
+    "site:preview": "vitepress preview app",
     "check:tsv": "python tools/check_tsv_drift.py --root .",
     "dedupe:check": "python tools/find_duplicates.py .",
     "gates": "python tools/validate_corpus.py --root . && python tools/find_duplicates.py . && python tools/check_tsv_drift.py --root ."
   },
   "devDependencies": {
-    "markdownlint-cli": "^0.49.1"
+    "markdownlint-cli": "^0.49.1",
+    "vitepress": "^1.6.4"
   }
 }

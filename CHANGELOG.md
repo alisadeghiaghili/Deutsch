@@ -8,6 +8,9 @@ Versioning follows SemVer as in `POLICY.md`.
 
 ### Added
 
+- Practice platform (MVP): `app/` VitePress site with vocabulary drills (article, plural) and verb drills (Präteritum, Perfekt) generated from the corpus tables; progress kept in `localStorage`; Anki-ready TSV export (practiced or missed-only) with deck/tag file headers
+- `tools/export_json.py` — corpus Markdown → JSON decks for the practice platform (reuses `export_tsv.py` parsers)
+- `pages.yml` workflow — builds the platform and deploys it to GitHub Pages
 - Community & contribution docs: `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `SECURITY.md`, `SUPPORT.md`
 - Pull-request template and issue templates (content correction, tool/CI issue, feature request)
 - README links to the new community docs
