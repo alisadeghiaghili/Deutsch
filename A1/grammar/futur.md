@@ -10,7 +10,7 @@
 **Futur I** is formed with: **werden** (conjugated) + **Infinitiv** (at end)
 
 | Pronoun | werden | + Infinitiv |
-|---------|--------|-------------|
+| --------- | -------- | ------------- |
 | ich | **werde** | ... kommen |
 | du | **wirst** | ... kommen |
 | er/sie/es | **wird** | ... kommen |
@@ -21,7 +21,7 @@
 ## Examples
 
 | German | English | Persian |
-|--------|---------|---------|
+| -------- | --------- | --------- |
 | Ich **werde** morgen **kommen**. | I will come tomorrow. | فردا خواهم آمد. |
 | Er **wird** Arzt **werden**. | He will become a doctor. | او پزشک خواهد شد. |
 | Wir **werden** nach Berlin **fahren**. | We will travel to Berlin. | به برلین خواهیم رفت. |
@@ -31,12 +31,15 @@
 ## Usage
 
 ### 1. Future Plans/Intentions
+
 - Ich **werde** nächstes Jahr Deutsch lernen. (سال بعد آلمانی یاد خواهم گرفت.)
 
 ### 2. Predictions
+
 - Es **wird** morgen regnen. (فردا باران خواهد بارید.)
 
 ### 3. Assumptions
+
 - Er **wird** wohl zu Hause sein. (احتمالاً خانه خواهد بود.)
 
 ## Futur I vs. Present (Präsens)
@@ -44,7 +47,7 @@
 In German, the **present tense** is often used for future meanings:
 
 | Futur I (formal future) | Present (common future) |
-|------------------------|------------------------|
+| ------------------------ | ------------------------ |
 | Ich **werde** morgen **kommen**. | Ich **komme** morgen. |
 | Er **wird** arbeiten. | Er **arbeitet** morgen. |
 
@@ -53,7 +56,7 @@ In German, the **present tense** is often used for future meanings:
 ## Futur I with "werden" + Infinitiv
 
 | German | English | Persian |
-|--------|---------|---------|
+| -------- | --------- | --------- |
 | Ich **werde** dir **helfen**. | I will help you. | به تو کمک خواهم کرد. |
 | Er **wird** das Buch **lesen**. | He will read the book. | او کتاب را خواهد خواند. |
 | Wir **werden** zusammen **essen**. | We will eat together. | با هم غذا خواهیم خورد. |
@@ -67,7 +70,7 @@ In German, the **present tense** is often used for future meanings:
 **آینده ساده** با: **werden** (صرف شده) + **مصدر** (در انتها) ساخته می‌شود.
 
 | ضمیر | werden | + مصدر |
-|------|--------|--------|
+| ------ | -------- | -------- |
 | ich | **werde** | ... kommen |
 | du | **wirst** | ... kommen |
 | er/sie/es | **wird** | ... kommen |
@@ -78,7 +81,7 @@ In German, the **present tense** is often used for future meanings:
 ## مثال‌ها
 
 | آلمانی | انگلیسی | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | Ich **werde** morgen **kommen**. | I will come tomorrow. | فردا خواهم آمد. |
 | Er **wird** Arzt **werden**. | He will become a doctor. | او پزشک خواهد شد. |
 | Wir **werden** nach Berlin **fahren**. | We will travel to Berlin. | به برلین خواهیم رفت. |
@@ -87,12 +90,15 @@ In German, the **present tense** is often used for future meanings:
 ## کاربرد
 
 ### ۱. برنامه‌ها/نیت‌های آینده
+
 - Ich **werde** nächstes Jahr Deutsch lernen. (سال بعد آلمانی یاد خواهم گرفت.)
 
 ### ۲. پیش‌بینی‌ها
+
 - Es **wird** morgen regnen. (فردا باران خواهد بارید.)
 
 ### ۳. فرضیات
+
 - Er **wird** wohl zu Hause sein. (احتمالاً خانه خواهد بود.)
 
 ## آینده در مقابل حال
@@ -100,7 +106,7 @@ In German, the **present tense** is often used for future meanings:
 در آلمانی، اغلب از **زمان حال** برای معنای آینده استفاده می‌شود:
 
 | آینده (رسمی) | حال (رایج) |
-|-------------|-----------|
+| ------------- | ----------- |
 | Ich **werde** morgen **kommen**. | Ich **komme** morgen. |
 
 **قانون:** از زمان حال با کلمات زمانی (morgen, nächste Woche و غیره) برای آینده غیررسمی استفاده کنید.

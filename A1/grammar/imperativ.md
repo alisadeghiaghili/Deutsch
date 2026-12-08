@@ -14,7 +14,7 @@ The **Imperativ** is used for commands, requests, and instructions. German has t
 ### du-Form (informal singular)
 
 | Rule | Example |
-|------|---------|
+| ------ | --------- |
 | Stem + **-e** (optional) | komm**e** / komm |
 | Stem + **-st** → remove -st | du gehst → **geh** |
 | Stem vowel change (a→ä, e→i, o→ö) | du fährst → **fähr** |
@@ -22,21 +22,21 @@ The **Imperativ** is used for commands, requests, and instructions. German has t
 ### ihr-Form (informal plural)
 
 | Rule | Example |
-|------|---------|
+| ------ | --------- |
 | Stem + **-t** | komm**t** |
 | Same as present tense | **geht**, **sprecht** |
 
 ### Sie-Form (formal)
 
 | Rule | Example |
-|------|---------|
+| ------ | --------- |
 | Infinitiv + **Sie** | komm**en Sie** |
 | Always formal | **Sprechen Sie Deutsch?** |
 
 ## Examples
 
 | German | Who | English | Persian |
-|--------|-----|---------|---------|
+| -------- | ----- | --------- | --------- |
 | **Komm** (here)! | du | Come here! | بیا اینجا! |
 | **Kommen Sie** (here)! | Sie | Come here! (formal) | بفرمایید اینجا! |
 | **Kommt** (here)! | ihr | Come here! (pl.) | بیایید اینجا! |
@@ -49,12 +49,12 @@ The **Imperativ** is used for commands, requests, and instructions. German has t
 ### du-Form
 
 | German | English | Persian |
-|--------|---------|---------|
+| -------- | --------- | --------- |
 | **Komm**! | Come! | بیا! |
 | **Geh**! | Go! | برو! |
 | **Sitz**! | Sit! | بنشین! |
 | **Steh**! | Stand! | بایست! |
-| **Hör** (auf)! | Stop! (Listen!) | گوش بده!/停下! |
+| **Hör** (auf)! | Stop! (Listen!) | گوش بده! |
 | **Lies**! | Read! | بخوان! |
 | **Schreib**! | Write! | بنویس! |
 | **Sprich**! | Speak! | صحبت کن! |
@@ -71,7 +71,7 @@ The **Imperativ** is used for commands, requests, and instructions. German has t
 ### Sie-Form (formal)
 
 | German | English | Persian |
-|--------|---------|---------|
+| -------- | --------- | --------- |
 | **Kommen Sie**! | Come! (formal) | بفرمایید بیایید! |
 | **Sprechen Sie**! | Speak! (formal) | لطفاً صحبت کنید! |
 | **Warten Sie**! | Wait! (formal) | لطفاً صبر کنید! |
@@ -82,7 +82,7 @@ The **Imperativ** is used for commands, requests, and instructions. German has t
 ### ihr-Form
 
 | German | English | Persian |
-|--------|---------|---------|
+| -------- | --------- | --------- |
 | **Kommt**! | Come! (pl.) | بیایید! |
 | **Geht**! | Go! (pl.) | بروید! |
 | **Sprecht**! | Speak! (pl.) | صحبت کنید! |
@@ -91,7 +91,7 @@ The **Imperativ** is used for commands, requests, and instructions. German has t
 ## Negative Imperative
 
 | Form | German | English | Persian |
-|------|--------|---------|---------|
+| ------ | -------- | --------- | --------- |
 | du | **Geh nicht**! | Don't go! | نرو! |
 | du | **Rauch nicht**! | Don't smoke! | سیگار نکش! |
 | du | **Vergiss es nicht**! | Don't forget it! | فراموشش نکن! |
@@ -103,7 +103,7 @@ The **Imperativ** is used for commands, requests, and instructions. German has t
 You can add **bitte** at the beginning or end:
 
 | German | English | Persian |
-|--------|---------|---------|
+| -------- | --------- | --------- |
 | **Komm bitte** (her)! | Please come here! | لطفاً بیا اینجا! |
 | **Bitte komm** (her)! | Please come here! | لطفاً بیا اینجا! |
 | **Kommen Sie bitte** (her)! | Please come here! (formal) | لطفاً بفرمایید اینجا! |
@@ -121,7 +121,7 @@ You can add **bitte** at the beginning or end:
 ### فرم du (غیررسمی مفرد)
 
 | قانون | مثال |
-|--------|------|
+| -------- | ------ |
 | ریشه + **-e** (اختیاری) | komm**e** / komm |
 | ریشه + **-st** → حذف -st | du gehst → **geh** |
 | تغییر مصوت ریشه (a→ä, e→i, o→ö) | du fährst → **fähr** |
@@ -129,21 +129,21 @@ You can add **bitte** at the beginning or end:
 ### فرم ihr (غیررسمی جمع)
 
 | قانون | مثال |
-|--------|------|
+| -------- | ------ |
 | ریشه + **-t** | komm**t** |
 | مانند زمان حال | **geht**, **sprecht** |
 
 ### فرم Sie (رسمی)
 
 | قانون | مثال |
-|--------|------|
+| -------- | ------ |
 | مصدر + **Sie** | komm**en Sie** |
 | همیشه رسمی | **Sprechen Sie Deutsch?** |
 
 ## مثال‌ها
 
 | آلمانی | چه کسی | انگلیسی | فارسی |
-|--------|--------|---------|-------|
+| -------- | -------- | --------- | ------- |
 | **Komm** (her)! | du | Come here! | بیا اینجا! |
 | **Kommen Sie** (her)! | Sie | Come here! (formal) | بفرمایید اینجا! |
 | **Kommt** (her)! | ihr | Come here! (pl.) | بیایید اینجا! |
@@ -159,7 +159,7 @@ You can add **bitte** at the beginning or end:
 ## امر منفی
 
 | فرم | آلمانی | انگلیسی | فارسی |
-|-----|--------|---------|-------|
+| ----- | -------- | --------- | ------- |
 | du | **Geh nicht**! | Don't go! | نرو! |
 | du | **Rauch nicht**! | Don't smoke! | سیگار نکش! |
 | Sie | **Gehen Sie nicht**! | Don't go! (formal) | نروید لطفاً! |
@@ -170,7 +170,7 @@ You can add **bitte** at the beginning or end:
 می‌توانید **bitte** را در ابتدا یا انتهای جمله اضافه کنید:
 
 | آلمانی | انگلیسی | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | **Komm bitte** (her)! | Please come here! | لطفاً بیا اینجا! |
 | **Bitte komm** (her)! | Please come here! | لطفاً بیا اینجا! |
 | **Kommen Sie bitte** (her)! | Please come here! (formal) | لطفاً بفرمایید اینجا! |

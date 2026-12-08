@@ -8,11 +8,11 @@ Listen and answer **twice** before opening this file.
 ---
 
 ## Answers / پاسخ‌ها
+
 1. **Wann wurde das Projekt gestartet?** → 2023
 2. **Wie viele Schulen nehmen teil?** → 45
 3. **Wie groß ist das Budget?** → 2 Millionen Euro
 4. **Worin liegt der Schwerpunkt?** → Digitale Lernmethoden
-
 
 ## Diktat model sentences
 

@@ -21,7 +21,7 @@ The relative pronoun must match the noun in **gender** (der/die/das) and **numbe
 ### Relative Pronouns Table / جدول ضمایر موصولی
 
 | Case | Masculine (der) | Feminine (die) | Neuter (das) | Plural (die) | فارسی |
-|------|-----------------|----------------|--------------|--------------|-------|
+| ------ | ----------------- | ---------------- | -------------- | -------------- | ------- |
 | Nominativ | der | die | das | die | فاعلی |
 | Akkusativ | den | die | das | die | مفعولی |
 | Dativ | dem | der | dem | denen | مفعول به |
@@ -38,7 +38,7 @@ When the relative pronoun is the **subject** of the relative clause.
 ### Examples / مثال‌ها:
 
 | German | English | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | Der Mann, **der** dort steht, ist mein Vater. | The man **who** is standing there is my father. | مردی **که** آنجا ایستاده پدر من است. |
 | Die Frau, **die** kommt, ist meine Lehrerin. | The woman **who** is coming is my teacher. | زنی **که** می‌آید معلم من است. |
 | Das Kind, **das** spielt, ist sehr glücklich. | The child **who** is playing is very happy. | کودکی **که** بازی می‌کند خیلی خوشحال است. |
@@ -55,7 +55,7 @@ When the relative pronoun is the **object** of the relative clause.
 ### Examples / مثال‌ها:
 
 | German | English | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | Der Mann, **den** ich sehe, ist mein Bruder. | The man **whom** I see is my brother. | مردی **که** من می‌بینم برادر من است. |
 | Die Frau, **die** ich kenne, ist nett. | The woman **whom** I know is nice. | زنی **که** من می‌شناسم مهربان است. |
 | Das Buch, **das** ich lese, ist interessant. | The book **that** I'm reading is interesting. | کتابی **که** من می‌خوانم جالب است. |
@@ -72,7 +72,7 @@ When the relative pronoun is the **indirect object** (receiving the action).
 ### Examples / مثال‌ها:
 
 | German | English | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | Der Mann, **dem** ich das Buch gegeben habe, ist mein Lehrer. | The man **to whom** I gave the book is my teacher. | مردی **که** من کتاب را به او دادم معلم من است. |
 | Die Frau, **der** ich geholfen habe, ist nett. | The woman **to whom** I helped is nice. | زنی **که** به او کمک کردم مهربان است. |
 | Das Kind, **dem** ich geschenkt habe, ist glücklich. | The child **to whom** I gave a gift is happy. | کودکی **که** به او هدیه دادم خوشحال است. |
@@ -89,7 +89,7 @@ When the relative pronoun shows **possession**.
 ### Examples / مثال‌ها:
 
 | German | English | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | Der Mann, **dessen** Auto kaputt ist, ist mein Nachbar. | The man **whose** car is broken is my neighbor. | مردی **که** ماشینش خراب است همسایه من است. |
 | Die Frau, **deren** Kind krank ist, ist besorgt. | The woman **whose** child is sick is worried. | زنی **که** فرزندش مریض است نگران است. |
 | Das Kind, **dessen** Vater Arzt ist, spielt dort. | The child **whose** father is a doctor is playing there. | کودکی **که** پدرش پزشک است آنجا بازی می‌کند. |
@@ -105,7 +105,7 @@ When a relative clause starts with a preposition, the preposition comes **before
 ### Examples / مثال‌ها:
 
 | German | English | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | Der Mann, **mit dem** ich gesprochen habe, ist nett. | The man **with whom** I spoke is nice. | مردی **که** با او صحبت کردم مهربان است. |
 | Die Frau, **für die** ich gearbeitet habe, ist meine Chefin. | The woman **for whom** I worked is my boss. | زنی **که** برای او کار کردم رئیس من است. |
 | Das Buch, **über das** ich lese, ist spannend. | The book **about which** I'm reading is exciting. | کتابی **که** درباره‌اش می‌خوانم هیجان‌انگیز است. |
@@ -124,7 +124,7 @@ In colloquial German, **wo** can replace der/die/das when referring to places or
 ### Examples / مثال‌ها:
 
 | German | English | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | Die Stadt, **wo** ich wohne, ist schön. | The city **where** I live is beautiful. | شهری **که** در آن زندگی می‌کنم زیباست. |
 | Der Tag, **wo** ich angekommen bin, war sonnig. | The day **when** I arrived was sunny. | روزی **که** رسیدم آفتابی بود. |
 
@@ -133,7 +133,7 @@ In colloquial German, **wo** can replace der/die/das when referring to places or
 ## 8. Common Relative Clauses / جملات موصولی رایج
 
 | German | English | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | Der Mann, der dort steht, ist mein Vater. | The man who is standing there is my father. | مردی که آنجا ایستاده پدر من است. |
 | Die Frau, die ich kenne, ist Lehrerin. | The woman whom I know is a teacher. | زنی که من می‌شناسم معلم است. |
 | Das Buch, das ich lese, ist spannend. | The book that I'm reading is exciting. | کتابی که من می‌خوانم هیجان‌انگیز است. |
@@ -150,7 +150,7 @@ In German, relative clauses are always set off by **commas**.
 در آلمانی، جملات موصولی همیشه با **کاما** جدا می‌شوند.
 
 | Correct ✅ | Wrong ❌ |
-|-----------|---------|
+| ----------- | --------- |
 | Der Mann, der kommt, ist nett. | Der Mann der kommt ist nett. |
 | Das Buch, das ich lese, ist gut. | Das Buch das ich lese ist gut. |
 
@@ -159,7 +159,7 @@ In German, relative clauses are always set off by **commas**.
 ## 10. Summary / خلاصه
 
 | Relative Pronoun | Case | Use | فارسی | Example |
-|------------------|------|-----|-------|---------|
+| ------------------ | ------ | ----- | ------- | --------- |
 | der/die/das | Nominativ | subject | فاعل | Der Mann, der kommt... |
 | den/die/das | Akkusativ | object | مفعول | Das Buch, das ich lese... |
 | dem/der/dem | Dativ | indirect object | مفعول به | Der Mann, dem ich helfe... |

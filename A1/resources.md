@@ -5,7 +5,7 @@ Level-matched materials only. Prefer named units over generic “watch YouTube�
 ## Coursebooks (pick one spine)
 
 | Book | Publisher | Use at A1 |
-|------|-----------|-----------|
+| ------ | ----------- | ----------- |
 | **Netzwerk neu A1** (Kursbuch + Arbeitsbuch) | Hueber | Primary classroom path; units 1–12 map to A1 topics |
 | **Menschen A1** (Kursbuch + Arbeitsbuch) | Hueber | Strong dialogues and phonetics |
 | **Grammatik aktiv A1–B1** (Hueber) | Hueber | Parallel grammar drills; stay in A1 chapters only |
@@ -15,7 +15,7 @@ Do **not** start Aspekte/Sicher at A1.
 ## Deutsche Welle (free, structured)
 
 | Resource | Level fit | URL | Why |
-|----------|-----------|-----|-----|
+| ---------- | ----------- | ----- | ----- |
 | **Nicos Weg** (A1 track) | A1 | https://learngerman.dw.com/en/nicos-weg/c-36519789 | Video course with grammar pages; complete A1 arc |
 | **Deutschtrainer** | A1 | https://learngerman.dw.com/en/deutschtrainer/c-56705009 | 100 everyday topics, bilingual audio, pronunciation |
 | **Artikeltrainer** | A1 | https://learngerman.dw.com/de/artikeltrainer | der/die/das under time pressure |
@@ -27,7 +27,7 @@ Do **not** start Aspekte/Sicher at A1.
 ## YouTube (named series, not “a channel”)
 
 | Series / playlist | Host | URL | Level note |
-|-------------------|------|-----|------------|
+| ------------------- | ------ | ----- | ------------ |
 | **Super Easy German** | Easy German | https://www.youtube.com/@EasyGerman (playlist “Super Easy German”) | Slow street German; ideal first listening |
 | **Absolute Beginners (A1)** path on EasyGerman.org | Easy German | https://www.easygerman.org/ | Filter videos by Absolute Beginners |
 | **DW Learn German** official | Deutsche Welle | https://www.youtube.com/@dwlearngerman | Course clips matching Nicos Weg / Deutschtrainer |
@@ -36,7 +36,7 @@ Do **not** start Aspekte/Sicher at A1.
 ## Podcasts / audio
 
 | Show | Episode style | URL | A1 use |
-|------|---------------|-----|--------|
+| ------ | --------------- | ----- | -------- |
 | **Coffee Break German** Season 1 | Short lessons, hosts + dialogues | https://coffeebreakacademy.com/courses/coffee-break-german | First 20 lessons = greetings, numbers, café, directions |
 | **Slow German** (Annik Rubens) — early “easy” episodes | Monologues with transcript | https://slowgerman.com/ | Pick episodes marked easy; read transcript first |
 | **Nicos Weg** audio via DW | Course audio | same as Nicos Weg URL above | Shadow after each video |
@@ -44,7 +44,7 @@ Do **not** start Aspekte/Sicher at A1.
 ## In-repo practice (this folder)
 
 | File | Use |
-|------|-----|
+| ------ | ----- |
 | [`vocabulary/words.md`](vocabulary/words.md) | Core A1 lexicon |
 | [`vocabulary/verbs.md`](vocabulary/verbs.md) | Präteritum + Perfekt forms |
 | [`grammar/artikel.md`](grammar/artikel.md) → [`akkusativ.md`](grammar/akkusativ.md) → [`dativ.md`](grammar/dativ.md) | Case spine |

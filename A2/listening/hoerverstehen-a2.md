@@ -1,13 +1,15 @@
 # Hörverstehen A2 - Listening Comprehension
 
 > **Drill mode:** questions only. Answer key: [`hoerverstehen-a2-loesungen.md`](hoerverstehen-a2-loesungen.md) — open only after you answered on paper.
-
+>
 > **حالت تمرین:** فقط سؤال‌ها. پاسخ‌نامه در [`hoerverstehen-a2-loesungen.md`](hoerverstehen-a2-loesungen.md) — پس از پاسخ‌نگاری باز کنید.
 
 # درک شنیداری سطح A2
 
 ## Übersicht A2 Listening
+
 در سطح A2، شما باید بتوانید:
+
 - مکالمات روزمره را درک کنید
 - اطلاعات اصلی از فایل‌های صوتی استخراج کنید
 - سؤالات ساده را پاسخ دهید
@@ -16,6 +18,7 @@
 ## Übungen / تمرین‌ها
 
 ### Übung 1: Im Hotel / در هتل
+
 **Situation**: یک مسافر در هتل چک‌این می‌کند.
 
 **Hörtext**:
@@ -28,11 +31,13 @@ Der Checkout ist bis 11 Uhr. Aber Sie können auch spätestens bis 12 Uhr ausche
 Super, danke für die Information!
 
 **Fragen**:
+
 1. Wie lange ist Herr Müller im Hotel?
 2. Wann gibt es Frühstück?
 3. Wann ist der Checkout?
 
 **Vokabeln**:
+
 - die Reservierung: رزرو
 - das Zimmer: اتاق
 - das Frühstück: صبحانه
@@ -43,6 +48,7 @@ Super, danke für die Information!
 ---
 
 ### Übung 2: Beim Arzt / نزد پزشک
+
 **Situation**: یک بیمار به پزشک مراجعه می‌کند.
 
 **Hörtext**:
@@ -56,12 +62,14 @@ Ich schreibe Ihnen ein Rezept. Ruhen Sie sich viel aus und trinken Sie viel Wass
 Danke, Herr Doktor.
 
 **Fragen**:
+
 1. Was hat Frau Weber?
 2. Seit wie vielen Tagen ist sie krank?
 3. Welches Fieber hatte sie?
 4. Was soll sie tun?
 
 **Vokabeln**:
+
 - der Kopfschmerz: سردرد
 - das Fieber: تب
 - der Hals: گلو
@@ -73,6 +81,7 @@ Danke, Herr Doktor.
 ---
 
 ### Übung 3: Einkaufen / خرید کردن
+
 **Situation**: یک مشتری در فروشگاه لباس.
 
 **Hörtext**:
@@ -91,6 +100,7 @@ Der ist auch schön. Ich nehme den grauen Pullover.
 Sehr gut! Kann ich die Kasse?
 
 **Fragen**:
+
 1. Was sucht die Kundin?
 2. In welcher Größe?
 3. Wie viel kostet der blaue Pullover?
@@ -98,6 +108,7 @@ Sehr gut! Kann ich die Kasse?
 5. Welchen Pullover kauft sie?
 
 **Vokabeln**:
+
 - der Pullover: پلیور
 - die Größe: سایز
 - die Farbe: رنگ
@@ -109,6 +120,7 @@ Sehr gut! Kann ich die Kasse?
 ---
 
 ### Übung 4: Im Restaurant / در رستوران
+
 **Situation**: دو نفر در رستوران شام می‌خورند.
 
 **Hörtext**:
@@ -127,6 +139,7 @@ Gut, ich bestelle das sofort.
 Danke!
 
 **Fragen**:
+
 1. Auf welchen Namen ist die Reservierung?
 2. Was möchte die Frau trinken?
 3. Was möchte der Mann trinken?
@@ -134,6 +147,7 @@ Danke!
 5. Was bestellt der Mann?
 
 **Vokabeln**:
+
 - der Rotwein: شراب قرمز
 - das Mineralwasser: آب معدنی
 - das Schnitzel: شنیتسل
@@ -145,6 +159,7 @@ Danke!
 ---
 
 ### Übung 5: Auf dem Bahnhof / در ایستگاه قطار
+
 **Situation**: یک مسافر در ایستگاه قطار بلیط می‌خرد.
 
 **Hörtext**:
@@ -163,6 +178,7 @@ Das macht insgesamt 178 Euro. Bitte sehr.
 Danke!
 
 **Fragen**:
+
 1. Wohin möchte der Mann fahren?
 2. Wann möchte er fahren?
 3. Was kostet der Zug um 6:30 Uhr?
@@ -170,6 +186,7 @@ Danke!
 5. Welchen Zug nimmt er?
 
 **Vokabeln**:
+
 - die Fahrkarte: بلیط
 - hin und zurück: رفت و برگشت
 - der Zug: قطار
@@ -180,6 +197,7 @@ Danke!
 ---
 
 ### Übung 6: Telefongespräch / مکالمه تلفنی
+
 **Situation**: یک مکالمه تلفنی بین دو دوست.
 
 **Hörtext**:
@@ -195,12 +213,14 @@ Danke, tschüss!
 Tschüss, Maria!
 
 **Fragen**:
+
 1. Wer ruft an?
 2. Ist Anna da?
 3. Warum kann Maria nicht ins Kino kommen?
 4. Wann können sie sich treffen?
 
 **Vokabeln**:
+
 - die Nachricht: پیام
 - das Kino: سینما
 - die Kopfschmerzen: سردرد
@@ -210,6 +230,7 @@ Tschüss, Maria!
 ---
 
 ### Übung 7: Nach dem Weg fragen / پرسیدن آدرس
+
 **Situation**: یک توریست در خیابان از کسی آدرس می‌پرسد.
 
 **Hörtext**:
@@ -224,12 +245,14 @@ Etwa 10 Minuten.
 Super, vielen Dank!
 
 **Fragen**:
+
 1. Was sucht der Tourist?
 2. Wohin soll er gehen?
 3. Wo ist der Dom?
 4. Wie lange dauert es zu Fuß?
 
 **Vokabeln**:
+
 - der Dom: کلیسای جامع
 - die Ampel: چراغ راهنما
 - links abbiegen: به سمت چپ پیچیدن
@@ -240,6 +263,7 @@ Super, vielen Dank!
 ---
 
 ### Übung 8: Bei der Post / در پست
+
 **Situation**: یک مشتری در پست بسته ارسال می‌کند.
 
 **Hörtext**:
@@ -256,12 +280,14 @@ Bei Standard dauert es etwa 5-7 Werktage.
 Gut, danke für die Information!
 
 **Fragen**:
+
 1. Wohin soll das Paket gehen?
 2. Welche Versendung wählt er?
 3. Wie viel kostet es?
 4. Wann kommt das Paket an?
 
 **Vokabeln**:
+
 - das Paket: بسته
 - die Prioritätsversendung: ارسال اولویت‌دار
 - die Standardversendung: ارسال استاندارد
@@ -274,23 +300,27 @@ Gut, danke für die Information!
 ## Hörtipps für A2 / نکات شنیداری برای A2
 
 ### قبل از گوش دادن:
+
 1. **سؤالات را بخوانید** - بدانید چه چیزی باید گوش دهید
 2. **کلمات کلیدی را حدس بزنید** - چه موضوعی مطرح است
 3. **تمرکز کنید** - محیط آرام انتخاب کنید
 
 ### هنگام گوش دادن:
+
 1. **اولین بار فقط گوش دهید** - نترسید اگر همه چیز را نمی‌فهمید
 2. **بر روی اطلاعات اصلی تمرکز کنید** - چه کسی، چه چیزی، کجا، چه وقت
 3. **کلمات تکراری را یادداشت کنید** - معمولاً مهم هستند
 4. **از زمینه کمک بگیرید** - چه اتفاقی می‌افتد؟
 
 ### بعد از گوش دادن:
+
 1. **پاسخ‌ها را بررسی کنید** - اشتباهات را تحلیل کنید
 2. **متن را بخوانید** - اگر موجود است
 3. **واژه‌های جدید یاد بگیرید** - با جمله مثال
 4. **دوباره گوش دهید** - برای تمرین بیشتر
 
 ### منابع شنیداری پیشنهادی:
+
 1. **Deutsche Welle** - Nicos Weg, Deutsch warum nicht
 2. **Easy German Podcast** - مکالمات واقعی
 3. **Coffee Break German** - درس‌های کوتاه
@@ -298,6 +328,7 @@ Gut, danke für die Information!
 5. **DW Nachrichten leicht** - اخبار ساده
 
 ### تمرین روزانه:
+
 - هر روز ۱۵-۳۰ دقیقه گوش دهید
 - از پادکست‌های A2 استفاده کنید
 - با دوستان تمرین مکالمه کنید

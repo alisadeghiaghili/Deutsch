@@ -21,7 +21,7 @@ The most common way to form Konjunktiv II is using **würde + Infinitiv** (would
 ### Conjugation of werden → würde:
 
 | Person | würde + Infinitiv | English | فارسی |
-|--------|-------------------|---------|-------|
+| -------- | ------------------- | --------- | ------- |
 | ich | **würde** machen | I would do | من انجام می‌دادم |
 | du | **würdest** machen | you would do | تو انجام می‌دادی |
 | er/sie/es | **würde** machen | he/she/it would do | او انجام می‌داد |
@@ -32,7 +32,7 @@ The most common way to form Konjunktiv II is using **würde + Infinitiv** (would
 ### Examples / مثال‌ها:
 
 | German | English | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | Ich **würde** gerne reisen. | I would like to travel. | من دوست داشتم سفر کنم. |
 | Er **würde** dir helfen. | He would help you. | او به تو کمک می‌کرد. |
 | Wir **würden** das gern sehen. | We would like to see that. | ما دوست داشتیم آن را ببینیم. |
@@ -49,7 +49,7 @@ Some verbs have special Konjunktiv II forms that are used instead of "würde + I
 ### können → könnte (could / می‌توانست)
 
 | Person | Konjunktiv II | English | فارسی |
-|--------|---------------|---------|-------|
+| -------- | --------------- | --------- | ------- |
 | ich | **könnte** | I could | من می‌توانستم |
 | du | **könntest** | you could | تو می‌توانستی |
 | er/sie/es | **könnte** | he/she/it could | او می‌توانست |
@@ -58,6 +58,7 @@ Some verbs have special Konjunktiv II forms that are used instead of "würde + I
 | sie/Sie | **könnten** | they/you could | آنها/شما می‌توانستید |
 
 **Examples / مثال‌ها:**
+
 - Ich **könnte** Deutsch lernen. / من می‌توانستم آلمانی یاد بگیرم.
 - **Könnten** Sie mir helfen? / آیا می‌توانید به من کمک کنید؟
 - Er **könnte** heute kommen. / او می‌توانست امروز بیاید.
@@ -67,7 +68,7 @@ Some verbs have special Konjunktiv II forms that are used instead of "würde + I
 ### sollen → sollte (should / باید)
 
 | Person | Konjunktiv II | English | فارسی |
-|--------|---------------|---------|-------|
+| -------- | --------------- | --------- | ------- |
 | ich | **sollte** | I should | من باید |
 | du | **solltest** | you should | تو باید |
 | er/sie/es | **sollte** | he/she/it should | او باید |
@@ -76,6 +77,7 @@ Some verbs have special Konjunktiv II forms that are used instead of "würde + I
 | sie/Sie | **sollten** | they/you should | آنها/شما باید |
 
 **Examples / مثال‌ها:**
+
 - Du **solltest** mehr lernen. / تو باید بیشتر یاد بگیری.
 - Wir **sollten** mehr Sport treiben. / ما باید بیشتر ورزش کنیم.
 - **Sollte** ich kommen? / آیا باید بیایم؟
@@ -85,7 +87,7 @@ Some verbs have special Konjunktiv II forms that are used instead of "würde + I
 ### müssen → müsste (had to / مجبور بود)
 
 | Person | Konjunktiv II | English | فارسی |
-|--------|---------------|---------|-------|
+| -------- | --------------- | --------- | ------- |
 | ich | **müsste** | I had to | من مجبور بودم |
 | du | **müsstest** | you had to | تو مجبور بودی |
 | er/sie/es | **müsste** | he/she/it had to | او مجبور بود |
@@ -94,6 +96,7 @@ Some verbs have special Konjunktiv II forms that are used instead of "würde + I
 | sie/Sie | **müssten** | they/you had to | آنها/شما مجبور بودید |
 
 **Examples / مثال‌ها:**
+
 - Ich **müsste** jetzt gehen. / من الان باید بروم.
 - Du **müsstest** früher aufstehen. / تو باید زودتر بیدار شوی.
 - Wir **müssten** mehr sparen. / ما باید بیشتر پس‌انداز کنیم.
@@ -103,7 +106,7 @@ Some verbs have special Konjunktiv II forms that are used instead of "würde + I
 ### dürfen → dürfte (might / allowed / ممکن است / اجازه داشت)
 
 | Person | Konjunktiv II | English | فارسی |
-|--------|---------------|---------|-------|
+| -------- | --------------- | --------- | ------- |
 | ich | **dürfte** | I might | من ممکن است |
 | du | **dürftest** | you might | تو ممکن است |
 | er/sie/es | **dürfte** | he/she/it might | او ممکن است |
@@ -112,6 +115,7 @@ Some verbs have special Konjunktiv II forms that are used instead of "würde + I
 | sie/Sie | **dürften** | they/you might | آنها/شما ممکن است |
 
 **Examples / مثال‌ها:**
+
 - Das **dürfte** stimmen. / این ممکن است درست باشد.
 - Er **dürfte** heute ankommen. / او ممکن است امروز برسد.
 
@@ -120,7 +124,7 @@ Some verbs have special Konjunktiv II forms that are used instead of "würde + I
 ### wollen → wollte (wanted to / می‌خواست)
 
 | Person | Konjunktiv II | English | فارسی |
-|--------|---------------|---------|-------|
+| -------- | --------------- | --------- | ------- |
 | ich | **wollte** | I wanted | من می‌خواستم |
 | du | **wolltest** | you wanted | تو می‌خواستی |
 | er/sie/es | **wollte** | he/she/it wanted | او می‌خواست |
@@ -129,6 +133,7 @@ Some verbs have special Konjunktiv II forms that are used instead of "würde + I
 | sie/Sie | **wollten** | they/you wanted | آنها/شما می‌خواستید |
 
 **Examples / مثال‌ها:**
+
 - Ich **wollte** nur helfen. / من فقط می‌خواستم کمک کنم.
 
 ---
@@ -136,9 +141,9 @@ Some verbs have special Konjunktiv II forms that are used instead of "würde + I
 ### Other special forms / سایر فرم‌های خاص:
 
 | Infinitive | Konjunktiv II | Meaning | فارسی |
-|------------|---------------|---------|-------|
+| ------------ | --------------- | --------- | ------- |
 | sein | **wäre** | would be | می‌بود |
-| haben | **hätte** | would have | داشت |
+| haben | **hätte** | would have | می‌داشت |
 | wissen | **wüsste** | would know | می‌دانست |
 | geben | **gäbe** | would give | می‌داد |
 | nehmen | **nähme** | would take | می‌گرفت |
@@ -155,7 +160,7 @@ Some verbs have special Konjunktiv II forms that are used instead of "würde + I
 ### a) Wishes (Wünsche) / آرزوها
 
 | German | English | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | Ich **wäre** gern reich. | I would like to be rich. | دوست داشتم ثروتمند باشم. |
 | Ich **hätte** gern ein Auto. | I would like to have a car. | دوست داشتم ماشین داشته باشم. |
 | Ich **würde** gern nach Berlin fahren. | I would like to go to Berlin. | دوست داشتم به برلین بروم. |
@@ -166,7 +171,7 @@ Some verbs have special Konjunktiv II forms that are used instead of "würde + I
 ### b) Hypothetical Situations / موقعیت‌های فرضی
 
 | German | English | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | Wenn ich mehr Zeit **hätte**, würde ich Deutsch lernen. | If I had more time, I would learn German. | اگر وقت بیشتری داشتم، آلمانی یاد می‌گرفتم. |
 | Wenn ich in Deutschland **lebte**, würde ich viel reisen. | If I lived in Germany, I would travel a lot. | اگر در آلمان زندگی می‌کردم، زیاد سفر می‌کردم. |
 | Wenn ich König **wäre**, würde ich keine Steuern zahlen. | If I were king, I would not pay taxes. | اگر پادشاه بودم، مالیات نمی‌پرداختم. |
@@ -176,7 +181,7 @@ Some verbs have special Konjunktiv II forms that are used instead of "würde + I
 ### c) Polite Requests / درخواست‌های مؤدبانه
 
 | German | English | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | **Könnten** Sie mir helfen? | Could you help me? | می‌توانید به من کمک کنید؟ |
 | **Würden** Sie bitte das Fenster öffnen? | Would you please open the window? | لطفاً پنجره را باز می‌کنید؟ |
 | **Sollte** ich etwas mitbringen? | Should I bring something? | آیا باید چیزی بیاورم؟ |
@@ -187,7 +192,7 @@ Some verbs have special Konjunktiv II forms that are used instead of "würde + I
 ### d) Advice / مشورت
 
 | German | English | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | Du **solltest** mehr schlafen. | You should sleep more. | تو باید بیشتر بخوابی. |
 | Er **sollte** mehr Sport treiben. | He should do more sports. | او باید بیشتر ورزش کند. |
 | Wir **sollten** früher kommen. | We should come earlier. | ما باید زودتر بیاییم. |
@@ -197,7 +202,7 @@ Some verbs have special Konjunktiv II forms that are used instead of "würde + I
 ## 4. Summary Table / جدول خلاصه
 
 | Expression | Meaning | Formation | فارسی |
-|------------|---------|-----------|-------|
+| ------------ | --------- | ----------- | ------- |
 | würde... | would | werden (Konj. II) + Infinitiv | می‌کرد |
 | könnte... | could | können (Konj. II) | می‌توانست |
 | sollte... | should | sollen (Konj. II) | باید |
@@ -214,7 +219,7 @@ Some verbs have special Konjunktiv II forms that are used instead of "würde + I
 > Wenn + Konjunktiv II, ... würde + Infinitiv
 
 | German | English | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | Wenn ich groß **wäre**, würde ich Basketball spielen. | If I were tall, I would play basketball. | اگر قد بلند بودم، بسکتبال بازی می‌کردم. |
 | Wenn ich Geld **hätte**, würde ich ein Auto kaufen. | If I had money, I would buy a car. | اگر پول داشتم، ماشین می‌خریدم. |
 | Wenn du nicht da **wärst**, würde ich mich langweilen. | If you weren't here, I would be bored. | اگر تو اینجا نبودی، حوصله‌ام سر می‌رفت. |

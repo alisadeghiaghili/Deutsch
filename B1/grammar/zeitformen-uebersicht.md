@@ -1,4 +1,5 @@
 # Zeitformen Übersicht – Tense Overview
+
 # مرور زمان‌ها
 
 ## Overview / مرور کلی
@@ -14,7 +15,7 @@ German has six main tenses, plus passive forms for each. This overview covers al
 ### Formation / ساختار
 
 | Person | Regular Verb (lernen) | Irregular Verb (sein) |
-|--------|----------------------|----------------------|
+| -------- | ---------------------- | ---------------------- |
 | ich | lern**e** | **bin** |
 | du | lern**st** | **bist** |
 | er/sie/es | lern**t** | **ist** |
@@ -25,7 +26,7 @@ German has six main tenses, plus passive forms for each. This overview covers al
 ### Usage / کاربرد
 
 | Usage | Example | فارسی |
-|-------|---------|-------|
+| ------- | --------- | ------- |
 | Present habit | Ich **lerne** jeden Tag Deutsch. | هر روز آلمانی یاد می‌گیرم. |
 | Current action | Ich **lerne** gerade. | الان دارم یاد می‌گیرم. |
 | Future (with context) | Morgen **lerne** ich mehr. | فردا بیشتر یاد می‌گیرم. |
@@ -40,7 +41,7 @@ German has six main tenses, plus passive forms for each. This overview covers al
 **Structure:** haben/sein (conjugated) + Partizip II
 
 | Person | With haben (gelernt) | With sein (gegangen) |
-|--------|---------------------|---------------------|
+| -------- | --------------------- | --------------------- |
 | ich | **habe** gelernt | **bin** gegangen |
 | du | **hast** gelernt | **bist** gegangen |
 | er/sie/es | **hat** gelernt | **ist** gegangen |
@@ -51,7 +52,7 @@ German has six main tenses, plus passive forms for each. This overview covers al
 ### When to use sein (not haben):
 
 | Category | Examples |
-|----------|----------|
+| ---------- | ---------- |
 | Movement | gehen, kommen, fahren, fliegen, laufen, reisen |
 | Change of state | aufwachen, einschlafen, sterben, werden |
 | Special verbs | sein, bleiben, passieren |
@@ -59,7 +60,7 @@ German has six main tenses, plus passive forms for each. This overview covers al
 ### Usage / کاربرد
 
 | Usage | Example | فارسی |
-|-------|---------|-------|
+| ------- | --------- | ------- |
 | Completed past action | Ich **habe** Deutsch **gelernt**. | آلمانی یاد گرفته‌ام. |
 | Experience | Ich **bin** nach Berlin **gefahren**. | به برلین رفته‌ام. |
 | Recent past (colloquial) | Er **ist** gerade **gekommen**. | تازه آمده. |
@@ -71,7 +72,7 @@ German has six main tenses, plus passive forms for each. This overview covers al
 ### Formation / ساختار
 
 | Person | Regular (lernten) | Irregular (waren) |
-|--------|-------------------|-------------------|
+| -------- | ------------------- | ------------------- |
 | ich | lern**te** | **war** |
 | du | lern**test** | **warst** |
 | er/sie/es | lern**te** | **war** |
@@ -82,7 +83,7 @@ German has six main tenses, plus passive forms for each. This overview covers al
 ### Usage / کاربرد
 
 | Usage | Example | فارسی |
-|-------|---------|-------|
+| ------- | --------- | ------- |
 | Written narrative | Er **ging** nach Hause. | به خانه رفت. |
 | Speech (formal) | Er **sagte**, er sei müde. | گفت خسته است. |
 | Common verbs in speech | ich **war**, ich **hatte**, ich **konnte** | من بودم، داشتم، می‌توانستم |
@@ -90,7 +91,7 @@ German has six main tenses, plus passive forms for each. This overview covers al
 ### Perfekt vs. Präteritum:
 
 | Perfekt (spoken) | Präteritum (written) |
-|------------------|---------------------|
+| ------------------ | --------------------- |
 | Ich **habe** gelernt. | Ich **lernte**. |
 | Everyday conversation | Literature, news, reports |
 | محاوره روزمره | ادبیات، اخبار، گزارش‌ها |
@@ -104,7 +105,7 @@ German has six main tenses, plus passive forms for each. This overview covers al
 **Structure:** werden (conjugated) + Infinitiv
 
 | Person | Example |
-|--------|---------|
+| -------- | --------- |
 | ich | Ich **werde** lernen. |
 | du | Du **wirst** lernen. |
 | er/sie/es | Er **wird** lernen. |
@@ -115,7 +116,7 @@ German has six main tenses, plus passive forms for each. This overview covers al
 ### Usage / کاربرد
 
 | Usage | Example | فارسی |
-|-------|---------|-------|
+| ------- | --------- | ------- |
 | Future intention | Ich **werde** nächstes Jahr reisen. | سال آینده سفر خواهم کرد. |
 | Prediction | Er **wird** wohl krank sein. | احتمالاً مریض خواهد بود. |
 | Assumption | Sie **wird** schon zu Hause sein. | احتمالاً خانه است. |
@@ -129,7 +130,7 @@ German has six main tenses, plus passive forms for each. This overview covers al
 **Structure:** werden + Partizip II + sein
 
 | Person | Example |
-|--------|---------|
+| -------- | --------- |
 | ich | Ich **werde** gelernt **haben**. |
 | du | Du **wirst** gelernt **haben**. |
 | er/sie/es | Er **wird** gelernt **haben**. |
@@ -137,7 +138,7 @@ German has six main tenses, plus passive forms for each. This overview covers al
 ### Usage / کاربرد
 
 | Usage | Example | فارسی |
-|-------|---------|-------|
+| ------- | --------- | ------- |
 | Completed before future | Bis morgen **werde** ich das Buch **gelesen haben**. | تا فردا کتاب را خوانده باشم. |
 | Assumption about past | Er **wird** wohl schon **gekommen sein**. | احتمالاً آمده باشد. |
 
@@ -150,7 +151,7 @@ German has six main tenses, plus passive forms for each. This overview covers al
 **Structure:** hatten/waren (conjugated) + Partizip II
 
 | Person | With hatten (gelernt) | With waren (gegangen) |
-|--------|----------------------|----------------------|
+| -------- | ---------------------- | ---------------------- |
 | ich | **hatte** gelernt | **war** gegangen |
 | du | **hattest** gelernt | **warst** gegangen |
 | er/sie/es | **hatte** gelernt | **war** gegangen |
@@ -158,7 +159,7 @@ German has six main tenses, plus passive forms for each. This overview covers al
 ### Usage / کاربرد
 
 | Usage | Example | فارسی |
-|-------|---------|-------|
+| ------- | --------- | ------- |
 | Past before past | Ich **hatte** bereits **gelernt**, als er kam. | وقتی او آمد، قبلاً یاد گرفته بودم. |
 | With nachdem | Nachdem ich **gegessen hatte**, ging ich. | بعد از غذا خوردن، رفتم. |
 | With bevor | Bevor er kam, **hatte** ich aufgeräumt. | قبل از آمدنش، مرتب کرده بودم. |
@@ -168,7 +169,7 @@ German has six main tenses, plus passive forms for each. This overview covers al
 ## Passive in Different Tenses / مجهول در زمان‌های مختلف
 
 | Tense | Structure | Example | فارسی |
-|-------|-----------|---------|-------|
+| ------- | ----------- | --------- | ------- |
 | **Präsens** | wird + PP | Das **wird** gemacht. | آن انجام **می‌شود**. |
 | **Perfekt** | ist + worden + PP | Das **ist** gemacht **worden**. | آن انجام **شده است**. |
 | **Präteritum** | wurde + PP | Das **wurde** gemacht. | آن انجام **شد**. |
@@ -183,7 +184,7 @@ German has six main tenses, plus passive forms for each. This overview covers al
 ### When to use which tense:
 
 | Situation | Tense | Example |
-|-----------|-------|---------|
+| ----------- | ------- | --------- |
 | Everyday conversation | Perfekt | Ich **habe** gegessen. |
 | Written narrative | Präteritum | Er **ging** nach Hause. |
 | Future plans | Futur I | Ich **werde** reisen. |
@@ -194,7 +195,7 @@ German has six main tenses, plus passive forms for each. This overview covers al
 ### Common mistakes to avoid:
 
 | Mistake | Correct | Explanation |
-|---------|---------|-------------|
+| --------- | --------- | ------------- |
 | Ich habe gegangen. | Ich **bin** gegangen. | Movement verbs use sein. |
 | Ich werde gegessen. | Ich **werde** gegessen **haben**. | Futur II needs "haben" at end. |
 | Ich hatte gegessen, als ich kam. | Ich **hatte** gegessen, als er **kam**. | Plusquamperfekt for earlier action. |
@@ -222,7 +223,7 @@ German has six main tenses, plus passive forms for each. This overview covers al
 ### Choose the correct tense:
 
 | # | German | Answer | Tense | English |
-|---|--------|--------|-------|---------|
+| --- | -------- | -------- | ------- | --------- |
 | 1 | Ich ___ (lernen) seit einem Jahr. | habe gelernt | Perfekt | I have been learning for a year. |
 | 2 | Er ___ (gehen) nach Hause. | ging | Präteritum | He went home. |
 | 3 | Nächstes Jahr ___ ich (reisen). | werde | Futur I | Next year I will travel. |
@@ -232,7 +233,7 @@ German has six main tenses, plus passive forms for each. This overview covers al
 ### Fill in the correct form:
 
 | # | German | Answer | English |
-|---|--------|--------|---------|
+| --- | -------- | -------- | --------- |
 | 1 | Ich ___ (haben) schon gegessen. | habe | I have already eaten. |
 | 2 | Er ___ (sein) gestern in Berlin. | war | He was in Berlin yesterday. |
 | 3 | Bis morgen ___ ich (fertig sein). | werde fertig sein | By tomorrow I will be finished. |
@@ -252,6 +253,7 @@ German has six main tenses, plus passive forms for each. This overview covers al
 8. **haben** for most verbs; **sein** for movement/change of state
 
 **نکات کلیدی:**
+
 1. **حال** = اعمال حال، عادت‌ها، حقایق عمومی
 2. **ماضی نقلی** = اعمال گذشته تکمیل شده (آلمانی محاوره)
 3. **ماضی ساده** = اعمال گذشته (آلمانی نوشتاری، ادبیات)

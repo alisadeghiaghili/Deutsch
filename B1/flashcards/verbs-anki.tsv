@@ -1,24 +1,24 @@
 German	English	Persian	Präteritum	Perfekt	Auxiliary	Class	Frame	Example
-behaupten	to claim	ادعا کردن	behauptete	hat behauptet	haben	reg.	—	—
-bestreiten	to deny	انکار کردن	bestritt	hat bestritten	haben	irr.	—	—
-zugeben	to admit	اعتراف کردن	gab zu	hat zugegeben	haben	irr. (sep)	—	—
-einräumen	to concede	پذیرفتن	räumte ein	hat eingeräumt	haben	reg. (sep)	—	—
+behaupten	to claim	ادعا کردن	behauptete	habe behauptet	haben	reg.	—	—
+bestreiten	to deny	انکار کردن	bestritt	habe bestritten	haben	irr.	—	—
+zugeben	to admit	اعتراف کردن	gab zu	habe zugegeben	haben	irr. (sep)	—	—
+einräumen	to concede	پذیرفتن	räumte ein	habe eingeräumt	haben	reg. (sep)	—	—
 widerlegen	to refute	رد کردن	widerlegte	habe widerlegt	haben	reg.	—	—
-bekräftigen	to confirm	تأیید کردن	bekräftigte	hat bekräftigt	haben	reg.	—	—
-betonen	to emphasize	تأکید کردن	betonte	hat betont	haben	reg.	—	—
-hervorheben	to highlight	برجسته کردن	hob hervor	hat hervorgehoben	haben	reg. (sep)	—	—
+bekräftigen	to confirm	تأیید کردن	bekräftigte	habe bekräftigt	haben	reg.	—	—
+betonen	to emphasize	تأکید کردن	betonte	habe betont	haben	reg.	—	—
+hervorheben	to highlight	برجسته کردن	hob hervor	habe hervorgehoben	haben	reg. (sep)	—	—
 argumentieren	to argue	استدلال کردن	argumentierte	habe argumentiert	haben	reg.	—	—
 überzeugen	to convince	متقاعد کردن	überzeugte	habe überzeugt	haben	reg.	—	—
-reflektieren	to reflect	تأمل کردن	reflektierte	hat reflektiert	haben	reg.	—	—
-überlegen	to consider	فکر کردن	überlegte	habe überlegt	haben	reg. (sep)	—	—
+reflektieren	to reflect	تأمل کردن	reflektierte	habe reflektiert	haben	reg.	—	—
+überlegen	to consider	فکر کردن	überlegte	habe überlegt	haben	reg.	—	—
 nachdenken	to think about	فکر کردن	dachte nach	habe nachgedacht	haben	irr. (sep)	—	—
 abwägen	to weigh up	سبک سنگین کردن	wog ab	habe abgewogen	haben	irr. (sep)	—	—
 einschätzen	to assess	ارزیابی کردن	schätzte ein	habe eingeschätzt	haben	reg. (sep)	—	—
 beurteilen	to evaluate	قضاوت کردن	beurteilte	habe beurteilt	haben	reg.	—	—
 analysieren	to analyze	تحلیل کردن	analysierte	habe analysiert	haben	reg.	—	—
 bewerten	to evaluate	ارزیابی کردن	bewertete	habe bewertet	haben	reg.	—	—
-überdenken	to reconsider	بازاندیشی کردن	dachte über	habe überdacht	haben	irr. (sep)	—	—
-hinterfragen	to question	زیر سؤال بردن	fragte hinter	habe hinterfragt	haben	reg. (sep)	—	—
+überdenken	to reconsider	بازاندیشی کردن	überdachte	habe überdacht	haben	reg.	—	—
+hinterfragen	to question	زیر سؤال بردن	hinterfragte	habe hinterfragt	haben	reg.	—	—
 erkennen	to recognize	تشخیص دادن	erkannte	habe erkannt	haben	irr.	—	—
 diskutieren	to discuss	بحث کردن	diskutierte	habe diskutiert	haben	reg.	—	—
 debattieren	to debate	مناظره کردن	debattierte	habe debattiert	haben	reg.	—	—
@@ -32,7 +32,7 @@ mitteilen	to inform	اطلاع رسانی کردن	teilte mit	habe mitgeteilt	ha
 ansprechen	to address	خطاب کردن	sprach an	habe angesprochen	haben	irr. (sep)	—	—
 herausfinden	to find out	پیدا کردن	fand heraus	habe herausgefunden	haben	irr. (sep)	—	—
 herausfordern	to challenge	به چالش کشیدن	forderte heraus	habe herausgefordert	haben	reg. (sep)	—	—
-empfinden	to feel	احساس کردن	empfand	habe empfunden	haben	reg.	—	—
+empfinden	to feel	احساس کردن	empfand	habe empfunden	haben	irr.	—	—
 fühlen	to feel	احساس کردن	fühlte	habe gefühlt	haben	reg.	—	—
 erleben	to experience	تجربه کردن	erlebte	habe erlebt	haben	reg.	—	—
 reagieren	to react	واکنش نشان دادن	reagierte	habe reagiert	haben	reg.	—	—
@@ -48,7 +48,7 @@ betrüben	to sadden	غمگین کردن	betrübte	habe betrübt	haben	reg.	—	�
 überraschen	to surprise	شگفت زده کردن	überraschte	habe überrascht	haben	reg.	—	—
 verärgern	to annoy	آزرده کردن	verärgerte	habe verärgert	haben	reg.	—	—
 aufheitern	to cheer up	سرزنده کردن	heiterte auf	habe aufgeheitert	haben	reg. (sep)	—	—
-trost spenden	to comfort	دلداری دادن	spendete Trost	habe Trost gespendet	haben	reg.	—	—
+Trost spenden	to comfort	دلداری دادن	spendete Trost	habe Trost gespendet	haben	reg.	—	—
 studieren	to study	تحصیل کردن	studierte	habe studiert	haben	reg.	—	—
 forschen	to research	تحقیق کردن	forschte	habe geforscht	haben	reg.	—	—
 publizieren	to publish	منتشر کردن	publizierte	habe publiziert	haben	reg.	—	—
@@ -56,9 +56,9 @@ zitieren	to quote	نقل قول کردن	zitierte	habe zitiert	haben	reg.	—	�
 paraphrasieren	to paraphrase	بازگویی کردن	paraphrasierte	habe paraphrasiert	haben	reg.	—	—
 zusammenfassen	to summarize	خلاصه کردن	fasste zusammen	habe zusammengefasst	haben	reg. (sep)	—	—
 lehren	to teach	آموزش دادن	lehrte	habe gelehrt	haben	reg.	—	—
-lernen	to learn	یاد گرفتن	lernt	habe gelernt	haben	reg.	—	—
+lernen	to learn	یاد گرفتن	lernte	habe gelernt	haben	reg.	—	—
 üben	to practice	تمرین کردن	übte	habe geübt	haben	reg.	—	—
-verstehen	to understand	فهمیدن	verstand	habe verstanden	haben	reg.	—	—
+verstehen	to understand	فهمیدن	verstand	habe verstanden	haben	irr.	—	—
 begreifen	to comprehend	درک کردن	begriff	habe begriffen	haben	irr.	—	—
 einstudieren	to rehearse	تمرین کردن	studierte ein	habe eingestudiert	haben	reg. (sep)	—	—
 auswendig lernen	to memorize	حفظ کردن	lernte auswendig	habe auswendig gelernt	haben	reg. (sep)	—	—
@@ -72,7 +72,7 @@ umsetzen	to implement	اجرا کردن	setzte um	habe umgesetzt	haben	reg. (sep
 überwachen	to monitor	نظارت کردن	überwachte	habe überwacht	haben	reg.	—	—
 ausführen	to execute	اجرا کردن	führte aus	habe ausgeführt	haben	reg. (sep)	—	—
 durchführen	to carry out	اجرا کردن	führte durch	habe durchgeführt	haben	reg. (sep)	—	—
-abschließen	to complete	تکمیل کردن	schloss ab	habe abgeschlossen	haben	reg. (sep)	—	—
+abschließen	to complete	تکمیل کردن	schloss ab	habe abgeschlossen	haben	irr. (sep)	—	—
 anfangen	to begin	شروع کردن	fing an	habe angefangen	haben	irr. (sep)	—	—
 aufhören	to stop	متوقف شدن	hörte auf	habe aufgehört	haben	reg. (sep)	—	—
 weitermachen	to continue	ادامه دادن	machte weiter	habe weitergemacht	haben	reg. (sep)	—	—
@@ -88,7 +88,7 @@ erkunden	to explore	کاوش کردن	erkundete	habe erkundet	haben	reg.	—	—
 abfahren	to depart	حرکت کردن	fuhr ab	ist abgefahren	sein	irr. (sep)	—	—
 ankommen	to arrive	رسیدن	kam an	ist angekommen	sein	irr. (sep)	—	—
 übernachten	to stay overnight	اقامت شبانه کردن	übernachtete	habe übernachtet	haben	reg.	—	—
-fliegen	to fly	پرواز کردن	flog	ist geflogen	sein	reg.	—	—
+fliegen	to fly	پرواز کردن	flog	ist geflogen	sein	irr.	—	—
 fahren	to drive	رانندگی کردن	fuhr	ist gefahren	sein	irr.	—	—
 laufen	to walk/run	راه رفتن	lief	ist gelaufen	sein	irr.	—	—
 gehen	to go	رفتن	ging	ist gegangen	sein	irr.	—	—
@@ -98,29 +98,29 @@ behandeln	to treat	درمان کردن	behandelte	habe behandelt	haben	reg.	—	
 heilen	to heal	شفا دادن	heilte	habe geheilt	haben	reg.	—	—
 diagnostizieren	to diagnose	تشخیص دادن	diagnostizierte	habe diagnostiziert	haben	reg.	—	—
 untersuchen	to examine	معاینه کردن	untersuchte	habe untersucht	haben	reg.	—	—
-verschreiben	to prescribe	نسخه نوشتن	verschrieb	habe verschrieben	haben	reg.	—	—
-genesen	to recover	بهبود یافتن	genas	ist genesen	sein	reg.	—	—
+verschreiben	to prescribe	نسخه نوشتن	verschrieb	habe verschrieben	haben	irr.	—	—
+genesen	to recover	بهبود یافتن	genas	ist genesen	sein	irr.	—	—
 infizieren	to infect	آلوده کردن	infizierte	habe infiziert	haben	reg.	—	—
 impfen	to vaccinate	واکسینه کردن	impfte	habe geimpft	haben	reg.	—	—
 verletzen	to injure	مجروح کردن	verletzte	habe verletzt	haben	reg.	—	—
 verabreichen	to administer	تجویز کردن	verabreichte	habe verabreicht	haben	reg.	—	—
-sich erholen	to recover	بهبود یافتن	erholte mich	habe mich erholt	haben	reg.	—	—
-erschöpft sein	to be exhausted	خسته بودن	war erschöpft	ist erschöpft	sein	reg.	—	—
-grippe haben	to have flu	آنفلوانزا داشتن	hatte Grippe	habe Grippe gehabt	haben	reg.	—	—
-sich fühlen	to feel	احساس کردن	fühlte mich	habe mich gefühlt	haben	reg.	—	—
+sich erholen	to recover	بهبود یافتن	erholte sich	habe mich erholt	haben	reg.	—	—
+erschöpft sein	to be exhausted	خسته بودن	war erschöpft	ist erschöpft gewesen	sein	reg.	—	—
+Grippe haben	to have flu	آنفلوانزا داشتن	hatte Grippe	habe Grippe gehabt	haben	reg.	—	—
+sich fühlen	to feel	احساس کردن	fühlte sich	habe mich gefühlt	haben	reg.	—	—
 recyceln	to recycle	بازیافت کردن	recycelte	habe recycelt	haben	reg.	—	—
 schützen	to protect	محافظت کردن	schützte	habe geschützt	haben	reg.	—	—
 verschmutzen	to pollute	آلوده کردن	verschmutzte	habe verschmutzt	haben	reg.	—	—
 zerstören	to destroy	نابود کردن	zerstörte	habe zerstört	haben	reg.	—	—
 pflanzen	to plant	کاشتن	pflanzte	habe gepflanzt	haben	reg.	—	—
-erhalten	to maintain	حفظ کردن	erhielt	habe erhalten	haben	reg.	—	—
+erhalten	to maintain	حفظ کردن	erhielt	habe erhalten	haben	irr.	—	—
 verändern	to change	تغییر دادن	veränderte	habe verändert	haben	reg.	—	—
 reduzieren	to reduce	کاهش دادن	reduzierte	habe reduziert	haben	reg.	—	—
 verbrauchen	to consume	مصرف کردن	verbrauchte	habe verbraucht	haben	reg.	—	—
 einsparen	to save	صرفه‌جویی کردن	sparte ein	habe eingespart	haben	reg. (sep)	—	—
 emissionen vermeiden	to avoid emissions	اجتناب از انتشار	vermied Emissionen	habe Emissionen vermieden	haben	reg.	—	—
-klimaneutral sein	to be climate neutral	بی‌طرف اقلیمی بودن	war klimaneutral	ist klimaneutral	sein	reg.	—	—
-umweltfreundlich sein	to be eco-friendly	دوستدار محیط زیست بودن	war umweltfreundlich	ist umweltfreundlich	sein	reg.	—	—
+klimaneutral sein	to be climate neutral	بی‌طرف اقلیمی بودن	war klimaneutral	ist klimaneutral gewesen	sein	reg.	—	—
+umweltfreundlich sein	to be eco-friendly	دوستدار محیط زیست بودن	war umweltfreundlich	ist umweltfreundlich gewesen	sein	reg.	—	—
 ausstellen	to exhibit	نمایش دادن	stellte aus	habe ausgestellt	haben	reg. (sep)	—	—
 darstellen	to represent	نمایش دادن	stellte dar	habe dargestellt	haben	reg. (sep)	—	—
 aufführen	to perform	اجرا کردن	führte auf	habe aufgeführt	haben	reg. (sep)	—	—
@@ -130,30 +130,30 @@ entwerfen	to design	طراحی کردن	entwarf	habe entworfen	haben	irr.	—	�
 restaurieren	to restore	بازسازی کردن	restaurierte	habe restauriert	haben	reg.	—	—
 interpretieren	to interpret	تفسیر کردن	interpretierte	habe interpretiert	haben	reg.	—	—
 imitieren	to imitate	تقلید کردن	imitierte	habe imitiert	haben	reg.	—	—
-schaffen	to create	خلق کردن	schuf	habe geschaffen	haben	reg.	—	—
-erschaffen	to create	خلق کردن	erschuf	habe erschaffen	haben	reg.	—	—
+schaffen	to create	خلق کردن	schuf	habe geschaffen	haben	irr.	—	—
+erschaffen	to create	خلق کردن	erschuf	habe erschaffen	haben	irr.	—	—
 vorstellen	to present	معرفی کردن	stellte vor	habe vorgestellt	haben	reg. (sep)	—	—
 ausdrücken	to express	بیان کردن	drückte aus	habe ausgedrückt	haben	reg. (sep)	—	—
 schildern	to describe	توصیف کردن	schilderte	habe geschildert	haben	reg.	—	—
-_existieren	to exist	وجود داشتن	existierte	habe existiert	haben	reg.	—	—
+existieren	to exist	وجود داشتن	existierte	habe existiert	haben	reg.	—	—
 ermöglichen	to enable	ممکن کردن	ermöglichte	habe ermöglicht	haben	reg.	—	—
 verhindern	to prevent	جلوگیری کردن	verhinderte	habe verhindert	haben	reg.	—	—
 verursachen	to cause	باعث شدن	verursachte	habe verursacht	haben	reg.	—	—
-bedeuten	to mean	معنی دادن	bedeutete	hat bedeutet	haben	reg.	—	—
+bedeuten	to mean	معنی دادن	bedeutete	habe bedeutet	haben	reg.	—	—
 voraussetzen	to presuppose	پیش‌فرض بودن	setzte voraus	habe vorausgesetzt	haben	reg. (sep)	—	—
-beruhen	to be based on	مبتنی بودن auf	beruhte	hat beruht	haben	reg.	—	—
-abhängen	to depend on	بستگی داشتن	hing ab	hat abgehangen	haben	reg. (sep)	—	—
+beruhen	to be based on	مبتنی بودن بر	beruhte	habe beruht	haben	reg.	—	—
+abhängen	to depend on	بستگی داشتن	hing ab	habe abgehangen	haben	irr. (sep)	—	—
 zustimmen	to agree	موافقت کردن	stimmte zu	habe zugestimmt	haben	reg. (sep)	—	—
 ablehnen	to reject	رد کردن	lehnte ab	habe abgelehnt	haben	reg. (sep)	—	—
 befürworten	to support	حمایت کردن	befürwortete	habe befürwortet	haben	reg.	—	—
 verlangen	to demand	مطالبه کردن	verlangte	habe verlangt	haben	reg.	—	—
-vorschlagen	to suggest	پیشنهاد کردن	schlug vor	habe vorgeschlagen	haben	reg. (sep)	—	—
+vorschlagen	to suggest	پیشنهاد کردن	schlug vor	habe vorgeschlagen	haben	irr. (sep)	—	—
 empfehlen	to recommend	توصیه کردن	empfahl	habe empfohlen	haben	irr.	—	—
 warnen	to warn	هشدار دادن	warnte	habe gewarnt	haben	reg.	—	—
 aufpassen	to pay attention	توجه کردن	passte auf	habe aufgepasst	haben	reg. (sep)	—	—
 bemerken	to notice	متوجه شدن	bemerkte	habe bemerkt	haben	reg.	—	—
-vergleichen	to compare	مقایسه کردن	verglich	habe verglichen	haben	reg.	—	—
-unterscheiden	to distinguish	تمایز قائل شدن	unterschied	habe unterschieden	haben	reg.	—	—
+vergleichen	to compare	مقایسه کردن	verglich	habe verglichen	haben	irr.	—	—
+unterscheiden	to distinguish	تمایز قائل شدن	unterschied	habe unterschieden	haben	irr.	—	—
 vereinbaren	to agree on	توافق کردن	vereinbarte	habe vereinbart	haben	reg.	—	—
 festlegen	to determine	تعیین کردن	legte fest	habe festgelegt	haben	reg. (sep)	—	—
 berichten	to report	گزارش دادن	berichtete	habe berichtet	haben	reg.	—	—
@@ -164,13 +164,13 @@ zurückgeben	to return	بازگرداندن	gab zurück	habe zurückgegeben	habe
 aufnehmen	to record	ضبط کردن	nahm auf	habe aufgenommen	haben	irr. (sep)	—	—
 wiedergeben	to reproduce	بازتولید کردن	gab wieder	habe wiedergegeben	haben	irr. (sep)	—	—
 übersetzen	to translate	ترجمه کردن	übersetzte	habe übersetzt	haben	reg.	—	—
-übertragen	to transfer	انتقال دادن	übertrug	habe übertragen	haben	reg.	—	—
+übertragen	to transfer	انتقال دادن	übertrug	habe übertragen	haben	irr.	—	—
 anwenden	to apply	اعمال کردن	wandte an	habe angewendet	haben	reg. (sep)	—	—
 einsetzen	to deploy	استقرار دادن	setzte ein	habe eingesetzt	haben	reg. (sep)	—	—
 aufbauen	to build	ساختن	baute auf	habe aufgebaut	haben	reg. (sep)	—	—
-abauen	to dismantle	برچیدن	baute ab	habe abgebaut	haben	reg. (sep)	—	—
+abbauen	to dismantle	برچیدن	baute ab	habe abgebaut	haben	reg. (sep)	—	—
 erweitern	to expand	گسترش دادن	erweiterte	habe erweitert	haben	reg.	—	—
 vergrößern	to enlarge	بزرگ کردن	vergrößerte	habe vergrößert	haben	reg.	—	—
 verkleinern	to reduce	کوچک کردن	verkleinerte	habe verkleinert	haben	reg.	—	—
 vereinfachen	to simplify	ساده کردن	vereinfachte	habe vereinfacht	haben	reg.	—	—
-komplizieren	to complicate	پیچیده کردن	komplizierte	habe kompliziert	haben	reg.	—	—
+erschwern	to make difficult	دشوار کردن	erschwerte	habe erschwert	haben	reg.	—	—

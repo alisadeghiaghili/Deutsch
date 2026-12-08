@@ -1,4 +1,5 @@
 # Wortbildung – Word Formation
+
 # ساخت کلمه
 
 ## Overview / مرور کلی
@@ -14,11 +15,11 @@ German word formation (Wortbildung) creates new words by adding prefixes, suffix
 ### Prefixes that change meaning of verbs:
 
 | Prefix | Meaning | Example | Translation | فارسی |
-|--------|---------|---------|-------------|-------|
+| -------- | --------- | --------- | ------------- | ------- |
 | ver- | change, make | machen -> ver**machen** | to mess up | خراب کردن |
 | be- | make, cause | Arzt -> **be**handeln | to treat | درمان کردن |
-| ent- | remove, reverse |decken -> **ent**decken | to discover | کشف کردن |
-| er- | achieve, result |fahren -> **er**fahren | to experience | تجربه کردن |
+| ent- | remove, reverse | decken -> **ent**decken | to discover | کشف کردن |
+| er- | achieve, result | fahren -> **er**fahren | to experience | تجربه کردن |
 | zer- | destroy, break | legen -> **zer**legen | to dismantle | باز کردن |
 | miss- | wrongly, badly | verstehen -> **miss**verstehen | to misunderstand | سوءتفاهم داشتن |
 | ge- | past participle marker | gemacht | done | انجام شده |
@@ -28,7 +29,7 @@ German word formation (Wortbildung) creates new words by adding prefixes, suffix
 ### Prefixes with nouns and adjectives:
 
 | Prefix | Example | Meaning | فارسی |
-|--------|---------|---------|-------|
+| -------- | --------- | --------- | ------- |
 | un- (negative) | **un**glücklich | unhappy | ناخوشحال |
 | ent- (opposite) | **Ent**wicklung | development | توسعه |
 | erz- (archaic) | **Erz**feind | archenemy | دشمن قسم‌خورده |
@@ -40,7 +41,7 @@ German word formation (Wortbildung) creates new words by adding prefixes, suffix
 ### Noun Suffixes:
 
 | Suffix | Meaning | Example | Meaning | فارسی |
-|--------|---------|---------|---------|-------|
+| -------- | --------- | --------- | --------- | ------- |
 | -ung | feminine nouns | die Zeit**ung** | newspaper | روزنامه |
 | -keit | feminine nouns | die Möglich**keit** | possibility | امکان |
 | -heit | feminine nouns | die Frei**heit** | freedom | آزادی |
@@ -56,7 +57,7 @@ German word formation (Wortbildung) creates new words by adding prefixes, suffix
 ### Adjective Suffixes:
 
 | Suffix | Meaning | Example | Meaning | فارسی |
-|--------|---------|---------|---------|-------|
+| -------- | --------- | --------- | --------- | ------- |
 | -lich | like, related to | freund**lich** | friendly | مهربان |
 | -bar | able to | trink**bar** | drinkable | قابل نوشیدن |
 | -sam | tendency to | fleiß**sam** | diligent | سخت‌کوش |
@@ -69,7 +70,7 @@ German word formation (Wortbildung) creates new words by adding prefixes, suffix
 ### Verb Suffixes:
 
 | Suffix | Meaning | Example | Meaning | فارسی |
-|--------|---------|---------|---------|-------|
+| -------- | --------- | --------- | --------- | ------- |
 | -ieren | foreign verbs | reis**ieren** | to travel | سفر کردن |
 | -eln | diminutive verbs | läch**eln** | to smile | لبخند زدن |
 | -igen | make, cause | befr**igen** | to fertilize | بارور کردن |
@@ -85,7 +86,7 @@ German creates compound nouns by combining two or more words. The **last word** 
 ### Examples:
 
 | Compound | Parts | Meaning | فارسی |
-|----------|-------|---------|-------|
+| ---------- | ------- | --------- | ------- |
 | **Handschuh** | Hand + Schuh | glove (hand-shoe) | دستکش |
 | **Fahrkarte** | fahren + Karte | ticket (drive-card) | بلیط |
 | **Flughafen** | fliegen + Hafen | airport (fly-haven) | فرودگاه |
@@ -100,7 +101,7 @@ German creates compound nouns by combining two or more words. The **last word** 
 ### Rules for compounds:
 
 | Rule | Example | Explanation |
-|------|---------|-------------|
+| ------ | --------- | ------------- |
 | Last word = gender | der **Kühlschrank** (masculine) | From "der Schrank" |
 | Add -s/-es between parts | Hand**s**chuh, Freundschaft | Connecting element |
 | No spaces | Handschuh (not Hand Schuh) | Written as one word |
@@ -111,7 +112,7 @@ German creates compound nouns by combining two or more words. The **last word** 
 ## Verb from Noun / فعل از اسم
 
 | Noun | Verb | Meaning | فارسی |
-|------|------|---------|-------|
+| ------ | ------ | --------- | ------- |
 | die Arbeit | arbeiten | to work | کار کردن |
 | die Wirkung | wirken | to have an effect | تأثیر گذاشتن |
 | die Prüfung | prüfen | to examine | آزمایش کردن |
@@ -121,7 +122,7 @@ German creates compound nouns by combining two or more words. The **last word** 
 ## Noun from Verb / اسم از فعل
 
 | Verb | Noun | Meaning | فارسی |
-|------|------|---------|-------|
+| ------ | ------ | --------- | ------- |
 | lesen | die Lektion | lesson | درس |
 | lernen | das Lernen | learning | یادگیری |
 | studieren | das Studium | studies | تحصیلات |
@@ -133,9 +134,11 @@ German creates compound nouns by combining two or more words. The **last word** 
 ## Examples in Context / مثال‌های در متن
 
 ### Using compounds:
+
 > Ich fahre mit dem **Fahrstuhl** (fahren + Stuhl) in den **Dachgeschoss** (Dach + Geschoss). Dort gibt es ein **Schwimmbad** (schwimmen + Bad). Nach dem **Schwimmen** gehe ich in die **Umkleidekabine** (Umkleide + Kabine).
 
 ### Using prefixes:
+
 > Er **entdeckt** (ent- + decken) eine neue Methode. Er **versucht** (ver- + suchen) es jeden Tag. Er **erklärt** (er- + klären) es seinen **Schülern** (Schüler). Er **bemerkt** (be- + merken) Fortschritte.
 
 ---
@@ -145,7 +148,7 @@ German creates compound nouns by combining two or more words. The **last word** 
 ### Form compound nouns:
 
 | # | Parts | Compound | Meaning |
-|---|-------|----------|---------|
+| --- | ------- | ---------- | --------- |
 | 1 | Haus + Tier | Haustier | pet |
 | 2 | Küche + Zimmer | Wohnküche | living kitchen |
 | 3 | Buch + Laden | Buchladen | bookstore |
@@ -154,7 +157,7 @@ German creates compound nouns by combining two or more words. The **last word** 
 ### Add correct suffix:
 
 | # | Word | Suffix | Result | Meaning |
-|---|------|--------|--------|---------|
+| --- | ------ | -------- | -------- | --------- |
 | 1 | Freund | -schaft | Freundschaft | friendship |
 | 2 | möglich | -keit | Möglichkeit | possibility |
 | 3 | freund | -lich | freundlich | friendly |
@@ -173,6 +176,7 @@ German creates compound nouns by combining two or more words. The **last word** 
 7. Learning word formation helps you **decode unfamiliar words**
 
 **نکات کلیدی:**
+
 1. **اسم‌های مرکب** = کلمه آخر جنسیت و معنا را تعیین می‌کند
 2. **پیشوندها** می‌توانند معنای فعل را کاملاً تغییر دهند
 3. **پسوندها** نوع کلمه را تعیین می‌کنند (اسم، صفت، فعل)

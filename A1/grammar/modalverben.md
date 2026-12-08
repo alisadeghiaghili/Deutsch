@@ -13,14 +13,14 @@ Modal verbs express **ability, necessity, permission, or desire**. They always a
 
 1. The main verb goes to the **end** of the sentence in infinitive form
 2. The modal verb is conjugated and takes position 2
-3. In "du" form, modal verbs have stem vowel changes
+3. In the singular (ich/du/er/sie/es), modal verbs have no personal ending (ich kann, er kann) and most show a stem vowel change (können → kann)
 
 ## Modal Verb Conjugation (Präsens)
 
 ### können (can / to be able to)
 
 | Pronoun | Conjugation |
-|---------|-------------|
+| --------- | ------------- |
 | ich | **kann** |
 | du | **kannst** |
 | er/sie/es | **kann** |
@@ -32,6 +32,7 @@ Modal verbs express **ability, necessity, permission, or desire**. They always a
 **Persian:** می‌توانستن
 
 **Examples:**
+
 - Ich **kann** gut Deutsch sprechen. (من می‌توانم خوب آلمانی صحبت کنم.)
 - **Kannst** du mir helfen? (می‌توانی به من کمک کنی؟)
 - Er **kann** nicht kommen. (او نمی‌تواند بیاید.)
@@ -41,7 +42,7 @@ Modal verbs express **ability, necessity, permission, or desire**. They always a
 ### müssen (must / to have to)
 
 | Pronoun | Conjugation |
-|---------|-------------|
+| --------- | ------------- |
 | ich | **muss** |
 | du | **musst** |
 | er/sie/es | **muss** |
@@ -53,6 +54,7 @@ Modal verbs express **ability, necessity, permission, or desire**. They always a
 **Persian:** باید، مجبور بودن
 
 **Examples:**
+
 - Ich **muss** morgen arbeiten. (باید فردا کار کنم.)
 - **Musst** du jetzt gehen? (باید الان بروی؟)
 - Er **muss** viel lernen. (باید زیاد یاد بگیرد.)
@@ -62,7 +64,7 @@ Modal verbs express **ability, necessity, permission, or desire**. They always a
 ### wollen (to want)
 
 | Pronoun | Conjugation |
-|---------|-------------|
+| --------- | ------------- |
 | ich | **will** |
 | du | **willst** |
 | er/sie/es | **will** |
@@ -74,6 +76,7 @@ Modal verbs express **ability, necessity, permission, or desire**. They always a
 **Persian:** خواستن
 
 **Examples:**
+
 - Ich **will** nach Deutschland fahren. (می‌خواهم به آلمان بروم.)
 - **Willst** du mitkommen? (می‌خواهی همراه بیایی؟)
 - Sie **will** Ärztin werden. (او می‌خواهد پزشک شود.)
@@ -83,7 +86,7 @@ Modal verbs express **ability, necessity, permission, or desire**. They always a
 ### sollen (should / to be supposed to)
 
 | Pronoun | Conjugation |
-|---------|-------------|
+| --------- | ------------- |
 | ich | **soll** |
 | du | **sollst** |
 | er/sie/es | **soll** |
@@ -95,6 +98,7 @@ Modal verbs express **ability, necessity, permission, or desire**. They always a
 **Persian:** باید (توصیه)، قرار بودن
 
 **Examples:**
+
 - Ich **soll** mehr Sport treiben. (باید بیشتر ورزش کنم.)
 - Was **soll** ich machen? (چه کار باید بکنم؟)
 - Er **soll** heute anrufen. (قرار است امروز زنگ بزند.)
@@ -104,7 +108,7 @@ Modal verbs express **ability, necessity, permission, or desire**. They always a
 ### dürfen (to be allowed to / may)
 
 | Pronoun | Conjugation |
-|---------|-------------|
+| --------- | ------------- |
 | ich | **darf** |
 | du | **darfst** |
 | er/sie/es | **darf** |
@@ -116,6 +120,7 @@ Modal verbs express **ability, necessity, permission, or desire**. They always a
 **Persian:** اجازه داشتن، می‌توانستن (اجازه‌ای)
 
 **Examples:**
+
 - Ich **darf** hier nicht rauchen. (اجازه ندارم اینجا سیگار بکشم.)
 - **Darf** ich fragen? (اجازه دارم بپرسم؟)
 - Die Kinder **dürfen** nicht fernsehen. (بچه‌ها اجازه تلویزیون ندارند.)
@@ -125,7 +130,7 @@ Modal verbs express **ability, necessity, permission, or desire**. They always a
 ### mögen (to like)
 
 | Pronoun | Conjugation |
-|---------|-------------|
+| --------- | ------------- |
 | ich | **mag** |
 | du | **magst** |
 | er/sie/es | **mag** |
@@ -137,20 +142,22 @@ Modal verbs express **ability, necessity, permission, or desire**. They always a
 **Persian:** دوست داشتن
 
 **Examples:**
+
 - Ich **mag** Schokolade. (من شکلات را دوست دارم.)
 - **Magst** du Kaffee? (قهوه را دوست داری؟)
 - Er **mag** keine Hunde. (او سگ‌ها را دوست ندارد.)
 
 **Note:** The subjunctive form **möchte** (would like) is more commonly used:
+
 - Ich **möchte** einen Kaffee, bitte. (یک قهوه لطفاً.)
-- **Möchten** Sie etwas trinken? (چیزی می‌نوشید؟)
+- **Möchten** Sie etwas trinken? (چیزی میل دارید؟)
 
 ---
 
 ## Comparison Table
 
 | Modal | English | Persian | Example |
-|-------|---------|---------|---------|
+| ------- | --------- | --------- | --------- |
 | können | can | می‌توانستن | Ich kann schwimmen. |
 | müssen | must | باید | Ich muss arbeiten. |
 | wollen | want | خواستن | Ich will lernen. |
@@ -164,9 +171,11 @@ Modal verbs express **ability, necessity, permission, or desire**. They always a
 ## Sentence Structure with Modals
 
 **Main clause:** Subject + Modal + ... + Infinitive (at end)
+
 - Ich **kann** gut Deutsch **sprechen**.
 
 **Subordinate clause:** ... + dass + Subject + ... + Infinitive + Modal (at end)
+
 - Ich weiß, dass ich gut Deutsch **sprechen kann**.
 
 ---
@@ -181,14 +190,14 @@ Modal verbs express **ability, necessity, permission, or desire**. They always a
 
 1. فعل اصلی در انتهای جمله در حالت مصدری قرار می‌گیرد
 2. فعل مدال صرف شده و جایگاه دوم را می‌گیرد
-3. در فرم "du"، افعال مدال تغییراتی در مصوت ریشه دارند
+3. در مفرد (ich/du/er/sie/es)، افعال مدال شناسه شخصی ندارند (ich kann, er kann) و بیشترشان تغییر مصوت ریشه دارند (können → kann)
 
 ## صرف افعال مدال (زمان حال)
 
 ### können (می‌توانستن)
 
 | ضمیر | صرف |
-|------|------|
+| ------ | ------ |
 | ich | **kann** |
 | du | **kannst** |
 | er/sie/es | **kann** |
@@ -197,6 +206,7 @@ Modal verbs express **ability, necessity, permission, or desire**. They always a
 | sie/Sie | **können** |
 
 **مثال‌ها:**
+
 - Ich **kann** gut Deutsch sprechen. (من می‌توانم خوب آلمانی صحبت کنم.)
 - **Kannst** du mir helfen? (می‌توانی به من کمک کنی؟)
 
@@ -205,7 +215,7 @@ Modal verbs express **ability, necessity, permission, or desire**. They always a
 ### müssen (باید)
 
 | ضمیر | صرف |
-|------|------|
+| ------ | ------ |
 | ich | **muss** |
 | du | **musst** |
 | er/sie/es | **muss** |
@@ -214,6 +224,7 @@ Modal verbs express **ability, necessity, permission, or desire**. They always a
 | sie/Sie | **müssen** |
 
 **مثال‌ها:**
+
 - Ich **muss** morgen arbeiten. (باید فردا کار کنم.)
 - **Musst** du jetzt gehen? (باید الان بروی؟)
 
@@ -222,7 +233,7 @@ Modal verbs express **ability, necessity, permission, or desire**. They always a
 ### wollen (خواستن)
 
 | ضمیر | صرف |
-|------|------|
+| ------ | ------ |
 | ich | **will** |
 | du | **willst** |
 | er/sie/es | **will** |
@@ -231,6 +242,7 @@ Modal verbs express **ability, necessity, permission, or desire**. They always a
 | sie/Sie | **wollen** |
 
 **مثال‌ها:**
+
 - Ich **will** nach Deutschland fahren. (می‌خواهم به آلمان بروم.)
 - **Willst** du mitkommen? (می‌خواهی همراه بیایی؟)
 
@@ -239,7 +251,7 @@ Modal verbs express **ability, necessity, permission, or desire**. They always a
 ### sollen (باید - توصیه)
 
 | ضمیر | صرف |
-|------|------|
+| ------ | ------ |
 | ich | **soll** |
 | du | **sollst** |
 | er/sie/es | **soll** |
@@ -248,6 +260,7 @@ Modal verbs express **ability, necessity, permission, or desire**. They always a
 | sie/Sie | **sollen** |
 
 **مثال‌ها:**
+
 - Ich **soll** mehr Sport treiben. (باید بیشتر ورزش کنم.)
 - Was **soll** ich machen? (چه کار باید بکنم؟)
 
@@ -256,7 +269,7 @@ Modal verbs express **ability, necessity, permission, or desire**. They always a
 ### dürfen (اجازه داشتن)
 
 | ضمیر | صرف |
-|------|------|
+| ------ | ------ |
 | ich | **darf** |
 | du | **darfst** |
 | er/sie/es | **darf** |
@@ -265,6 +278,7 @@ Modal verbs express **ability, necessity, permission, or desire**. They always a
 | sie/Sie | **dürfen** |
 
 **مثال‌ها:**
+
 - Ich **darf** hier nicht rauchen. (اجازه ندارم اینجا سیگار بکشم.)
 - **Darf** ich fragen? (اجازه دارم بپرسم؟)
 
@@ -273,7 +287,7 @@ Modal verbs express **ability, necessity, permission, or desire**. They always a
 ### mögen (دوست داشتن)
 
 | ضمیر | صرف |
-|------|------|
+| ------ | ------ |
 | ich | **mag** |
 | du | **magst** |
 | er/sie/es | **mag** |
@@ -282,10 +296,12 @@ Modal verbs express **ability, necessity, permission, or desire**. They always a
 | sie/Sie | **mögen** |
 
 **مثال‌ها:**
+
 - Ich **mag** Schokolade. (من شکلات را دوست دارم.)
 - **Magst** du Kaffee? (قهوه را دوست داری؟)
 
-**نکته:** فرم ا侷alomی **möchte** (می‌خواهم - مؤدبانه) بیشتر استفاده می‌شود:
+**نکته:** فرم التزامی **möchte** (می‌خواهم - مؤدبانه) بیشتر استفاده می‌شود:
+
 - Ich **möchte** einen Kaffee, bitte. (یک قهوه لطفاً.)
 
 ---
@@ -293,7 +309,7 @@ Modal verbs express **ability, necessity, permission, or desire**. They always a
 ## جدول مقایسه
 
 | مدال | انگلیسی | فارسی | مثال |
-|------|---------|-------|------|
+| ------ | --------- | ------- | ------ |
 | können | can | می‌توانستن | Ich kann schwimmen. |
 | müssen | must | باید | Ich muss arbeiten. |
 | wollen | want | خواستن | Ich will lernen. |
@@ -307,7 +323,9 @@ Modal verbs express **ability, necessity, permission, or desire**. They always a
 ## ساختار جمله با افعال مدال
 
 **جمله اصلی:** فاعل + مدال + ... + مصدر (در انتها)
+
 - Ich **kann** gut Deutsch **sprechen**.
 
 **جمله وابسته:** ... + dass + فاعل + ... + مصدر + مدال (در انتها)
+
 - Ich weiß, dass ich gut Deutsch **sprechen kann**.

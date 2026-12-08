@@ -8,6 +8,7 @@
 ## Listening Skills at A1 Level
 
 At A1 level, you should be able to:
+
 - Understand familiar words and very basic phrases
 - Recognize numbers, times, and dates
 - Understand simple instructions
@@ -18,7 +19,7 @@ At A1 level, you should be able to:
 ### 1. Am Telefon (On the Phone)
 
 | German | English | Persian |
-|--------|---------|---------|
+| -------- | --------- | --------- |
 | **Hallo!** | Hello! | سلام! |
 | **Guten Tag!** | Good day! | روز بخیر! |
 | **Hier ist [Name].** | This is [Name]. | [نام] هستم (تلفن). |
@@ -30,7 +31,7 @@ At A1 level, you should be able to:
 ### 2. Im Restaurant (At the Restaurant)
 
 | German | English | Persian |
-|--------|---------|---------|
+| -------- | --------- | --------- |
 | **Einen Tisch für zwei, bitte.** | A table for two, please. | یک میز برای دو نفر لطفاً. |
 | **Die Speisekarte, bitte.** | The menu, please. | منو لطفاً. |
 | **Ich möchte...** | I would like... | من می‌خواهم... |
@@ -40,7 +41,7 @@ At A1 level, you should be able to:
 ### 3. Nach dem Weg fragen (Asking for Directions)
 
 | German | English | Persian |
-|--------|---------|---------|
+| -------- | --------- | --------- |
 | **Entschuldigung, wo ist...?** | Excuse me, where is...? | ببخشید، کجاست...؟ |
 | **Wie komme ich zum...?** | How do I get to...? | چطور به ... می‌رسم؟ |
 | **Gehen Sie geradeaus.** | Go straight ahead. | مستقیم بروید. |
@@ -51,7 +52,7 @@ At A1 level, you should be able to:
 ### 4. Einkaufen (Shopping)
 
 | German | English | Persian |
-|--------|---------|---------|
+| -------- | --------- | --------- |
 | **Kann ich Ihnen helfen?** | Can I help you? | می‌توانم کمکتان کنم؟ |
 | **Ich suche...** | I'm looking for... | دنبال ... می‌گردم. |
 | **Wie viel kostet das?** | How much does that cost? | آن چقدر است؟ |
@@ -62,7 +63,7 @@ At A1 level, you should be able to:
 ### 5. Sich vorstellen (Self-Introduction)
 
 | German | English | Persian |
-|--------|---------|---------|
+| -------- | --------- | --------- |
 | **Wie heißen Sie?** | What is your name? | اسم شما چیست؟ |
 | **Ich heiße...** | My name is... | اسم من ... است. |
 | **Woher kommen Sie?** | Where are you from? | از کجا آمده‌اید؟ |
@@ -99,6 +100,7 @@ At A1 level, you should be able to:
 ## مهارت‌های شنیداری در سطح A1
 
 در سطح A1، شما باید بتوانید:
+
 - کلمات آشنا و عبارات بسیار پایه را درک کنید
 - اعداد، زمان‌ها و تاریخ‌ها را تشخیص دهید
 - دستورالعمل‌های ساده را درک کنید
@@ -109,7 +111,7 @@ At A1 level, you should be able to:
 ### ۱. در تلفن
 
 | آلمانی | انگلیسی | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | **Hallo!** | Hello! | سلام! |
 | **Guten Tag!** | Good day! | روز بخیر! |
 | **Hier ist [Name].** | This is [Name]. | [نام] هستم (تلفن). |
@@ -120,7 +122,7 @@ At A1 level, you should be able to:
 ### ۲. در رستوران
 
 | آلمانی | انگلیسی | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | **Einen Tisch für zwei, bitte.** | A table for two, please. | یک میز برای دو نفر لطفاً. |
 | **Die Speisekarte, bitte.** | The menu, please. | منو لطفاً. |
 | **Ich möchte...** | I would like... | من می‌خواهم... |
@@ -129,7 +131,7 @@ At A1 level, you should be able to:
 ### ۳. پرسیدن آدرس
 
 | آلمانی | انگلیسی | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | **Entschuldigung, wo ist...?** | Excuse me, where is...? | ببخشید، کجاست...؟ |
 | **Wie komme ich zum...?** | How do I get to...? | چطور به ... می‌رسم؟ |
 | **Gehen Sie geradeaus.** | Go straight ahead. | مستقیم بروید. |
@@ -138,7 +140,7 @@ At A1 level, you should be able to:
 ### ۴. خرید کردن
 
 | آلمانی | انگلیسی | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | **Kann ich Ihnen helfen?** | Can I help you? | می‌توانم کمکتان کنم؟ |
 | **Ich suche...** | I'm looking for... | دنبال ... می‌گردم. |
 | **Wie viel kostet das?** | How much does that cost? | آن چقدر است؟ |
@@ -147,7 +149,7 @@ At A1 level, you should be able to:
 ### ۵. معرفی خود
 
 | آلمانی | انگلیسی | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | **Wie heißen Sie?** | What is your name? | اسم شما چیست؟ |
 | **Ich heiße...** | My name is... | اسم من ... است. |
 | **Woher kommen Sie?** | Where are you from? | از کجا آمده‌اید؟ |

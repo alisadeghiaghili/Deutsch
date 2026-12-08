@@ -13,7 +13,7 @@
 ### Structure | ساختار
 
 | Tense (Original) | Konjunktiv I Form | Example |
-|---|---|---|
+| --- | --- | --- |
 | **Präsens** | sein + habe + werden (bare stem for others) | Er sagt, er **sei** krank. |
 | **Perfekt** | habe/sein + Partizip II | Sie sagt, sie **habe** das Buch gelesen. |
 | **Plusquamperfekt** | habe/sein (Konj. II) + Partizip II | Er sagt, er **habe** das gesehen. |
@@ -35,7 +35,7 @@ Direct:    "Ich habe es gelesen."  →  Er sagt, er habe es gelesen.
 When Konjunktiv I form equals Indikativ (e.g., *ich*, *wir*, *ihr* forms), use **würde + Infinitiv** as alternative:
 
 | Person | Indikativ | Konj. I | Problem? | Alternative |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | ich | ich bin | ich sei | No | – |
 | du | du bist | du seist | No | – |
 | er/sie/es | er ist | er sei | No | – |
@@ -54,7 +54,7 @@ When Konjunktiv I form equals Indikativ (e.g., *ich*, *wir*, *ihr* forms), use *
 ### Comparison | مقایسه
 
 | Context | Preference | Example |
-|---|---|---|
+| --- | --- | --- |
 | **Spoken German** | würde + Infinitiv | Er sagt, er **würde** morgen kommen. |
 | **Written German (newspapers)** | Konjunktiv I | Er sagte, er **komme** morgen. |
 | **Academic writing** | Konjunktiv I | Die Studie zeigt, dass das Ergebnis **signifikant** sei. |
@@ -81,7 +81,7 @@ Würde-Form: Er sagt, er würde Arzt sein.           ← less formal
 ### Key Difference | تفاوت کلیدی
 
 | Form | Register | Nuance |
-|---|---|---|
+| --- | --- | --- |
 | **Konjunktiv I** | Formal / Written | Distances speaker from the claim |
 | **würde + Infinitiv** | Neutral / Semi-formal | Same distancing, more modern |
 | **Indikativ** | Informal / Spoken | No distancing; speaker may endorse the claim |
@@ -118,7 +118,7 @@ Sie behauptete, sie kenne den Weg nicht.
 ## 5. Summary Table | جدول خلاصه
 
 | Rule | Example | Note |
-|---|---|---|
+| --- | --- | --- |
 | Reported speech uses Konj. I | Er sagt, er **sei** krank. | Standard in written German |
 | Ambiguous forms → würde + Inf. | Er sagt, er **würde** kommen. | When Konj. I = Indikativ |
 | Spoken German prefers Indikativ | Er sagt, er kommt. | Casual registers |

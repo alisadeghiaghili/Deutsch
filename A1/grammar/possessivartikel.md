@@ -8,7 +8,7 @@
 ## Possessive Pronouns
 
 | Person | Nominativ | Meaning |
-|--------|-----------|---------|
+| -------- | ----------- | --------- |
 | ich | **mein** | my / من |
 | du | **dein** | your (informal) / تو |
 | er | **sein** | his / او (مذکر) |
@@ -24,7 +24,7 @@
 ### mein (my)
 
 | Case | Maskulin | Feminin | Neutral | Plural |
-|------|----------|---------|---------|--------|
+| ------ | ---------- | --------- | --------- | -------- |
 | Nominativ | mein | meine | mein | meine |
 | Akkusativ | meinen | meine | mein | meine |
 | Dativ | meinem | meiner | meinem | meinen(+n) |
@@ -33,7 +33,7 @@
 ### dein (your - informal)
 
 | Case | Maskulin | Feminin | Neutral | Plural |
-|------|----------|---------|---------|--------|
+| ------ | ---------- | --------- | --------- | -------- |
 | Nominativ | dein | deine | dein | deine |
 | Akkusativ | deinen | deine | dein | deine |
 | Dativ | deinem | deiner | deinem | deinen(+n) |
@@ -42,7 +42,7 @@
 ### sein (his/its)
 
 | Case | Maskulin | Feminin | Neutral | Plural |
-|------|----------|---------|---------|--------|
+| ------ | ---------- | --------- | --------- | -------- |
 | Nominativ | sein | seine | sein | seine |
 | Akkusativ | seinen | seine | sein | seine |
 | Dativ | seinem | seiner | seinem | seinen(+n) |
@@ -51,7 +51,7 @@
 ### ihr (her)
 
 | Case | Maskulin | Feminin | Neutral | Plural |
-|------|----------|---------|---------|--------|
+| ------ | ---------- | --------- | --------- | -------- |
 | Nominativ | ihr | ihre | ihr | ihre |
 | Akkusativ | ihren | ihre | ihr | ihre |
 | Dativ | ihrem | ihrer | ihrem | ihren(+n) |
@@ -60,7 +60,7 @@
 ### unser (our)
 
 | Case | Maskulin | Feminin | Neutral | Plural |
-|------|----------|---------|---------|--------|
+| ------ | ---------- | --------- | --------- | -------- |
 | Nominativ | unser | unsere | unser | unsere |
 | Akkusativ | unseren | unsere | unser | unsere |
 | Dativ | unserem | unserer | unserem | unseren(+n) |
@@ -69,7 +69,7 @@
 ### euer (your - plural)
 
 | Case | Maskulin | Feminin | Neutral | Plural |
-|------|----------|---------|---------|--------|
+| ------ | ---------- | --------- | --------- | -------- |
 | Nominativ | euer | eure | euer | eure |
 | Akkusativ | euren | eure | euer | eure |
 | Dativ | eurem | eurer | eurem | euren(+n) |
@@ -78,7 +78,7 @@
 ### ihr (their)
 
 | Case | Maskulin | Feminin | Neutral | Plural |
-|------|----------|---------|---------|--------|
+| ------ | ---------- | --------- | --------- | -------- |
 | Nominativ | ihr | ihre | ihr | ihre |
 | Akkusativ | ihren | ihre | ihr | ihre |
 | Dativ | ihrem | ihrer | ihrem | ihren(+n) |
@@ -87,7 +87,7 @@
 ## Examples
 
 | German | English | Persian |
-|--------|---------|---------|
+| -------- | --------- | --------- |
 | Das ist **mein** Buch. | That is my book. | آن کتاب من است. |
 | Das ist **mein** Vater. | That is my father. | آن پدر من است. |
 | Das ist **meine** Mutter. | That is my mother. | آن مادر من است. |
@@ -104,7 +104,7 @@
 ## ضمایر ملکی
 
 | شخص | نومیناتیو | معنی |
-|------|-----------|------|
+| ------ | ----------- | ------ |
 | ich | **mein** | من |
 | du | **dein** | تو |
 | er | **sein** | او (مذکر) |
@@ -120,7 +120,7 @@
 ### mein (من)
 
 | حالت | مذکر | مؤنث | خنثی | جمع |
-|------|------|------|------|-----|
+| ------ | ------ | ------ | ------ | ----- |
 | نومیناتیو | mein | meine | mein | meine |
 | آکوزاتیو | meinen | meine | mein | meine |
 | داتیو | meinem | meiner | meinem | meinen(+n) |
@@ -129,7 +129,7 @@
 ### dein (تو)
 
 | حالت | مذکر | مؤنث | خنثی | جمع |
-|------|------|------|------|-----|
+| ------ | ------ | ------ | ------ | ----- |
 | نومیناتیو | dein | deine | dein | deine |
 | آکوزاتیو | deinen | deine | dein | deine |
 | داتیو | deinem | deiner | deinem | deinen(+n) |
@@ -138,7 +138,7 @@
 ### sein (او - مذکر)
 
 | حالت | مذکر | مؤنث | خنثی | جمع |
-|------|------|------|------|-----|
+| ------ | ------ | ------ | ------ | ----- |
 | نومیناتیو | sein | seine | sein | seine |
 | آکوزاتیو | seinen | seine | sein | seine |
 | داتیو | seinem | seiner | seinem | seinen(+n) |
@@ -147,7 +147,7 @@
 ### ihr (او - مؤنث)
 
 | حالت | مذکر | مؤنث | خنثی | جمع |
-|------|------|------|------|-----|
+| ------ | ------ | ------ | ------ | ----- |
 | نومیناتیو | ihr | ihre | ihr | ihre |
 | آکوزاتیو | ihren | ihre | ihr | ihre |
 | داتیو | ihrem | ihrer | ihrem | ihren(+n) |
@@ -156,7 +156,7 @@
 ### unser (ما)
 
 | حالت | مذکر | مؤنث | خنثی | جمع |
-|------|------|------|------|-----|
+| ------ | ------ | ------ | ------ | ----- |
 | نومیناتیو | unser | unsere | unser | unsere |
 | آکوزاتیو | unseren | unsere | unser | unsere |
 | داتیو | unserem | unserer | unserem | unseren(+n) |
@@ -165,7 +165,7 @@
 ## مثال‌ها
 
 | آلمانی | انگلیسی | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | Das ist **mein** Buch. | That is my book. | آن کتاب من است. |
 | Das ist **meine** Mutter. | That is my mother. | آن مادر من است. |
 | Das ist **mein** Kind. | That is my child. | آن بچه من است. |

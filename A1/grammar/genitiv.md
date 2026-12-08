@@ -12,20 +12,21 @@ The **Genitiv** case indicates **possession** or **belonging**. It answers the q
 ## Articles in Genitiv
 
 | Gender | Nominativ | Akkusativ | Dativ | **Genitiv** |
-|--------|-----------|-----------|-------|-------------|
+| -------- | ----------- | ----------- | ------- | ------------- |
 | Maskulin | der | den | dem | **des (+s/es)** |
 | Feminin | die | die | der | **der** |
 | Neutral | das | das | dem | **des (+s/es)** |
 | Plural | die | die | den(+n) | **der** |
 
 **Rules:**
+
 - Maskulin & Neutral: Add **-s** (short words) or **-es** (words ending in -s, -ß, -x, -z, -ces)
 - Feminin & Plural: No change (same as Nominativ)
 
 ## Genitiv Examples
 
 | German | English | Persian |
-|--------|---------|---------|
+| -------- | --------- | --------- |
 | Das ist das Auto **des Mannes**. | That is the man's car. | آن ماشین مرد است. |
 | Das ist das Auto **der Frau**. | That is the woman's car. | آن ماشین زن است. |
 | Das ist das Auto **des Kindes**. | That is the child's car. | آن ماشین کودک است. |
@@ -34,7 +35,7 @@ The **Genitiv** case indicates **possession** or **belonging**. It answers the q
 ## Noun Endings in Genitiv
 
 | Ending Rule | Example | Genitiv |
-|-------------|---------|---------|
+| ------------- | --------- | --------- |
 | Most nouns | der Mann | des Mann**es** |
 | Nouns ending in -el/-er | der Lehrer | des Lehrer(s) |
 | Nouns ending in -en | der Student | des Student**en** |
@@ -45,7 +46,7 @@ The **Genitiv** case indicates **possession** or **belonging**. It answers the q
 ## Possessive Pronouns in Genitiv
 
 | Nominativ | Genitiv | Example |
-|-----------|---------|---------|
+| ----------- | --------- | --------- |
 | ich | mein | Das ist **mein** Buch. (That is my book.) |
 | du | dein | Das ist **dein** Buch. (That is your book.) |
 | er | sein | Das ist **sein** Buch. (That is his book.) |
@@ -59,7 +60,7 @@ The **Genitiv** case indicates **possession** or **belonging**. It answers the q
 ## Genitiv Prepositions
 
 | Preposition | English | Persian | Example |
-|-------------|---------|---------|---------|
+| ------------- | --------- | --------- | --------- |
 | wegen | because of | به خاطر | wegen des Wetters |
 | trotz | despite | علی رغم | trotz des Regens |
 | statt | instead of | به جای | statt des Autos |
@@ -68,7 +69,7 @@ The **Genitiv** case indicates **possession** or **belonging**. It answers the q
 ## "Wessen?" Questions
 
 | German | English | Persian |
-|--------|---------|---------|
+| -------- | --------- | --------- |
 | **Wessen** Buch ist das? | Whose book is that? | آن کتاب مال چه کسی است؟ |
 | **Wessen** Auto ist das? | Whose car is that? | آن ماشین مال چه کسی است？ |
 | **Wessen** Kinder spielen? | Whose children are playing? | بچه‌های چه کسی بازی می‌کنند؟ |
@@ -76,7 +77,7 @@ The **Genitiv** case indicates **possession** or **belonging**. It answers the q
 ## Common Genitiv Patterns
 
 | German | English | Persian |
-|--------|---------|---------|
+| -------- | --------- | --------- |
 | Das ist das Haus **meines Vaters**. | That is my father's house. | آن خانه پدرم است. |
 | Das ist die Wohnung **meiner Mutter**. | That is my mother's apartment. | آن آپارتمان مادرم است. |
 | Das sind die Kinder **meines Freundes**. | Those are my friend's children. | آنها بچه‌های دوستم هستند. |
@@ -87,7 +88,7 @@ The **Genitiv** case indicates **possession** or **belonging**. It answers the q
 In spoken German, **"von + Dativ"** is often used instead of Genitiv:
 
 | Genitiv (Written/Formal) | von + Dativ (Spoken/Informal) |
-|--------------------------|-------------------------------|
+| -------------------------- | ------------------------------- |
 | Das ist das Auto **des Mannes**. | Das ist das Auto **von dem Mann**. |
 | Das ist das Buch **des Lehrers**. | Das ist das Buch **von dem Lehrer**. |
 | Das ist die Wohnung **meines Freundes**. | Das ist die Wohnung **von meinem Freund**. |
@@ -103,20 +104,21 @@ In spoken German, **"von + Dativ"** is often used instead of Genitiv:
 ## حروف تعریف در ژنیتیو
 
 | جنسیت | نومیناتیو | آکوزاتیو | داتیو | **ژنیتیو** |
-|--------|-----------|-----------|-------|-------------|
+| -------- | ----------- | ----------- | ------- | ------------- |
 | مذکر | der | den | dem | **des (+s/es)** |
 | مؤنث | die | die | der | **der** |
 | خنثی | das | das | dem | **des (+s/es)** |
 | جمع | die | die | den(+n) | **der** |
 
 **قوانین:**
+
 - مذکر و خنثی: **-s** (کلمات کوتاه) یا **-es** (کلماتی که به -s، -ß، -x، -z ختم می‌شوند) اضافه می‌شود
 - مؤنث و جمع: تغییری نمی‌کند (مثل نومیناتیو)
 
 ## مثال‌های ژنیتیو
 
 | آلمانی | انگلیسی | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | Das ist das Auto **des Mannes**. | That is the man's car. | آن ماشین مرد است. |
 | Das ist das Auto **der Frau**. | That is the woman's car. | آن ماشین زن است. |
 | Das ist das Auto **des Kindes**. | That is the child's car. | آن ماشین کودک است. |
@@ -125,7 +127,7 @@ In spoken German, **"von + Dativ"** is often used instead of Genitiv:
 ## پایان اسم‌ها در ژنیتیو
 
 | قانون | مثال | ژنیتیو |
-|--------|------|--------|
+| -------- | ------ | -------- |
 | بیشتر اسم‌ها | der Mann | des Mann**es** |
 | اسم‌هایی که به -el/-er ختم می‌شوند | der Lehrer | des Lehrer(s) |
 | اسم‌هایی که به -en ختم می‌شوند | der Student | des Student**en** |
@@ -135,7 +137,7 @@ In spoken German, **"von + Dativ"** is often used instead of Genitiv:
 ## حروف اضافه ژنیتیو
 
 | حرف اضافه | انگلیسی | فارسی | مثال |
-|-----------|---------|-------|------|
+| ----------- | --------- | ------- | ------ |
 | wegen | because of | به خاطر | wegen des Wetters |
 | trotz | despite | علی رغم | trotz des Regens |
 | statt | instead of | به جای | statt des Autos |
@@ -144,7 +146,7 @@ In spoken German, **"von + Dativ"** is often used instead of Genitiv:
 ## سؤالات "wessen?"
 
 | آلمانی | انگلیسی | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | **Wessen** Buch ist das? | Whose book is that? | آن کتاب مال چه کسی است؟ |
 | **Wessen** Auto ist das? | Whose car is that? | آن ماشین مال چه کسی است؟ |
 | **Wessen** Kinder spielen? | Whose children are playing? | بچه‌های چه کسی بازی می‌کنند؟ |
@@ -154,7 +156,7 @@ In spoken German, **"von + Dativ"** is often used instead of Genitiv:
 در مکالمات آلمانی، اغلب به جای ژنیتیو از **"von + داتیو"** استفاده می‌شود:
 
 | ژنیتیو (نوشتاری/رسمی) | von + داتیو (گفتاری/غیررسمی) |
-|--------------------------|-------------------------------|
+| -------------------------- | ------------------------------- |
 | Das ist das Auto **des Mannes**. | Das ist das Auto **von dem Mann**. |
 | Das ist das Buch **des Lehrers**. | Das ist das Buch **von dem Lehrer**. |
 | Das ist die Wohnung **meines Freundes**. | Das ist die Wohnung **von meinem Freund**. |

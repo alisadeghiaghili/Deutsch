@@ -1,4 +1,5 @@
 # Passiv Extended – Advanced Passive Voice
+
 # مجهول پیشرفته – صیغه مجهول پیشرفته
 
 ## What is Passive? / مجهول چیست؟
@@ -14,7 +15,7 @@ The passive voice focuses on the action rather than the doer. It is formed with 
 **Structure:** Subject + werden + Partizip II (+ von + Agent)
 
 | German | English | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | Das Haus **wird** gebaut. | The house is being built. | خانه در حال ساخته شدن است. |
 | Das Auto **wird** repariert. | The car is being repaired. | ماشین در حال تعمیر شدن است. |
 | Die Briefe **werden** geschrieben. | The letters are being written. | نامه‌ها در حال نوشته شدن هستند. |
@@ -24,7 +25,7 @@ The passive voice focuses on the action rather than the doer. It is formed with 
 ### With Agent (von + Dative):
 
 | German | English | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | Das Haus **wird** **von dem Architekten** entworfen. | The house is being designed by the architect. | خانه توسط مهندس طراحی می‌شود. |
 | Die Gäste **werden** **von der Gastgeberin** begrüßt. | The guests are being welcomed by the hostess. | مهمان‌ها توسط میزبان خوش‌آمد گفته می‌شوند. |
 | Das Buch **wird** **von einem berühmten Autor** geschrieben. | The book is being written by a famous author. | کتاب توسط یک نویسنده مشهور نوشته می‌شود. |
@@ -36,7 +37,7 @@ The passive voice focuses on the action rather than the doer. It is formed with 
 **Structure:** Subject + sein + Partizip II
 
 | Vorgangspassiv (Process) | Zustandspassiv (State) |
-|--------------------------|----------------------|
+| -------------------------- | ---------------------- |
 | Das Fenster **wird** geöffnet. | Das Fenster **ist** geöffnet. |
 | Die Tür **wird** geschlossen. | Die Tür **ist** geschlossen. |
 | Das Buch **wird** gelesen. | Das Buch **ist** gelesen. |
@@ -45,7 +46,7 @@ The passive voice focuses on the action rather than the doer. It is formed with 
 **Meaning difference:**
 
 | Vorgangspassiv | Zustandspassiv |
-|----------------|----------------|
+| ---------------- | ---------------- |
 | The window is being opened (process) | The window is open (result) |
 | در حال باز شدن (فرآیند) | باز شده (نتیجه) |
 
@@ -56,7 +57,7 @@ The passive voice focuses on the action rather than the doer. It is formed with 
 **Structure:** Subject + Modal + Partizip II + werden
 
 | German | English | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | Das **muss** gemacht **werden**. | That must be done. | باید انجام شود. |
 | Das **kann** nicht repariert **werden**. | That cannot be repaired. | نمی‌توان آن را تعمیر کرد. |
 | Das **soll** sofort erledigt **werden**. | That should be done immediately. | باید فوراً انجام شود. |
@@ -68,7 +69,7 @@ The passive voice focuses on the action rather than the doer. It is formed with 
 ## Passive in Different Tenses / مجهول در زمان‌های مختلف
 
 | Tense | Structure | Example | فارسی |
-|-------|-----------|---------|-------|
+| ------- | ----------- | --------- | ------- |
 | **Präsens** | wird + PP | Das Auto **wird** repariert. | ماشین تعمیر می‌شود. |
 | **Präteritum** | wurde + PP | Das Auto **wurde** repariert. | ماشین تعمیر شد. |
 | **Perfekt** | ist + worden + PP | Das Auto **ist** repariert **worden**. | ماشین تعمیر شده است. |
@@ -83,13 +84,14 @@ The passive voice focuses on the action rather than the doer. It is formed with 
 **Structure:** Man + Partizip II (active meaning, passive form)
 
 | Active (with man) | Passive equivalent |
-|--------------------|--------------------|
+| -------------------- | -------------------- |
 | **Man spricht** Deutsch. | Deutsch **wird** gesprochen. |
 | **Man verkauft** Brot. | Brot **wird** verkauft. |
 | **Man braucht** Geduld. | Geduld **wird** gebraucht. |
 | **Man isst** hier gut. | Hier **wird** gut gegessen. |
 
 **When to use Man-Passive:**
+
 - For general statements about what happens in a place
 - When the doer is unknown or unimportant
 - In scientific or formal writing
@@ -101,7 +103,7 @@ The passive voice focuses on the action rather than the doer. It is formed with 
 ### Verbs that commonly appear in passive:
 
 | Verb | Active | Passive | فارسی |
-|------|--------|---------|-------|
+| ------ | -------- | --------- | ------- |
 | bauen | Man baut ein Haus. | Ein Haus **wird** gebaut. | خانه ساخته می‌شود. |
 | machen | Man macht das. | Das **wird** gemacht. | آن انجام می‌شود. |
 | sagen | Man sagt das. | Das **wird** gesagt. | آن گفته می‌شود. |
@@ -114,7 +116,7 @@ The passive voice focuses on the action rather than the doer. It is formed with 
 ## Passiv vs. Active – When to Use Which / مجهول در مقابل معلوم
 
 | Use Active When | Use Passive When |
-|-----------------|------------------|
+| ----------------- | ------------------ |
 | The doer is important | The doer is unknown/unimportant |
 | The action is the focus | The result is the focus |
 | Informal writing | Formal/scientific writing |
@@ -125,11 +127,13 @@ The passive voice focuses on the action rather than the doer. It is formed with 
 ## Examples in Context / مثال‌های در متن
 
 ### News report:
+
 > **Ein neues Krankenhaus wird gebaut.** Die Bauarbeiten wurden im Januar begonnen und werden voraussichtlich nächstes Jahr abgeschlossen. Das Krankenhaus **wird** von der Stadtverwaltung **finanziert**.
 
 **Translation:** یک بیمارستان جدید در حال ساخته شدن است. عملیات ساخت در ژانویه آغاز شد و انتظار می‌رود سال آینده به پایان برسد. بیمارستان توسط شهرداری تأمین مالی می‌شود.
 
 ### Instructions:
+
 > Das Auto **muss** repariert **werden**. Der Motor **kann** nicht selbst repariert **werden**. Sie **sollten** eine Werkstatt **aufsuchen**.
 
 **Translation:** ماشین باید تعمیر شود. موتور نمی‌تواند خودش تعمیر شود. شما باید به تعمیرگاه مراجعه کنید.
@@ -141,7 +145,7 @@ The passive voice focuses on the action rather than the doer. It is formed with 
 ### Change to passive:
 
 | Active | Passive | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | Man baut das Haus. | Das Haus wird gebaut. | خانه ساخته می‌شود. |
 | Man verkauft das Auto. | Das Auto wird verkauft. | ماشین فروخته می‌شود. |
 | Man liest das Buch. | Das Buch wird gelesen. | کتاب خوانده می‌شود. |
@@ -151,7 +155,7 @@ The passive voice focuses on the action rather than the doer. It is formed with 
 ### Fill in the blanks:
 
 | # | German | Answer | English |
-|---|--------|--------|---------|
+| --- | -------- | -------- | --------- |
 | 1 | Das muss ___ werden. | gemacht | That must be done. |
 | 2 | Das Auto ist ___ worden. | repariert | The car has been repaired. |
 | 3 | Das Haus wird ___ Architekten gebaut. | von dem | The house is being built by the architect. |
@@ -169,6 +173,7 @@ The passive voice focuses on the action rather than the doer. It is formed with 
 6. The agent is introduced with **von + Dative**
 
 **نکات کلیدی:**
+
 1. مجهول فرآیندی (werden + PP) = فرآیند/عمل
 2. مجهول حالتی (sein + PP) = نتیجه/حالت
 3. افعال مدال قبل از صیغه سوم قرار می‌گیرند، werden به انتهای جمله می‌رود

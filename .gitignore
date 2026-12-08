@@ -24,3 +24,7 @@ desktop.ini
 *.temp
 *.log
 package-lock.json
+
+# Python
+__pycache__/
+*.pyc

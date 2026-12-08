@@ -19,7 +19,7 @@ The **Dativ** case is used for the **indirect object** — the person or thing t
 ## Articles in Dativ
 
 | Gender | Nominativ | Akkusativ | **Dativ** |
-|--------|-----------|-----------|-----------|
+| -------- | ----------- | ----------- | ----------- |
 | Maskulin | der | den | **dem** |
 | Feminin | die | die | **der** |
 | Neutral | das | das | **dem** |
@@ -30,7 +30,7 @@ The **Dativ** case is used for the **indirect object** — the person or thing t
 ## Personal Pronouns in Dativ
 
 | Nominativ | Akkusativ | **Dativ** |
-|-----------|-----------|-----------|
+| ----------- | ----------- | ----------- |
 | ich | mich | **mir** |
 | du | dich | **dir** |
 | er | ihn | **ihm** |
@@ -44,7 +44,7 @@ The **Dativ** case is used for the **indirect object** — the person or thing t
 ## Examples with Indirect Object
 
 | German | English | Persian | Indirect Object |
-|--------|---------|---------|-----------------|
+| -------- | --------- | --------- | ----------------- |
 | Ich gebe **dem Mann** das Buch. | I give the man the book. | من کتاب را به مرد می‌دهم. | dem Mann [Dat] |
 | Ich gebe **der Frau** das Buch. | I give the woman the book. | من کتاب را به زن می‌دهم. | der Frau [Dat] |
 | Ich gebe **dem Kind** das Buch. | I give the child the book. | من کتاب را به کودک می‌دهم. | dem Kind [Dat] |
@@ -53,7 +53,7 @@ The **Dativ** case is used for the **indirect object** — the person or thing t
 ## Verbs that Take Dativ
 
 | Verb | English | Persian | Example |
-|------|---------|---------|---------|
+| ------ | --------- | --------- | --------- |
 | helfen | to help | کمک کردن | Ich helfe **dem Mann**. |
 | danken | to thank | تشکر کردن | Ich danke **dir**. |
 | gefallen | to please | خوش آمدن | Das gefällt **mir**. |
@@ -71,7 +71,7 @@ The **Dativ** case is used for the **indirect object** — the person or thing t
 ## Dativ Prepositions
 
 | Preposition | English | Persian | Example |
-|-------------|---------|---------|---------|
+| ------------- | --------- | --------- | --------- |
 | aus | from/out of | از | aus Deutschland |
 | bei | at/near | در نزد | bei mir |
 | mit | with | با | mit dem Bus |
@@ -83,7 +83,7 @@ The **Dativ** case is used for the **indirect object** — the person or thing t
 ### Examples with Dativ Prepositions
 
 | German | English | Persian |
-|--------|---------|---------|
+| -------- | --------- | --------- |
 | Ich komme **aus Deutschland**. | I come from Germany. | من از آلمان آمده‌ام. |
 | Ich wohne **bei meinen Eltern**. | I live with my parents. | من با والدینم زندگی می‌کنم. |
 | Ich fahre **mit dem Bus**. | I go by bus. | من با اتوبوس می‌روم. |
@@ -97,7 +97,7 @@ The **Dativ** case is used for the **indirect object** — the person or thing t
 The question word **"wem"** (to whom?) is used to ask about the indirect object (Dativ).
 
 | German | English | Persian |
-|--------|---------|---------|
+| -------- | --------- | --------- |
 | **Wem** gehörst du? | To whom do you belong? | مال چه کسی هستی؟ |
 | **Wem** hilfst du? | Whom are you helping? | به چه کسی کمک می‌کنی؟ |
 | **Wem** gibst du das Buch? | To whom do you give the book? | کتاب را به چه کسی می‌دهی؟ |
@@ -106,7 +106,7 @@ The question word **"wem"** (to whom?) is used to ask about the indirect object 
 ## Dativ vs. Akkusativ Comparison
 
 | Akkusativ (Direct Object) | Dativ (Indirect Object) |
-|--------------------------|------------------------|
+| -------------------------- | ------------------------ |
 | Ich sehe **den Mann**. (I see the man.) | Ich gebe **dem Mann** das Buch. (I give the man the book.) |
 | **Wohin** gehst du? (Where to?) | **Wo** bist du? (Where?) |
 | Movement/Direction | Location/Recipient |
@@ -114,7 +114,7 @@ The question word **"wem"** (to whom?) is used to ask about the indirect object 
 ## Example Sentences
 
 | German | English | Persian |
-|--------|---------|---------|
+| -------- | --------- | --------- |
 | Ich gebe **dem Lehrer** die Hausaufgabe. | I give the teacher the homework. | من تکلیف را به معلم می‌دهم. |
 | Er hilft **der Frau**. | He helps the woman. | او به زن کمک می‌کند. |
 | Das Geschenk ist **für das Kind**. | The gift is for the child. | هدیه برای کودک است. |
@@ -141,7 +141,7 @@ The question word **"wem"** (to whom?) is used to ask about the indirect object 
 ## حروف تعریف در داتیو
 
 | جنسیت | نومیناتیو | آکوزاتیو | **داتیو** |
-|--------|-----------|-----------|-----------|
+| -------- | ----------- | ----------- | ----------- |
 | مذکر | der | den | **dem** |
 | مؤنث | die | die | **der** |
 | خنثی | das | das | **dem** |
@@ -152,7 +152,7 @@ The question word **"wem"** (to whom?) is used to ask about the indirect object 
 ## ضمایر شخصی در داتیو
 
 | نومیناتیو | آکوزاتیو | **داتیو** |
-|-----------|-----------|-----------|
+| ----------- | ----------- | ----------- |
 | ich | mich | **mir** |
 | du | dich | **dir** |
 | er | ihn | **ihm** |
@@ -166,7 +166,7 @@ The question word **"wem"** (to whom?) is used to ask about the indirect object 
 ## مثال‌ها با مفعول غیرمستقیم
 
 | آلمانی | انگلیسی | فارسی | مفعول غیرمستقیم |
-|--------|---------|-------|-----------------|
+| -------- | --------- | ------- | ----------------- |
 | Ich gebe **dem Mann** das Buch. | I give the man the book. | من کتاب را به مرد می‌دهم. | dem Mann [Dat] |
 | Ich gebe **der Frau** das Buch. | I give the woman the book. | من کتاب را به زن می‌دهم. | der Frau [Dat] |
 | Ich gebe **dem Kind** das Buch. | I give the child the book. | من کتاب را به کودک می‌دهم. | dem Kind [Dat] |
@@ -175,7 +175,7 @@ The question word **"wem"** (to whom?) is used to ask about the indirect object 
 ## افعالی که داتیو می‌گیرند
 
 | فعل | انگلیسی | فارسی | مثال |
-|------|---------|-------|------|
+| ------ | --------- | ------- | ------ |
 | helfen | to help | کمک کردن | Ich helfe **dem Mann**. |
 | danken | to thank | تشکر کردن | Ich danke **dir**. |
 | gefallen | to please | خوش آمدن | Das gefällt **mir**. |
@@ -192,7 +192,7 @@ The question word **"wem"** (to whom?) is used to ask about the indirect object 
 ## حروف اضافه داتیو
 
 | حرف اضافه | انگلیسی | فارسی | مثال |
-|-----------|---------|-------|------|
+| ----------- | --------- | ------- | ------ |
 | aus | from/out of | از | aus Deutschland |
 | bei | at/near | در نزد | bei mir |
 | mit | with | با | mit dem Bus |
@@ -204,7 +204,7 @@ The question word **"wem"** (to whom?) is used to ask about the indirect object 
 ### مثال‌ها با حروف اضافه داتیو
 
 | آلمانی | انگلیسی | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | Ich komme **aus Deutschland**. | I come from Germany. | من از آلمان آمده‌ام. |
 | Ich wohne **bei meinen Eltern**. | I live with my parents. | من با والدینم زندگی می‌کنم. |
 | Ich fahre **mit dem Bus**. | I go by bus. | من با اتوبوس می‌روم. |
@@ -218,7 +218,7 @@ The question word **"wem"** (to whom?) is used to ask about the indirect object 
 کلمه سؤالی **"wem"** (به چه کسی؟) برای پرسیدن درباره مفعول غیرمستقیم (داتیو) استفاده می‌شود.
 
 | آلمانی | انگلیسی | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | **Wem** gehörst du? | To whom do you belong? | مال چه کسی هستی؟ |
 | **Wem** hilfst du? | Whom are you helping? | به چه کسی کمک می‌کنی؟ |
 | **Wem** gibst du das Buch? | To whom do you give the book? | کتاب را به چه کسی می‌دهی؟ |
@@ -227,7 +227,7 @@ The question word **"wem"** (to whom?) is used to ask about the indirect object 
 ## مقایسه داتیو و آکوزاتیو
 
 | آکوزاتیو (مفعول مستقیم) | داتیو (مفعول غیرمستقیم) |
-|--------------------------|------------------------|
+| -------------------------- | ------------------------ |
 | Ich sehe **den Mann**. (من مرد را می‌بینم.) | Ich gebe **dem Mann** das Buch. (من کتاب را به مرد می‌دهم.) |
 | **Wohin** gehst du? (کجا می‌روی؟) | **Wo** bist du? (کجایی؟) |
 | حرکت/جهت | مکان/گیرنده |

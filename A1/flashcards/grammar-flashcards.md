@@ -11,16 +11,18 @@
 ### Definite Articles (Bestimmte Artikel)
 
 #### Front
+
 | Case | Maskulin | Feminin | Neutral | Plural |
-|------|----------|---------|---------|--------|
+| ------ | ---------- | --------- | --------- | -------- |
 | **Nom** | der | die | das | die |
 | **Akk** | ______ | ______ | ______ | ______ |
 | **Dat** | ______ | ______ | ______ | ______ |
 | **Gen** | ______ | ______ | ______ | ______ |
 
 #### Back
+
 | Case | Maskulin | Feminin | Neutral | Plural |
-|------|----------|---------|---------|--------|
+| ------ | ---------- | --------- | --------- | -------- |
 | **Nom** | der | die | das | die |
 | **Akk** | **den** | die | das | die |
 | **Dat** | **dem** | **der** | **dem** | **den(+n)** |
@@ -33,16 +35,18 @@
 ### Indefinite Articles (Unbestimmte Artikel)
 
 #### Front
+
 | Case | Maskulin | Feminin | Neutral |
-|------|----------|---------|---------|
+| ------ | ---------- | --------- | --------- |
 | **Nom** | ein | eine | ein |
 | **Akk** | ______ | ______ | ______ |
 | **Dat** | ______ | ______ | ______ |
 | **Gen** | ______ | ______ | ______ |
 
 #### Back
+
 | Case | Maskulin | Feminin | Neutral |
-|------|----------|---------|---------|
+| ------ | ---------- | --------- | --------- |
 | **Nom** | ein | eine | ein |
 | **Akk** | **einen** | eine | ein |
 | **Dat** | **einem** | **einer** | **einem** |
@@ -53,15 +57,18 @@
 ### Negative Articles (Negativartikel)
 
 #### Front
+
 | Case | Maskulin | Feminin | Neutral | Plural |
-|------|----------|---------|---------|--------|
+| ------ | ---------- | --------- | --------- | -------- |
 | **Nom** | kein | keine | kein | keine |
 | **Akk** | ______ | ______ | ______ | ______ |
 | **Dat** | ______ | ______ | ______ | ______ |
+| **Gen** | ______ | ______ | ______ | ______ |
 
 #### Back
+
 | Case | Maskulin | Feminin | Neutral | Plural |
-|------|----------|---------|---------|--------|
+| ------ | ---------- | --------- | --------- | -------- |
 | **Nom** | kein | keine | kein | keine |
 | **Akk** | **keinen** | keine | kein | keine |
 | **Dat** | **keinem** | **keiner** | **keinem** | **keinen(+n)** |
@@ -74,14 +81,17 @@
 ### Akkusativ vs. Dativ
 
 #### Front
+
 **Akkusativ** = ______ object (who/what?)
 **Dativ** = ______ object (to whom/for whom?)
 
 **Example:**
+
 - Ich sehe **den Mann**. → ______ case
 - Ich gebe **dem Mann** das Buch. → ______ case
 
 #### Back
+
 - **Akkusativ** = direct object (مفعول مستقیم) - who/what receives the action
 - **Dativ** = indirect object (مفعول غیرمستقیم) - to whom/for whom
 
@@ -95,8 +105,9 @@
 ### Present Tense Endings
 
 #### Front
+
 | Pronoun | Ending |
-|---------|--------|
+| --------- | -------- |
 | ich | ______ |
 | du | ______ |
 | er/sie/es | ______ |
@@ -105,8 +116,9 @@
 | sie/Sie | ______ |
 
 #### Back
+
 | Pronoun | Ending | Example (spielen) |
-|---------|--------|-------------------|
+| --------- | -------- | ------------------- |
 | ich | **-e** | spiele |
 | du | **-st** | spielst |
 | er/sie/es | **-t** | spielt |
@@ -119,6 +131,7 @@
 ### Irregular Verbs (sein, haben, werden)
 
 #### Front
+
 **sein** conjugation:
 ich ______, du ______, er/sie/es ______, wir ______, ihr ______, sie/Sie ______
 
@@ -126,6 +139,7 @@ ich ______, du ______, er/sie/es ______, wir ______, ihr ______, sie/Sie ______
 ich ______, du ______, er/sie/es ______, wir ______, ihr ______, sie/Sie ______
 
 #### Back
+
 **sein** (to be / بودن):
 ich **bin**, du **bist**, er/sie/es **ist**, wir **sind**, ihr **seid**, sie/Sie **sind**
 
@@ -137,6 +151,7 @@ ich **habe**, du **hast**, er/sie/es **hat**, wir **haben**, ihr **habt**, sie/S
 ### Modal Verb Endings
 
 #### Front
+
 **können** (can):
 ich ______, du ______, er/sie/es ______, wir ______, ihr ______, sie/Sie ______
 
@@ -144,6 +159,7 @@ ich ______, du ______, er/sie/es ______, wir ______, ihr ______, sie/Sie ______
 ich ______, du ______, er/sie/es ______, wir ______, ihr ______, sie/Sie ______
 
 #### Back
+
 **können** (می‌توانستن):
 ich **kann**, du **kannst**, er/sie/es **kann**, wir **können**, ihr **könnt**, sie/Sie **können**
 
@@ -159,16 +175,18 @@ ich **muss**, du **musst**, er/sie/es **muss**, wir **müssen**, ihr **müsst**,
 ### حروف تعریف معین
 
 #### جلو
+
 | حالت | مذکر | مؤنث | خنثی | جمع |
-|------|------|------|------|-----|
+| ------ | ------ | ------ | ------ | ----- |
 | **نوم** | der | die | das | die |
 | **آکو** | ______ | ______ | ______ | ______ |
 | **دات** | ______ | ______ | ______ | ______ |
 | **ژنی** | ______ | ______ | ______ | ______ |
 
 #### پشت
+
 | حالت | مذکر | مؤنث | خنثی | جمع |
-|------|------|------|------|-----|
+| ------ | ------ | ------ | ------ | ----- |
 | **نوم** | der | die | das | die |
 | **آکو** | **den** | die | das | die |
 | **دات** | **dem** | **der** | **dem** | **den(+n)** |
@@ -183,10 +201,12 @@ ich **muss**, du **musst**, er/sie/es **muss**, wir **müssen**, ihr **müsst**,
 ### آکوزاتیو در مقابل داتیو
 
 #### جلو
+
 **آکوزاتیو** = مفعول ______ (چه کسی/چه چیزی؟)
 **داتیو** = مفعول ______ (به چه کسی/برای چه کسی؟)
 
 #### پشت
+
 - **آکوزاتیو** = مفعول مستقیم - چه کسی/چه چیزی عمل را دریافت می‌کند
 - **داتیو** = مفعول غیرمستقیم - به چه کسی/برای چه کسی
 
@@ -197,8 +217,9 @@ ich **muss**, du **musst**, er/sie/es **muss**, wir **müssen**, ihr **müsst**,
 ### پایان‌های زمان حال
 
 #### جلو
+
 | ضمیر | پایان |
-|------|--------|
+| ------ | -------- |
 | ich | ______ |
 | du | ______ |
 | er/sie/es | ______ |
@@ -207,8 +228,9 @@ ich **muss**, du **musst**, er/sie/es **muss**, wir **müssen**, ihr **müsst**,
 | sie/Sie | ______ |
 
 #### پشت
+
 | ضمیر | پایان | مثال (spielen) |
-|------|--------|----------------|
+| ------ | -------- | ---------------- |
 | ich | **-e** | spiele |
 | du | **-st** | spielst |
 | er/sie/es | **-t** | spielt |

@@ -13,7 +13,7 @@
 ### Structure | ساختار
 
 | Element | Purpose | Example |
-|---|---|---|
+| --- | --- | --- |
 | **Hook** | Grab attention | In der heutigen Welt ist... |
 | **Context** | Background information | In den letzten Jahren... |
 | **Thesis** | Main argument/question | Diese Arbeit untersucht die Frage, ob... |
@@ -22,7 +22,7 @@
 ### Useful Phrases | عبارات مفید
 
 | German | English | Persian |
-|---|---|---|
+| --- | --- | --- |
 | In der heutigen Welt... | In today's world... | در دنیای امروز... |
 | Seit einiger Zeit... | For some time now... | از مدتی پیش... |
 | Es ist bekannt, dass... | It is known that... | مشخص است که... |
@@ -51,7 +51,7 @@ Schule zu untersuchen.
 ### Structure | ساختار
 
 | Element | Purpose | Example |
-|---|---|---|
+| --- | --- | --- |
 | **Topic sentence** | Introduce paragraph idea | Ein wichtiger Vorteil ist... |
 | **Argument** | Main point | Die Digitalisierung ermöglicht... |
 | **Evidence** | Support with data/examples | Eine Studie von 2023 zeigt... |
@@ -61,7 +61,7 @@ Schule zu untersuchen.
 ### Useful Phrases | عبارات مفید
 
 | German | English | Persian |
-|---|---|---|
+| --- | --- | --- |
 | Ein wichtiger Vorteil ist... | An important advantage is... | یک مزیت مهم... |
 | Dagegen spricht, dass... | Against this speaks... | در مقابل این... |
 | Eine Studie zeigt, dass... | A study shows that... | یک مطالعه نشان می‌دهد که... |
@@ -84,7 +84,7 @@ Schule zu untersuchen.
 ### Structure | ساختار
 
 | Element | Purpose | Example |
-|---|---|---|
+| --- | --- | --- |
 | **Summary** | Recap main points | Zusammenfassend lässt sich sagen... |
 | **Restate thesis** | Answer the question | Die Frage, ob... lässt sich bejahen. |
 | **Recommendation** | Suggest action | Es wäre ratsam, dass... |
@@ -93,7 +93,7 @@ Schule zu untersuchen.
 ### Useful Phrases | عبارات مفید
 
 | German | English | Persian |
-|---|---|---|
+| --- | --- | --- |
 | Zusammenfassend lässt sich sagen... | In summary... | به طور خلاصه... |
 | Abschließend lässt sich festhalten... | In conclusion... | در نهایت... |
 | Die Frage, ob... lässt sich bejahen. | The question whether... can be answered affirmatively. | سؤال... را می‌توان مثبت پاسخ داد. |
@@ -112,7 +112,7 @@ Schule zu untersuchen.
 ### Argument Structure | ساختار استدلال
 
 | Element | Example |
-|---|---|
+| --- | --- |
 | **Behauptung** (Claim) | Das Internet ist nützlich. |
 | **Begründung** (Reason) | Weil man schnell Informationen findet. |
 | **Beispiel** (Example) | Zum Beispiel kann man Nachrichten online lesen. |
@@ -121,7 +121,7 @@ Schule zu untersuchen.
 ### Useful Phrases | عبارات مفید
 
 | Function | German | English | Persian |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | **Claim** | Ich bin der Meinung, dass... | I am of the opinion that... | من معتقدم که... |
 | **Reason** | Denn... / Weil... | Because... | زیرا... / چون... |
 | **Example** | Zum Beispiel... / Zum Beispiel... | For example... | به عنوان مثال... |
@@ -140,7 +140,7 @@ Schule zu untersuchen.
 ### Structure | ساختار
 
 | Element | Purpose |
-|---|---|
+| --- | --- |
 | **Thesis** | Present one perspective |
 | **Antithesis** | Present opposing perspective |
 | **Synthesis** | Combine or evaluate both |
@@ -148,7 +148,7 @@ Schule zu untersuchen.
 ### Useful Phrases | عبارات مفید
 
 | German | English | Persian |
-|---|---|---|
+| --- | --- | --- |
 | Auf der einen Seite... auf der anderen Seite... | On the one hand... on the other hand... | از یک طرف... از طرف دیگر... |
 | Man könnte einwenden, dass... | One could object that... | می‌توان اعتراض کرد که... |
 | Dem ist allerdings zu entgegnen... | However, this can be countered... | اما این را می‌توان پاسخ داد... |
@@ -168,7 +168,7 @@ Schule zu untersuchen.
 ### Useful Phrases | عبارات مفید
 
 | German | English | Persian |
-|---|---|---|
+| --- | --- | --- |
 | Ähnlich wie... | Similar to... | مشابه... |
 | Im Vergleich zu... | In comparison to... | در مقایسه با... |
 | Im Gegensatz zu... | In contrast to... | در مقابل... |
@@ -183,7 +183,7 @@ Schule zu untersuchen.
 ## 7. Summary Table | جدول خلاصه
 
 | Text Part | Purpose | Key Phrases |
-|---|---|---|
+| --- | --- | --- |
 | **Einleitung** | Introduce topic | In der heutigen Welt..., Ziel ist es... |
 | **Hauptteil** | Present arguments | Ein wichtiger Aspekt ist..., Außerdem... |
 | **Schluss** | Conclude | Zusammenfassend..., Abschließend... |

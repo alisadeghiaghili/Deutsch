@@ -1,4 +1,5 @@
 # Idiome und Redewendungen – Idioms and Expressions
+
 # اصطلاحات و عبارات
 
 ## Overview / مرور کلی
@@ -12,7 +13,7 @@ German idioms and expressions are fixed phrases whose meaning cannot be understo
 ## Common Idioms with Body Parts / اصطلاحات با اعضای بدن
 
 | Idiom | Literal | Meaning | فارسی |
-|-------|---------|---------|-------|
+| ------- | --------- | --------- | ------- |
 | Augen machen (groß) | to make eyes big | to be surprised | شگفت زده شدن |
 | Ohren steif halten | to hold ears stiff | to persevere | مقاومت کردن |
 | Kopf in den Sand stecken | to put head in sand | to ignore problems | مشکلات را نادیده گرفتن |
@@ -27,7 +28,7 @@ German idioms and expressions are fixed phrases whose meaning cannot be understo
 ## Idioms with Animals / اصطلاحات با حیوانات
 
 | Idiom | Literal | Meaning | فارسی |
-|-------|---------|---------|-------|
+| ------- | --------- | --------- | ------- |
 | Schwein haben | to have pig | to be lucky | خوش شانس بودن |
 | Ochsen machen | to make oxen | to be lazy | تنبل بودن |
 | Affe sein | to be ape | to be very happy | خیلی خوشحال بودن |
@@ -40,7 +41,7 @@ German idioms and expressions are fixed phrases whose meaning cannot be understo
 ## Idioms with Food / اصطلاحات با غذا
 
 | Idiom | Literal | Meaning | فارسی |
-|-------|---------|---------|-------|
+| ------- | --------- | --------- | ------- |
 | Die Butter bei den Fischen | the butter with the fish | get to the point | سر اصل مطلب رفتن |
 | Das ist nicht mein Brot | that is not my bread | not my concern | به من ربطی ندارد |
 | Einen Kater haben | to have a tomcat | to have a hangover | خمار بودن |
@@ -53,7 +54,7 @@ German idioms and expressions are fixed phrases whose meaning cannot be understo
 ## Daily Expressions – Greetings / عبارات روزمره – سلام
 
 | German | English | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | Wie geht's? | How are you? | چطوری؟ |
 | Was gibt's Neues? | What's new? | چه خبر؟ |
 | Mir geht's gut, danke. | I'm fine, thank you. | خوبم، ممنون. |
@@ -70,7 +71,7 @@ German idioms and expressions are fixed phrases whose meaning cannot be understo
 ## Agreeing and Disagreeing / موافقت و مخالفت
 
 | German | English | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | Das stimmt. | That's right. | درست است. |
 | Genau! | Exactly! | دقیقاً! |
 | Da hast du recht. | You're right about that. | حق با توست. |
@@ -85,7 +86,7 @@ German idioms and expressions are fixed phrases whose meaning cannot be understo
 ## Expressing Feelings / بیان احساسات
 
 | German | English | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | Ich freue mich! | I'm happy! | خوشحالم! |
 | Das freut mich! | That makes me happy! | خوشحالم کردی! |
 | Ich bin begeistert! | I'm thrilled! | هیجان‌زده‌ام! |
@@ -99,7 +100,7 @@ German idioms and expressions are fixed phrases whose meaning cannot be understo
 ## Making Plans / برنامه‌ریزی
 
 | German | English | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | Hast du Zeit? | Do you have time? | وقت داری؟ |
 | Lass uns... | Let's... | بیا... |
 | Was machst du am Wochenende? | What are you doing on the weekend? | آخر هفته چه کار می‌کنی؟ |
@@ -113,7 +114,7 @@ German idioms and expressions are fixed phrases whose meaning cannot be understo
 ## At Work / در محل کار
 
 | German | English | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | Ich bin einverstanden. | I agree. | موافقم. |
 | Das ist machbar. | That's feasible. | عملی است. |
 | Wir sollten das besprechen. | We should discuss that. | باید این را بررسی کنیم. |
@@ -126,7 +127,7 @@ German idioms and expressions are fixed phrases whose meaning cannot be understo
 ## At the Restaurant / در رستوران
 
 | German | English | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | Einen Tisch für zwei, bitte. | A table for two, please. | یک میز برای دو نفر، لطفاً. |
 | Die Speisekarte, bitte. | The menu, please. | منو، لطفاً. |
 | Ich möchte bestellen. | I'd like to order. | می‌خواهم سفارش دهم. |
@@ -140,7 +141,7 @@ German idioms and expressions are fixed phrases whose meaning cannot be understo
 ## Proverbs / ضرب‌المثل‌ها
 
 | German | English | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | Übung macht den Meister. | Practice makes perfect. | تمرین استاد می‌کند. |
 | Wer nicht fragt, verliert. | He who doesn't ask, loses. | هر کسی نپرسد، ضرر می‌کند. |
 | Kleine Kinder, kleine Sorgen. | Small children, small worries. | بچه‌های کوچک، نگرانی‌های کوچک. |
@@ -154,10 +155,12 @@ German idioms and expressions are fixed phrases whose meaning cannot be understo
 ## Examples in Context / مثال‌های در متن
 
 ### At a restaurant:
-> „Einen Tisch für zwei, bitte." – „Hier bitte, die Speisekarte." – „Ich hätte gern das Schweineschnitzel." – „Sehr gut. Und zum Trinken?" – „Ein Bier, bitte." – „Das macht zusammen 25 Euro." – „Die Rechnung, bitte." – „Danke, es war sehr lecker!"
+
+> „Einen Tisch für zwei, bitte." – „Hier bitte, die Speisekarte." – „Ich hätte gern das Schweineschnitzel." – „Sehr gut. Und zum Trinken?" – „Ein Bier, bitte." – „Das macht zusammen 25 Euro." – „Die Rechnung, bitte.“ – „Danke, es war sehr lecker!“
 
 ### Making plans:
-> „Was machst du am Wochenende?" – „Ich habe Lust auf Kino. Lass uns gehen!" – „Super Idee! Ich drücke dir die Daumen, dass der Film gut ist." – „Danke! Wir treffen uns um 19 Uhr?" – „Das klingt gut. Bis bald!"
+
+> „Was machst du am Wochenende?" – „Ich habe Lust auf Kino. Lass uns gehen!" – „Super Idee! Ich drücke dir die Daumen, dass der Film gut ist." – „Danke! Wir treffen uns um 19 Uhr?“ – „Das klingt gut. Bis bald!“
 
 ---
 
@@ -170,6 +173,7 @@ German idioms and expressions are fixed phrases whose meaning cannot be understo
 5. Practice using them in **speaking and writing**
 
 **نکات کلیدی:**
+
 1. اصطلاحات **عبارات ثابت** هستند – کلمات را تغییر ندهید
 2. آنها آلمانی شما را **طبیعی‌تر و روان‌تر** می‌کنند
 3. اصطلاحات را **در متن** یاد بگیرید، نه فقط به عنوان لیست واژگان

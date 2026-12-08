@@ -25,7 +25,7 @@ Present participles describe something that is **happening now** or **ongoing**.
 ### Formation / ساختار:
 
 | Infinitive | Meaning | فارسی | Present Participle | فارسی |
-|------------|---------|-------|-------------------|-------|
+| ------------ | --------- | ------- | ------------------- | ------- |
 | lesen | to read | خواندن | **lesend** | خواندنی/در حال خواندن |
 | schreiben | to write | نوشتن | **schreibend** | نوشتنی/در حال نوشتن |
 | spielen | to play | بازی کردن | **spielend** | بازی کردنی |
@@ -40,7 +40,7 @@ Present participles describe something that is **happening now** or **ongoing**.
 ### Usage as adjective / استفاده به عنوان صفت:
 
 | German | English | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | Der **lesende** Mann ist mein Vater. | The reading man is my father. | مرد **خواننده** پدر من است. |
 | Die **spielenden** Kinder sind laut. | The playing children are loud. | بچه‌های **بازیگر** بلند هستند. |
 | Das **laufende** Auto ist schnell. | The running car is fast. | ماشین **در حال حرکت** سریع است. |
@@ -52,10 +52,12 @@ Present participles describe something that is **happening now** or **ongoing**.
 ## 2. Past Participle (Partizip II) / وجه وصفی گذشته
 
 **Formation:**
+
 - Regular verbs: **ge-** + stem + **-t**
 - Irregular verbs: **ge-** + changed stem + **-en**
 
 **ساختار:**
+
 - فعل‌های منظم: **ge-** + بن + **-t**
 - فعل‌های نامنظم: **ge-** + بن تغییر یافته + **-en**
 
@@ -66,7 +68,7 @@ Past participles describe something that **has been done** or **was completed**.
 ### Formation / ساختار:
 
 | Infinitive | Meaning | فارسی | Past Participle | فارسی |
-|------------|---------|-------|-----------------|-------|
+| ------------ | --------- | ------- | ----------------- | ------- |
 | lesen | to read | خواندن | **gelesen** | خوانده شده |
 | schreiben | to write | نوشتن | **geschrieben** | نوشته شده |
 | spielen | to play | بازی کردن | **gespielt** | بازی شده |
@@ -83,7 +85,7 @@ Past participles describe something that **has been done** or **was completed**.
 ### Usage as adjective / استفاده به عنوان صفت:
 
 | German | English | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | Das **gelesene** Buch ist interessant. | The read book is interesting. | کتاب **خوانده شده** جالب است. |
 | Der **geschriebene** Brief ist lang. | The written letter is long. | نامه **نوشته شده** طولانی است. |
 | Die **gekauften** Bücher sind teuer. | The bought books are expensive. | کتاب‌های **خریداری شده** گران هستند. |
@@ -97,7 +99,7 @@ Past participles describe something that **has been done** or **was completed**.
 ### Present participle examples / مثال‌های وجه وصفی حال:
 
 | German | English | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | Der **lesende** Mann sitzt im Park. | The reading man sits in the park. | مرد **خواننده** در پارک نشسته. |
 | Die **singende** Frau ist meine Lehrerin. | The singing woman is my teacher. | زن **آوازخوان** معلم من است. |
 | Das **laufende** Kind ist glücklich. | The running child is happy. | کودک **در حال دویدن** خوشحال است. |
@@ -106,7 +108,7 @@ Past participles describe something that **has been done** or **was completed**.
 ### Past participle examples / مثال‌های وجه وصفی گذشته:
 
 | German | English | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | Das **geöffnete** Fenster lässt Luft herein. | The opened window lets air in. | پنجره **باز شده** هوا را داخل می‌آورد. |
 | Die **geschlossene** Tür ist schwer. | The closed door is heavy. | در **بسته شده** سنگین است. |
 | Der **gekochte** Reis ist fertig. | The cooked rice is ready. | برنج **پخته شده** آماده است. |
@@ -124,7 +126,7 @@ Partizipialattribute are more common in **written/formal** German. In everyday s
 ### Comparison / مقایسه:
 
 | Partizipialattribut (written) | Relative Clause (spoken) | فارسی |
-|-------------------------------|--------------------------|-------|
+| ------------------------------- | -------------------------- | ------- |
 | Der **lesende** Mann ist nett. | Der Mann, **der liest**, ist nett. | مردی **که می‌خواند** مهربان است. |
 | Das **gelesene** Buch ist gut. | Das Buch, **das ich gelesen habe**, ist gut. | کتابی **که خوانده‌ام** خوب است. |
 | Die **spielenden** Kinder sind laut. | Die Kinder, **die spielen**, sind laut. | بچه‌هایی **که بازی می‌کنند** بلند هستند. |
@@ -133,7 +135,7 @@ Partizipialattribute are more common in **written/formal** German. In everyday s
 ### When to use which / کی کدام را استفاده کنیم:
 
 | Use Partizipialattribut when... | Use Relative Clause when... | فارسی |
-|----------------------------------|----------------------------|-------|
+| ---------------------------------- | ---------------------------- | ------- |
 | Writing formal texts | Speaking in conversation | در نوشتار رسمی / در مکالمه |
 | News articles | Everyday situations | مقالات خبری / موقعیت‌های روزمره |
 | Scientific texts | When clarity is needed | متون علمی / وقتی وضوح لازم است |
@@ -150,7 +152,7 @@ The participle changes its ending like an adjective, depending on the article an
 ### With definite article (der/die/das):
 
 | Case | Maskulin | Feminin | Neutral | فارسی |
-|------|----------|---------|---------|-------|
+| ------ | ---------- | --------- | --------- | ------- |
 | Nominativ | der **lesende** Mann | die **lesende** Frau | das **lesende** Kind | فاعلی |
 | Akkusativ | den **lesenden** Mann | die **lesende** Frau | das **lesende** Kind | مفعولی |
 | Dativ | dem **lesenden** Mann | der **lesenden** Frau | dem **lesenden** Kind | مفعول به |
@@ -158,7 +160,7 @@ The participle changes its ending like an adjective, depending on the article an
 ### With indefinite article (ein/eine):
 
 | Case | Maskulin | Feminin | Neutral | فارسی |
-|------|----------|---------|---------|-------|
+| ------ | ---------- | --------- | --------- | ------- |
 | Nominativ | ein **lesender** Mann | eine **lesende** Frau | ein **lesendes** Kind | فاعلی |
 | Akkusativ | einen **lesenden** Mann | eine **lesende** Frau | ein **lesendes** Kind | مفعولی |
 | Dativ | einem **lesenden** Mann | einer **lesenden** Frau | einem **lesenden** Kind | مفعول به |
@@ -166,7 +168,7 @@ The participle changes its ending like an adjective, depending on the article an
 ### Examples / مثال‌ها:
 
 | German | English | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | Ich sehe **einen lesenden Mann**. | I see a reading man. | من **مرد خواننده‌ای** را می‌بینم. |
 | Das ist **ein gelesenes Buch**. | That is a read book. | آن **کتاب خوانده شده‌ای** است. |
 | Er gibt **dem schreibenden Kind** ein Buch. | He gives the writing child a book. | او به **بچه نویسنده** کتابی می‌دهد. |
@@ -176,7 +178,7 @@ The participle changes its ending like an adjective, depending on the article an
 ## 6. Common Partizipialattribute / عبارات وجه وصفی رایج
 
 | Participle | Meaning | فارسی | Example |
-|------------|---------|-------|---------|
+| ------------ | --------- | ------- | --------- |
 | lesend | reading | خواندنی | der lesende Mann / مرد خواننده |
 | schreibend | writing | نوشتنی | die schreibende Frau / زن نویسنده |
 | spielend | playing | بازیگر | das spielende Kind / کودک بازیگر |
@@ -200,14 +202,14 @@ The participle changes its ending like an adjective, depending on the article an
 ## 7. Summary / خلاصه
 
 | Type | Formation | Usage | فارسی |
-|------|-----------|-------|-------|
+| ------ | ----------- | ------- | ------- |
 | Present participle (Partizip I) | stem + **-end** | describes ongoing action | توصیف عمل جاری |
 | Past participle (Partizip II) | **ge-** + stem + **-t/-en** | describes completed action | توصیف عمل تکمیل شده |
 
 ### Key differences / تفاوت‌های کلیدی:
 
 | Partizipialattribut | Relative Clause | فارسی |
-|---------------------|-----------------|-------|
+| --------------------- | ----------------- | ------- |
 | der **lesende** Mann | der Mann, **der liest** | مرد خواننده / مردی که می‌خواند |
 | das **gelesene** Buch | das Buch, **das ich gelesen habe** | کتاب خوانده شده / کتابی که خوانده‌ام |
 | die **spielenden** Kinder | die Kinder, **die spielen** | بچه‌های بازیگر / بچه‌هایی که بازی می‌کنند |

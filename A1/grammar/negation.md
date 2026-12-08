@@ -12,17 +12,19 @@ German has two main ways to negate: **nicht** and **kein/keine**.
 ## When to Use kein/keine
 
 Use **kein/keine** to negate:
+
 1. **Nouns with no article** (or with ein/eine)
 2. **Indefinite quantities**
 
 | Case | Maskulin | Feminin | Neutral | Plural |
-|------|----------|---------|---------|--------|
+| ------ | ---------- | --------- | --------- | -------- |
 | Nominativ | kein | keine | kein | keine |
 | Akkusativ | keinen | keine | kein | keine |
 | Dativ | keinem | keiner | keinem | keinen(+n) |
 | Genitiv | keines | keiner | keines | keiner |
 
 **Examples:**
+
 - Ich habe **keinen** Hund. (من سگی ندارم.)
 - Sie trinkt **keinen** Kaffee. (او قهوه نمی‌نوشد.)
 - Wir kaufen **keine** Blumen. (ما گل نمی‌خریم.)
@@ -31,6 +33,7 @@ Use **kein/keine** to negate:
 ## When to Use nicht
 
 Use **nicht** to negate:
+
 1. **Verbs** (actions)
 2. **Adjectives**
 3. **Adverbs**
@@ -40,7 +43,7 @@ Use **nicht** to negate:
 ### Position of nicht
 
 | What you negate | Position | Example |
-|-----------------|----------|---------|
+| ----------------- | ---------- | --------- |
 | Verb | After conjugated verb | Ich komme **nicht**. |
 | Adjective | Before adjective | Das ist **nicht** gut. |
 | Adverb | Before adverb | Er läuft **nicht** schnell. |
@@ -49,6 +52,7 @@ Use **nicht** to negate:
 | Whole sentence | End | Ich habe das Buch **nicht** gelesen. |
 
 **Examples:**
+
 - Ich komme **nicht**. (من نمی‌آیم.)
 - Das ist **nicht** gut. (این خوب نیست.)
 - Er ist **nicht** zu Hause. (او خانه نیست.)
@@ -57,7 +61,7 @@ Use **nicht** to negate:
 ## Negative Pronouns
 
 | Pronoun | English | Persian | Example |
-|---------|---------|---------|---------|
+| --------- | --------- | --------- | --------- |
 | niemand | nobody | هیچ‌کس | **Niemand** ist da. (هیچ‌کس نیست.) |
 | nichts | nothing | هیچ چیز | Ich weiß **nichts**. (هیچ چیزی نمی‌دانم.) |
 | nirgends/nirgendwo | nowhere | هیچ جا | Ich war **nirgends**. (هیچ جا نبودم.) |
@@ -67,7 +71,7 @@ Use **nicht** to negate:
 ## kein vs. nicht Comparison
 
 | Sentence with kein | Sentence with nicht |
-|-------------------|-------------------|
+| ------------------- | ------------------- |
 | Ich habe **keinen** Hund. (I don't have a dog.) | Ich habe **nicht** einen Hund. (I don't have A dog - specific) |
 | Das ist **kein** Buch. (That's not a book.) | Das ist **nicht** mein Buch. (That's not MY book.) |
 | Er trinkt **keinen** Kaffee. (He doesn't drink coffee.) | Er trinkt **nicht** den Kaffee. (He doesn't drink THE coffee.) |
@@ -83,17 +87,19 @@ Use **nicht** to negate:
 ## زمان استفاده از kein/keine
 
 از **kein/keine** برای نفی استفاده کنید:
+
 1. **اسم‌هایی بدون حرف تعریف** (یا با ein/eine)
 2. **مقادیر نامعین**
 
 | حالت | مذکر | مؤنث | خنثی | جمع |
-|------|------|------|------|-----|
+| ------ | ------ | ------ | ------ | ----- |
 | نومیناتیو | kein | keine | kein | keine |
 | آکوزاتیو | keinen | keine | kein | keine |
 | داتیو | keinem | keiner | keinem | keinen(+n) |
 | ژنیتیو | keines | keiner | keines | keiner |
 
 **مثال‌ها:**
+
 - Ich habe **keinen** Hund. (من سگی ندارم.)
 - Sie trinkt **keinen** Kaffee. (او قهوه نمی‌نوشد.)
 - Das ist **kein** Problem. (این مشکلی نیست.)
@@ -101,6 +107,7 @@ Use **nicht** to negate:
 ## زمان استفاده از nicht
 
 از **nicht** برای نفی استفاده کنید:
+
 1. **افعال** (اعمال)
 2. **صفت‌ها**
 3. **قیدها**
@@ -110,7 +117,7 @@ Use **nicht** to negate:
 ### جایگاه nicht
 
 | چیزی که نفی می‌شود | جایگاه | مثال |
-|---------------------|--------|------|
+| --------------------- | -------- | ------ |
 | فعل | بعد از فعل صرف‌شده | Ich komme **nicht**. |
 | صفت | قبل از صفت | Das ist **nicht** gut. |
 | قید | قبل از قید | Er läuft **nicht** schnell. |
@@ -118,6 +125,7 @@ Use **nicht** to negate:
 | کل محمول | انتهای جمله | Das ist **nicht** mein Buch. |
 
 **مثال‌ها:**
+
 - Ich komme **nicht**. (من نمی‌آیم.)
 - Das ist **nicht** gut. (این خوب نیست.)
 - Er ist **nicht** zu Hause. (او خانه نیست.)
@@ -125,7 +133,7 @@ Use **nicht** to negate:
 ## ضمایر منفی
 
 | ضمیر | انگلیسی | فارسی | مثال |
-|------|---------|-------|------|
+| ------ | --------- | ------- | ------ |
 | niemand | nobody | هیچ‌کس | **Niemand** ist da. |
 | nichts | nothing | هیچ چیز | Ich weiß **nichts**. |
 | nirgends | nowhere | هیچ جا | Ich war **nirgends**. |
@@ -135,6 +143,6 @@ Use **nicht** to negate:
 ## مقایسه kein و nicht
 
 | جمله با kein | جمله با nicht |
-|-------------|-------------|
+| ------------- | ------------- |
 | Ich habe **keinen** Hund. (سگی ندارم.) | Ich habe **nicht** einen Hund. (آن سگ خاص را ندارم.) |
 | Das ist **kein** Buch. (کتاب نیست.) | Das ist **nicht** mein Buch. (کتاب من نیست.) |

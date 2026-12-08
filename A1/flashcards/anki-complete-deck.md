@@ -1,5 +1,7 @@
 # Anki Flashcards - Complete A1 Deck
 
+<!-- markdownlint-disable MD010 -->
+
 This file contains all flashcards in Anki-importable tab-separated format.
 Copy the content between the ``` markers into a .txt file and import into Anki.
 
@@ -17,10 +19,10 @@ Copy the content between the ``` markers into a .txt file and import into Anki.
 ## VOCABULARY FLASHCARDS (Front → Back)
 
 ```
-der Mann	der Mann = مرد (man) | Plural: die Männer | Cases: [Nom][Akk][Dat][Gen] | Example: Der Mann liest.
-die Frau	die Frau = زن (woman) | Plural: die Frauen | Cases: [Nom][Akk][Dat][Gen] | Example: Die Frau arbeitet.
-das Kind	das Kind = کودک (child) | Plural: die Kinder | Cases: [Nom][Akk][Dat][Gen] | Example: Das Kind spielt.
-der Junge	der Junge = پسر (boy) | Plural: die Jungen | Cases: [Nom][Akk][Dat][Gen] | Example: Der Junge läuft.
+der Mann	der Mann = مرد (man) | Plural: die Männer | Example: Der Mann liest.
+die Frau	die Frau = زن (woman) | Plural: die Frauen | Example: Die Frau arbeitet.
+das Kind	das Kind = کودک (child) | Plural: die Kinder | Example: Das Kind spielt.
+der Junge	der Junge = پسر (boy) | Plural: die Jungen | Example: Der Junge läuft.
 der Lehrer	der Lehrer = معلم مرد (male teacher) | Plural: die Lehrer | Example: Der Lehrer unterrichtet.
 die Lehrerin	die Lehrerin = معلم زن (female teacher) | Plural: die Lehrerinnen | Example: Die Lehrerin unterrichtet.
 die Mutter	die Mutter = مادر (mother) | Plural: die Mütter | Example: Die Mutter kocht.
@@ -59,7 +61,7 @@ die Prüfung	die Prüfung = امتحان (exam) | Plural: die Prüfungen
 der Arzt	der Arzt = پزشک مرد (male doctor) | Plural: die Ärzte
 die Ärztin	die Ärztin = پزشک زن (female doctor) | Plural: die Ärztinnen
 das Krankenhaus	das Krankenhaus = بیمارستان (hospital) | Plural: die Krankenhäuser
-die Medizin	die Medizin = دارو (medicine) | Plural: die Medizinien
+die Medizin	die Medizin = دارو (medicine) | No plural
 der Beruf	der Beruf = شغل (profession) | Plural: die Berufe
 die Arbeit	die Arbeit = کار (work) | Plural: die Arbeiten
 das Büro	das Büro = دفتر (office) | Plural: die Büros
@@ -96,14 +98,14 @@ jung	jung = جوان (young)
 
 ```
 gehen	gehen = رفتن (to go) | Prät: ging | Perf: ist gegangen | Auxiliary: sein | Example: Ich gehe zur Schule.
-kommen	kommen = آمدن (to come) | Prät: kam | Perf: ist gekommen | Auxiliary: sein | Example: Ich komme aus Iran.
+kommen	kommen = آمدن (to come) | Prät: kam | Perf: ist gekommen | Auxiliary: sein | Example: Ich komme aus dem Iran.
 fahren	fahren = راندن/رفتن (to drive/go) | Prät: fuhr | Perf: ist gefahren | Auxiliary: sein | Example: Ich fahre mit dem Auto.
 essen	essen = خوردن (to eat) | Prät: aß | Perf: hat gegessen | Auxiliary: haben | Example: Ich esse Brot.
 trinken	trinken = نوشیدن (to drink) | Prät: trank | Perf: hat getrunken | Auxiliary: haben | Example: Ich trinke Wasser.
 schlafen	schlafen = خوابیدن (to sleep) | Prät: schlief | Perf: hat geschlafen | Auxiliary: haben | Example: Ich schlafe 8 Stunden.
 arbeiten	arbeiten = کار کردن (to work) | Prät: arbeitete | Perf: hat gearbeitet | Auxiliary: haben | Example: Ich arbeite im Büro.
 lernen	lernen = یاد گرفتن (to learn) | Prät: lernte | Perf: hat gelernt | Auxiliary: haben | Example: Ich lerne Deutsch.
-sagen	sagen = گفتن (to say) | Prät: sagte | Perf: hat gesagt | Auxiliary: haben | Example: Ich sage „Hallo".
+sagen	sagen = گفتن (to say) | Prät: sagte | Perf: hat gesagt | Auxiliary: haben | Example: Ich sage „Hallo“.
 hören	hören = شنیدن (to hear) | Prät: hörte | Perf: hat gehört | Auxiliary: haben | Example: Ich höre Musik.
 fragen	fragen = پرسیدن (to ask) | Prät: fragte | Perf: hat gefragt | Auxiliary: haben | Example: Ich frage meinen Lehrer.
 antworten	antworten = پاسخ دادن (to answer) | Prät: antwortete | Perf: hat geantwortet | Auxiliary: haben | Example: Ich antworte auf die Frage.
@@ -138,7 +140,6 @@ zeigen	zeigen = نشان دادن (to show) | Prät: zeigte | Perf: hat gezeigt 
 wünschen	wünschen = آرزو کردن (to wish) | Prät: wünschte | Perf: hat gewünscht | Auxiliary: haben | Example: Ich wünsche dir alles Gute.
 vorstellen	vorstellen = معرفی کردن (to introduce) | Prät: stellte vor | Perf: hat vorgestellt | Auxiliary: haben | Example: Ich stelle mich vor.
 vergessen	vergessen = فراموش کردن (to forget) | Prät: vergaß | Perf: hat vergessen | Auxiliary: haben | Example: Ich vergesse meinen Schlüssel.
-fahren (sein)	fahren = راندن/رفتن (to drive/go) | Prät: fuhr | Perf: ist gefahren | Auxiliary: sein | Example: Ich fahre nach Berlin.
 fliegen	fliegen = پرواز کردن (to fly) | Prät: flog | Perf: ist geflogen | Auxiliary: sein | Example: Ich fliege nach Berlin.
 laufen	laufen = دویدن (to run) | Prät: lief | Perf: ist gelaufen | Auxiliary: sein | Example: Ich laufe im Park.
 fallen	fallen = افتادن (to fall) | Prät: fiel | Perf: ist gefallen | Auxiliary: sein | Example: Ich falle auf den Boden.
@@ -205,7 +206,7 @@ Uhrzeit	Es ist drei Uhr. | Es ist halb vier. | Es ist Viertel nach drei. | Es is
 Präpositionen Akkusativ	durch(از طریق), für(برای), gegen(علیه), ohne(بدون), um(دور)
 Präpositionen Dativ	aus(از), bei(در نزد), mit(با), nach(به), seit(از), von(از), zu(به)
 Wechselpräpositionen	an, auf, hinter, in, neben, über, unter, vor, zwischen | Akk = Bewegung (wohin?) | Dat = Ort (wo?)
-Adjektivdeklination nach dem	-e (Nom/Akk) oder -en (Dat/Gen/Plural) | der große Mann, den großen Mann
+Adjektivdeklination nach dem	-e (Nom; Akk fem/neut) oder -en (Akk mask; Dat/Gen/Plural) | der große Mann, den großen Mann
 Adjektivdeklination nach ein	-er (Nom mask), -e (Nom fem), -es (Nom neut), -en (rest) | ein großer Mann, einen großen Mann
 Adjektivdeklination ohne Artikel	-er (Nom mask), -e (Nom fem), -es (Nom neut), varies (rest) | großer Mann, guten Mann
 ```

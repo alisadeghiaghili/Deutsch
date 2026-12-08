@@ -14,7 +14,7 @@ Konnektoren (conjunctions/connectors) link words, phrases, or clauses together. 
 These connect **equal** parts of a sentence. Word order stays the same.
 
 | Connector | English | Persian | Effect on Word Order |
-|-----------|---------|---------|---------------------|
+| ----------- | --------- | --------- | --------------------- |
 | **und** | and | و | None |
 | **aber** | but | اما | None |
 | **oder** | or | یا | None |
@@ -22,6 +22,7 @@ These connect **equal** parts of a sentence. Word order stays the same.
 | **sondern** | but rather | بلکه | None |
 
 **Examples:**
+
 - Ich lerne Deutsch **und** ich spreche Englisch. (من آلمانی یاد می‌گیرم و انگلیسی صحبت می‌کنم.)
 - Er ist klein, **aber** stark. (او کوتاه است، اما قوی است.)
 - Trinkst du Kaffee **oder** Tee? (قهوه می‌نوشی یا چای؟)
@@ -33,7 +34,7 @@ These connect **equal** parts of a sentence. Word order stays the same.
 These introduce a **dependent clause**. The conjugated verb goes to the **end**.
 
 | Connector | English | Persian | Effect on Word Order |
-|-----------|---------|---------|---------------------|
+| ----------- | --------- | --------- | --------------------- |
 | **weil** | because | زیرا/چون | Verb at end |
 | **dass** | that | که | Verb at end |
 | **wenn** | if/when | اگر/وقتی | Verb at end |
@@ -53,7 +54,7 @@ These introduce a **dependent clause**. The conjugated verb goes to the **end**.
 ### Examples with Subordinating Conjunctions
 
 | German | English | Persian |
-|--------|---------|---------|
+| -------- | --------- | --------- |
 | Ich bleibe zu Hause, **weil** ich krank **bin**. | I stay home because I am sick. | خانه می‌مانم چون مریض هستم. |
 | Ich weiß, **dass** du recht **hast**. | I know that you are right. | می‌دانم که حق با توست. |
 | **Wenn** es regnet, bleibe ich zu Hause. | If it rains, I stay home. | اگر باران ببارد، خانه می‌مانم. |
@@ -67,7 +68,7 @@ These introduce a **dependent clause**. The conjugated verb goes to the **end**.
 ## Time Connectors (Temporal)
 
 | Connector | English | Persian | Example |
-|-----------|---------|---------|---------|
+| ----------- | --------- | --------- | --------- |
 | **als** | when (past) | وقتی (گذشته) | Als ich Kind war... |
 | **wenn** | when/if | وقتی/اگر | Wenn ich Zeit habe... |
 | **bevor** | before | قبل از | Bevor ich gehe... |
@@ -80,7 +81,7 @@ These introduce a **dependent clause**. The conjugated verb goes to the **end**.
 ## Cause/Reason Connectors
 
 | Connector | English | Persian | Word Order |
-|-----------|---------|---------|------------|
+| ----------- | --------- | --------- | ------------ |
 | **weil** | because | چون | Verb at end |
 | **denn** | because | چون | Normal order |
 | **deshalb** | therefore | بنابراین | Normal order |
@@ -89,7 +90,7 @@ These introduce a **dependent clause**. The conjugated verb goes to the **end**.
 ## Contrast Connectors
 
 | Connector | English | Persian | Word Order |
-|-----------|---------|---------|------------|
+| ----------- | --------- | --------- | ------------ |
 | **aber** | but | اما | Normal order |
 | **sondern** | but rather | بلکه | Normal order |
 | **obwohl** | although | اگرچه | Verb at end |
@@ -99,7 +100,7 @@ These introduce a **dependent clause**. The conjugated verb goes to the **end**.
 ## Result Connectors
 
 | Connector | English | Persian | Word Order |
-|-----------|---------|---------|------------|
+| ----------- | --------- | --------- | ------------ |
 | **deshalb** | therefore/so | بنابراین/پس | Normal order |
 | **trotzdem** | nevertheless | با این حال | Normal order |
 | **deshalb** | for that reason | به همین دلیل | Normal order |
@@ -117,7 +118,7 @@ These introduce a **dependent clause**. The conjugated verb goes to the **end**.
 اینها بخش‌های **مساوی** جمله را به هم متصل می‌کنند. نظم کلمات تغییر نمی‌کند.
 
 | پیونددهنده | انگلیسی | فارسی | تأثیر بر نظم کلمات |
-|-----------|---------|-------|-------------------|
+| ----------- | --------- | ------- | ------------------- |
 | **und** | and | و | بدون تغییر |
 | **aber** | but | اما | بدون تغییر |
 | **oder** | or | یا | بدون تغییر |
@@ -125,6 +126,7 @@ These introduce a **dependent clause**. The conjugated verb goes to the **end**.
 | **sondern** | but rather | بلکه | بدون تغییر |
 
 **مثال‌ها:**
+
 - Ich lerne Deutsch **und** ich spreche Englisch. (من آلمانی یاد می‌گیرم و انگلیسی صحبت می‌کنم.)
 - Er ist klein, **aber** stark. (او کوتاه است، اما قوی است.)
 - Trinkst du Kaffee **oder** Tee? (قهوه می‌نوشی یا چای؟)
@@ -134,7 +136,7 @@ These introduce a **dependent clause**. The conjugated verb goes to the **end**.
 اینها یک **جمله وابسته** را معرفی می‌کنند. فعل صرف‌شده در **انتهای** جمله قرار می‌گیرد.
 
 | پیونددهنده | انگلیسی | فارسی | تأثیر بر نظم کلمات |
-|-----------|---------|-------|-------------------|
+| ----------- | --------- | ------- | ------------------- |
 | **weil** | because | زیرا | فعل در انتها |
 | **dass** | that | که | فعل در انتها |
 | **wenn** | if/when | اگر/وقتی | فعل در انتها |
@@ -148,7 +150,7 @@ These introduce a **dependent clause**. The conjugated verb goes to the **end**.
 ### مثال‌ها
 
 | آلمانی | انگلیسی | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | Ich bleibe zu Hause, **weil** ich krank **bin**. | I stay home because I am sick. | خانه می‌مانم چون مریض هستم. |
 | Ich weiß, **dass** du recht **hast**. | I know that you are right. | می‌دانم که حق با توست. |
 | **Wenn** es regnet, bleibe ich zu Hause. | If it rains, I stay home. | اگر باران ببارد، خانه می‌مانم. |

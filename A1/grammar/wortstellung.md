@@ -14,7 +14,7 @@ In German, the **conjugated verb** is always in **position 2** in main clauses.
 **Position 1** + **Verb (Position 2)** + Other elements + Infinitive/Participle (at end)
 
 | Position 1 | Position 2 | Rest |
-|------------|------------|------|
+| ------------ | ------------ | ------ |
 | Ich | **lese** | ein Buch. |
 | Er | **kommt** | morgen. |
 | Wir | **wohnen** | in Berlin. |
@@ -24,7 +24,7 @@ In German, the **conjugated verb** is always in **position 2** in main clauses.
 ### Ja/Nein-Fragen: Verb at Position 1
 
 | Position 1 (Verb) | Subject | Rest |
-|-------------------|---------|------|
+| ------------------- | --------- | ------ |
 | **Kommst** | du | aus Iran? |
 | **Ist** | er | Lehrer? |
 | **Spielen** | die Kinder | Fußball? |
@@ -32,7 +32,7 @@ In German, the **conjugated verb** is always in **position 2** in main clauses.
 ### W-Fragen: Question Word + Verb (Position 2)
 
 | Position 1 | Position 2 | Subject | Rest |
-|------------|------------|---------|------|
+| ------------ | ------------ | --------- | ------ |
 | **Wo** | **wohnst** | du | ? |
 | **Was** | **machst** | du | ? |
 | **Wann** | **kommt** | er | ? |
@@ -42,12 +42,13 @@ In German, the **conjugated verb** is always in **position 2** in main clauses.
 In subordinate clauses, the conjugated verb goes to the **end**.
 
 | Connector | Subject | Other elements | Verb (at end) |
-|-----------|---------|----------------|---------------|
+| ----------- | --------- | ---------------- | --------------- |
 | **weil** | ich | krank | **bin**. |
 | **dass** | du | recht | **hast**. |
 | **wenn** | es | regnet | —. |
 
 ### Examples
+
 - Ich bleibe zu Hause, **weil** ich krank **bin**. (خانه می‌مانم چون مریض هستم.)
 - Ich weiß, **dass** du recht **hast**. (می‌دانم که حق با توست.)
 
@@ -56,7 +57,7 @@ In subordinate clauses, the conjugated verb goes to the **end**.
 The prefix goes to the **end**:
 
 | Position 1 | Position 2 | Rest | Prefix (at end) |
-|------------|------------|------|-----------------|
+| ------------ | ------------ | ------ | ----------------- |
 | Ich | **fange** | um 8 Uhr | **an**. |
 | Er | **steht** | um 7 Uhr | **auf**. |
 
@@ -65,7 +66,7 @@ The prefix goes to the **end**:
 The prefix stays with the verb at the **end**:
 
 | Connector | Subject | ... | Prefix + Verb (at end) |
-|-----------|---------|-----|------------------------|
+| ----------- | --------- | ----- | ------------------------ |
 | **weil** | ich | um 8 Uhr | **anfange**. |
 | **dass** | er | um 7 Uhr | **aufsteht**. |
 
@@ -76,14 +77,14 @@ The prefix stays with the verb at the **end**:
 **Time** → **Manner** → **Place**
 
 | Time | Manner | Place |
-|------|--------|-------|
+| ------ | -------- | ------- |
 | Ich gehe | **jeden Tag** | **mit dem Bus** | **in die Schule**. |
 | Er wohnt | **seit Jahren** | **gern** | **in Berlin**. |
 
 ### Position of "nicht" (Negation)
 
 | What you negate | Position | Example |
-|-----------------|----------|---------|
+| ----------------- | ---------- | --------- |
 | Verb | After conjugated verb | Ich komme **nicht**. |
 | Adjective | Before adjective | Das ist **nicht** gut. |
 | Noun phrase | After noun | Ich sehe **den Mann nicht**. |
@@ -92,7 +93,7 @@ The prefix stays with the verb at the **end**:
 ## Summary
 
 | Clause Type | Verb Position | Example |
-|-------------|---------------|---------|
+| ------------- | --------------- | --------- |
 | Main clause | Position 2 | Ich **lese** ein Buch. |
 | Yes/No question | Position 1 | **Kommst** du? |
 | W-question | Position 2 | Wo **wohnst** du? |
@@ -113,7 +114,7 @@ The prefix stays with the verb at the **end**:
 **جایگاه ۱** + **فعل (جایگاه ۲)** + سایر عناصر + مصدر/شکل سوم (در انتها)
 
 | جایگاه ۱ | جایگاه ۲ | بقیه |
-|-----------|-----------|------|
+| ----------- | ----------- | ------ |
 | Ich | **lese** | ein Buch. |
 | Er | **kommt** | morgen. |
 | Wir | **wohnen** | in Berlin. |
@@ -123,14 +124,14 @@ The prefix stays with the verb at the **end**:
 ### سؤالات بله/خیر: فعل در جایگاه ۱
 
 | جایگاه ۱ (فعل) | فاعل | بقیه |
-|-----------------|------|------|
+| ----------------- | ------ | ------ |
 | **Kommst** | du | aus Iran? |
 | **Ist** | er | Lehrer? |
 
 ### سؤالات W: کلمه سؤالی + فعل (جایگاه ۲)
 
 | جایگاه ۱ | جایگاه ۲ | فاعل | بقیه |
-|-----------|-----------|------|------|
+| ----------- | ----------- | ------ | ------ |
 | **Wo** | **wohnst** | du | ? |
 | **Was** | **machst** | du | ? |
 
@@ -139,11 +140,12 @@ The prefix stays with the verb at the **end**:
 در جملات وابسته، فعل صرف‌شده در **انتهای** جمله قرار می‌گیرد.
 
 | پیونددهنده | فاعل | ... | فعل (در انتها) |
-|-----------|------|-----|---------------|
+| ----------- | ------ | ----- | --------------- |
 | **weil** | ich | krank | **bin**. |
 | **dass** | du | recht | **hast**. |
 
 ### مثال‌ها
+
 - Ich bleibe zu Hause, **weil** ich krank **bin**. (خانه می‌مانم چون مریض هستم.)
 - Ich weiß, **dass** du recht **hast**. (می‌دانم که حق با توست.)
 
@@ -154,14 +156,14 @@ The prefix stays with the verb at the **end**:
 **زمان** → **شیوه** → **مکان**
 
 | زمان | شیوه | مکان |
-|------|------|------|
+| ------ | ------ | ------ |
 | Ich gehe | **jeden Tag** | **mit dem Bus** | **in die Schule**. |
 | Er wohnt | **seit Jahren** | **gern** | **in Berlin**. |
 
 ## خلاصه
 
 | نوع جمله | جایگاه فعل | مثال |
-|----------|-----------|------|
+| ---------- | ----------- | ------ |
 | جمله اصلی | جایگاه ۲ | Ich **lese** ein Buch. |
 | سؤال بله/خیر | جایگاه ۱ | **Kommst** du? |
 | سؤال W | جایگاه ۲ | Wo **wohnst** du? |

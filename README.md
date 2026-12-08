@@ -34,11 +34,11 @@ Persian speakers learning German from A1 through B2.
 Approximate table data rows (vocabulary/verbs) and grammar file counts:
 
 | Level | Vocabulary rows | Verb rows | Grammar files |
-|-------|----------------:|----------:|--------------:|
-| A1 | ~692 | ~105 | 22 |
-| A2 | ~750 | ~155 | 10 |
-| B1 | ~1120 | ~175 | 10 |
-| B2 | ~380 | ~167 | 10 |
+| ------- | ----------------: | ----------: | --------------: |
+| A1 | 692 | 105 | 22 |
+| A2 | 748 | 149 | 11 |
+| B1 | 1122 | 175 | 11 |
+| B2 | 378 | 167 | 10 |
 
 Counts are approximate (header/separator rows excluded). Prefer the files over README if they disagree after a large edit; re-run a row count before claiming new totals.
 
@@ -57,14 +57,14 @@ Counts are approximate (header/separator rows excluded). Prefer the files over R
 ## Vocabulary table format
 
 | German | English | Persian | Gender | Article | Plural | Cases |
-|--------|---------|---------|--------|---------|--------|-------|
+| -------- | --------- | --------- | -------- | --------- | -------- | ------- |
 
 Color: 🔵 Maskulin · 🔴 Feminin · 🟢 Neutral · 🟡 Plural-only
 
 ## Verb table format
 
 | German | English | Persian | Präteritum | Perfekt | Auxiliary | Class | Frame | Example |
-|--------|---------|---------|------------|---------|-----------|-------|-------|---------|
+| -------- | --------- | --------- | ------------ | --------- | ----------- | ------- | ------- | --------- |
 
 `Class` is `reg.` / `irr.` / `reg. (sep)` / `irr. (sep)` / `refl.` and must match the forms shown.
 

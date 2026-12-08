@@ -1,4 +1,5 @@
 # B1 Hörverstehen / B1 Listening Comprehension
+
 ## Übungen und Tipps für das Hörverstehen / Exercises and Tips for Listening Comprehension
 
 ---
@@ -8,12 +9,14 @@
 ### Was ist Hörverstehen? / What is Listening Comprehension?
 
 Hörverstehen ist die Fähigkeit, gesprochenes Deutsch zu verstehen. Auf B1-Niveau sollen Sie:
+
 - Hauptgedanken in klaren Standardgesprächen verstehen
 - Wesentliche Informationen in Nachrichten, Radio und Fernsehen erfassen
 - Telefonate und Besprechungen folgen
 - Vorträge und Präsentationen verstehen
 
 Listening comprehension is the ability to understand spoken German. At B1 level you should be able to:
+
 - Understand main points in clear standard speech
 - Grasp key information in news, radio and TV
 - Follow phone calls and meetings
@@ -26,16 +29,19 @@ Listening comprehension is the ability to understand spoken German. At B1 level 
 ### 1. Alltagsgespräche / Everyday Conversations
 
 **Situation: Im Café**
+
 - Bestellung aufgeben (ordering)
 - Smalltalk führen (small talk)
 - Bezahlen (paying)
 
 **Situation: Einkaufen**
+
 - Nach Produkten fragen (asking for products)
 - Preise vergleichen (comparing prices)
 - Im Kassenbereich (at checkout)
 
 **Situation: Bei Freunden**
+
 - Verabredungen treffen (making plans)
 - Über das Leben reden (talking about life)
 - Hilfe anbieten (offering help)
@@ -43,16 +49,19 @@ Listening comprehension is the ability to understand spoken German. At B1 level 
 ### 2. Berufliche Situationen / Professional Situations
 
 **Situation: Besprechung**
+
 - Meinungen äußern (expressing opinions)
 - Vorschläge machen (making suggestions)
 - Vereinbarungen treffen (making agreements)
 
 **Situation: Telefonat**
+
 - Sich vorstellen (introducing yourself)
 - Nachricht hinterlassen (leaving a message)
 - Termin vereinbaren (scheduling appointment)
 
 **Situation: Präsentation**
+
 - Informationen verstehen (understanding information)
 - Fragen stellen (asking questions)
 - Notizen machen (taking notes)
@@ -60,16 +69,19 @@ Listening comprehension is the ability to understand spoken German. At B1 level 
 ### 3. Öffentliche Situationen / Public Situations
 
 **Situation: Am Bahnhof**
+
 - Ansagen hören (hearing announcements)
 - Fahrpläne verstehen (understanding schedules)
 - Nach dem Weg fragen (asking for directions)
 
 **Situation: Im Restaurant**
+
 - Speisekarte verstehen (understanding menu)
 - Bestellen (ordering)
 - Reklamieren (complaining)
 
 **Situation: beim Arzt**
+
 - Symptome beschreiben (describing symptoms)
 - Anweisungen verstehen (understanding instructions)
 - Nachfragen stellen (asking questions)
@@ -78,19 +90,26 @@ Listening comprehension is the ability to understand spoken German. At B1 level 
 
 ## Höraufgaben / Listening Exercises
 
+> **Ohne externes Audio:** Modelltexte zu allen zwölf Aufgaben und die Antworten stehen in [`Lösungen und Modelltexte`](hoerverstehen-b1-loesungen.md). Lesen Sie den Text laut, antworten Sie auf dem Papier — und öffnen Sie die Datei erst danach.
+>
+> **بدون صدای خارجی:** متن الگو و پاسخ‌نامه هر دوازده تمرین در [`پاسخ‌نامه و متن‌های الگو`](hoerverstehen-b1-loesungen.md) آمده است. متن را بلند بخوانید، روی کاغذ پاسخ دهید — و بعد از آن فایل را باز کنید.
+
 ### Aufgabe 1: Hauptgedanken erfassen / Task 1: Grasping Main Ideas
 
 **Audio: Im Café**
+
 - Was bestellt die Person?
 - Wie viel kostet das?
 - Wo sitzt die Person?
 
 **Audio: Telefonat**
+
 - Wer ruft an?
 - Worüber wird gesprochen?
 - Was wird vereinbart?
 
 **Audio: Nachrichtensendung**
+
 - Worüber berichtet die Nachricht?
 - Was ist das Wichtigste?
 - Wo fand das Ereignis statt?
@@ -98,16 +117,19 @@ Listening comprehension is the ability to understand spoken German. At B1 level 
 ### Aufgabe 2: Details verstehen / Task 2: Understanding Details
 
 **Audio: Reiseplanung**
+
 - Wann findet die Reise statt?
 - Wo geht es hin?
 - Was ist im Preis enthalten?
 
 **Audio: Jobinterview**
+
 - Was ist der Beruf des Bewerbers?
 - Welche Erfahrung hat er/sie?
 - Wann kann er/sie anfangen?
 
 **Audio: Arztgespräch**
+
 - Was fehlt dem Patienten?
 - Was soll der Patient tun?
 - Wann soll er/sie wiederkommen?
@@ -115,16 +137,19 @@ Listening comprehension is the ability to understand spoken German. At B1 level 
 ### Aufgabe 3: Meinungen und Einstellungen / Task 3: Opinions and Attitudes
 
 **Audio: Diskussion**
+
 - Wer ist für die Maßnahme?
 - Wer ist dagegen?
 - Was sind die Argumente?
 
 **Audio: Interview**
+
 - Was ist die Meinung des Interviewten?
 - Welche Lösung schlägt er/sie vor?
 - Was ist die Zukunftsperspektive?
 
 **Audio: Kritik**
+
 - Was wird kritisiert?
 - Was sind die Hauptvorwürfe?
 - Gibt es Lösungsvorschläge?
@@ -132,16 +157,19 @@ Listening comprehension is the ability to understand spoken German. At B1 level 
 ### Aufgabe 4: Anweisungen und Hinweise / Task 4: Instructions and Directions
 
 **Audio: Wegbeschreibung**
+
 - Wo soll man anfangen?
 - Welche Straßen soll man nehmen?
 - Wo ist das Ziel?
 
 **Audio: Rezepte**
+
 - Welche Zutaten braucht man?
 - Was ist der erste Schritt?
 - Wie lange dauert es?
 
 **Audio: Bedienungsanleitung**
+
 - Wofür ist das Gerät?
 - Wie benutzt man es?
 - Was muss man beachten?
@@ -151,21 +179,25 @@ Listening comprehension is the ability to understand spoken German. At B1 level 
 ## Hörgeschichten / Listening Stories
 
 ### Geschichte 1: Ein Tag im Leben
+
 - Morgens: Aufstehen, Frühstück
 - Mittags: Arbeit, Mittagspause
 - Abends: Freunde treffen, fernsehen
 
 ### Geschichte 2: Eine Reise
+
 - Abreise: Am Bahnhof
 - Fahrt: Im Zug
 - Ankunft: Im Hotel
 
 ### Geschichte 3: Ein Gespräch
+
 - Einführung: Sich kennenlernen
 - Hauptteil: Über Arbeit sprechen
 - Schluss: Verabredung treffen
 
 ### Geschichte 4: Eine Nachrichtensendung
+
 - Wetterbericht
 - Lokale Nachrichten
 - Sportbericht
@@ -177,6 +209,7 @@ Listening comprehension is the ability to understand spoken German. At B1 level 
 ### Tipps für das Verstehen / Tips for Understanding
 
 #### Vor dem Hören / Before Listening
+
 1. **Kontext verstehen / Understand context:**
    - Worüber könnte es gehen?
    - What might it be about?
@@ -190,6 +223,7 @@ Listening comprehension is the ability to understand spoken German. At B1 level 
    - Learn key words beforehand
 
 #### Während des Hörens / While Listening
+
 1. **Auf Hauptsachen achten / Focus on main points:**
    - Wer? Was? Wann? Wo?
    - Who? What? When? Where?
@@ -208,6 +242,7 @@ Listening comprehension is the ability to understand spoken German. At B1 level 
    - "Beispielsweise..."
 
 #### Nach dem Hören / After Listening
+
 1. **Zusammenfassen / Summarize:**
    - Was war das Wichtigste?
    - What was most important?
@@ -223,18 +258,22 @@ Listening comprehension is the ability to understand spoken German. At B1 level 
 ### Häufige Fehler / Common Mistakes
 
 #### Fehler 1: Zu schnell aufgeben / Giving up too quickly
+
 - **Lösung:** Durchhalten, auch wenn nicht alles verstanden wird
 - **Solution:** Keep going, even if you don't understand everything
 
 #### Fehler 2: Wort für Wort übersetzen / Translating word by word
+
 - **Lösung:** Auf Sinn achten, nicht auf einzelne Wörter
 - **Solution:** Focus on meaning, not individual words
 
 #### Fehler 3: Angst vor Fehlern / Fear of mistakes
+
 - **Lösung:** Fehler sind normal, daraus lernen
 - **Solution:** Mistakes are normal, learn from them
 
 #### Fehler 4: Nur passive Übung / Only passive practice
+
 - **Lösung:** Aktiv zuhören und mitsprechen
 - **Solution:** Listen actively and speak along
 
@@ -245,48 +284,59 @@ Listening comprehension is the ability to understand spoken German. At B1 level 
 ### Wöchentlicher Plan / Weekly Plan
 
 **Montag / Monday:**
+
 - 15 Min DW-Nachrichten hören
 - 10 Min Vokabeln wiederholen
 
 **Dienstag / Tuesday:**
+
 - 20 Min Podcast hören
 - 15 Min Übungen machen
 
 **Mittwoch / Wednesday:**
+
 - 15 Min Hörbuch hören
 - 10 Min Notizen schreiben
 
 **Donnerstag / Thursday:**
+
 - 20 Min Dialoge hören
 - 15 Min Fragen beantworten
 
 **Freitag / Friday:**
+
 - 15 Min Filmen auf Deutsch schauen
 - 10 Min Zusammenfassung schreiben
 
 **Samstag / Saturday:**
+
 - 30 Min Radiosendung hören
 - 20 Min Diskussion vorbereiten
 
 **Sonntag / Sunday:**
+
 - 20 Min Wiederholung
 - 15 Min Fortschritte notieren
 
 ### Monatlicher Plan / Monthly Plan
 
 **Woche 1 / Week 1:**
+
 - Alltagsgespräche üben
 - Übungen zu Café, Einkaufen
 
 **Woche 2 / Week 2:**
+
 - Berufliche Situationen
 - Übungen zu Besprechungen, Telefonate
 
 **Woche 3 / Week 3:**
+
 - Öffentliche Situationen
 - Übungen zu Bahnhof, Restaurant
 
 **Woche 4 / Week 4:**
+
 - Nachrichten und Radio
 - Übungen zu Nachrichtensendungen
 
@@ -340,6 +390,7 @@ Listening comprehension is the ability to understand spoken German. At B1 level 
 ### Selbsttest / Self-Test
 
 **Können Sie...? / Can you...?**
+
 - [ ] Die Hauptgedanken in einem Gespräch verstehen?
 - [ ] Wichtige Informationen in Nachrichten erfassen?
 - [ ] Telefonate verstehen?
@@ -349,6 +400,7 @@ Listening comprehension is the ability to understand spoken German. At B1 level 
 - [ ] Zusammenhänge erfassen?
 
 **Bewerten Sie sich / Rate yourself:**
+
 - 5-7 Ja: Ausgezeichnet / Excellent
 - 3-4 Ja: Gut / Good
 - 1-2 Ja: Weiter üben / Keep practicing

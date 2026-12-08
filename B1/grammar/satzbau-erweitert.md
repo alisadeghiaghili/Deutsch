@@ -1,4 +1,5 @@
 # Satzbau Extended – Advanced Sentence Structure
+
 # ساختار جمله پیشرفته
 
 ## Overview / مرور کلی
@@ -14,7 +15,7 @@ German sentence structure follows specific rules about word order, clause types,
 ### Basic word order: Subject + Verb + ...
 
 | Type | Example | English | فارسی |
-|------|---------|---------|-------|
+| ------ | --------- | --------- | ------- |
 | Statement | Ich **lerne** Deutsch. | I learn German. | آلمانی یاد می‌گیرم. |
 | Question | **Lernst** du Deutsch? | Do you learn German? | آلمانی یاد می‌گیری؟ |
 | Command | **Lern** Deutsch! | Learn German! | آلمانی یاد بگیر! |
@@ -22,7 +23,7 @@ German sentence structure follows specific rules about word order, clause types,
 ### Position of elements:
 
 | Position | Element | Example |
-|----------|---------|---------|
+| ---------- | --------- | --------- |
 | 1st | Subject (normal) | **Ich** lerne Deutsch. |
 | 1st | Verb (question) | **Lernst** du Deutsch? |
 | 1st | Adverb (emphasis) | **Heute** lerne ich Deutsch. |
@@ -35,7 +36,7 @@ German sentence structure follows specific rules about word order, clause types,
 ### Hauptsatz + Nebensatz (Main clause + Subordinate clause)
 
 | Structure | Example | English | فارسی |
-|-----------|---------|---------|-------|
+| ----------- | --------- | --------- | ------- |
 | Statement + dass | Ich weiß, **dass** er Deutsch **lernt**. | I know that he learns German. | می‌دانم آلمانی یاد می‌گیرد. |
 | Statement + weil | Ich bleibe, **weil** ich müde **bin**. | I stay because I'm tired. | می‌مانم چون خسته‌ام. |
 | Statement + wenn | Ich komme, **wenn** du Zeit **hast**. | I come when you have time. | می‌آیم وقتی وقت داشته باشی. |
@@ -43,7 +44,7 @@ German sentence structure follows specific rules about word order, clause types,
 ### Key rule: Verb goes to the end in Nebensatz
 
 | Hauptsatz | Nebensatz | Combined |
-|-----------|-----------|----------|
+| ----------- | ----------- | ---------- |
 | Ich weiß | er lernt Deutsch | Ich weiß, dass er Deutsch **lernt**. |
 | Ich bleibe | ich bin müde | Ich bleibe, weil ich müde **bin**. |
 | Ich komme | du hast Zeit | Ich komme, wenn du Zeit **hast**. |
@@ -55,7 +56,7 @@ German sentence structure follows specific rules about word order, clause types,
 ### Two-level nesting:
 
 | German | English | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | Ich glaube, dass er weiß, dass ich komme. | I believe that he knows that I'm coming. | باور دارم که او می‌داند که من می‌آیم. |
 | Sie sagt, dass sie denkt, dass es gut ist. | She says that she thinks that it's good. | او می‌گوید که فکر می‌کند که خوب است. |
 | Er meint, dass er glaubt, dass das stimmt. | He means that he believes that it's true. | او منظورش این است که باور دارد که درست است. |
@@ -63,7 +64,7 @@ German sentence structure follows specific rules about word order, clause types,
 ### Three-level nesting (advanced):
 
 | German | English | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | Ich glaube, dass er weiß, dass sie denkt, dass es stimmt. | I believe that he knows that she thinks that it's true. | باور دارم که او می‌داند که او فکر می‌کند که درست است. |
 
 **Note:** German allows deep nesting, but in practice, try to keep it to 2-3 levels for clarity.
@@ -77,7 +78,7 @@ German sentence structure follows specific rules about word order, clause types,
 ### V2 Rule (Verb in Second Position):
 
 | Rule | Example | Explanation |
-|------|---------|-------------|
+| ------ | --------- | ------------- |
 | Verb always 2nd in main clause | Ich **lerne** heute Deutsch. | Verb is in position 2 |
 | Adverb first → verb still 2nd | Heute **lerne** ich Deutsch. | Subject and verb swap |
 | Object first → verb still 2nd | Deutsch **lerne** ich gern. | Subject and verb swap |
@@ -85,7 +86,7 @@ German sentence structure follows specific rules about word order, clause types,
 ### TeKaMoLo – Adverb Order:
 
 | Position | Type | Example |
-|----------|------|---------|
+| ---------- | ------ | --------- |
 | Te | Temporal (time) | **Heute** |
 | Ka | Kausal (reason) | **deswegen** |
 | Mo | Modal (manner) | **gern** |
@@ -96,7 +97,7 @@ German sentence structure follows specific rules about word order, clause types,
 ### Position of different elements:
 
 | Element | Position | Example |
-|---------|----------|---------|
+| --------- | ---------- | --------- |
 | Subject | 1st (normal) | **Ich** lerne Deutsch. |
 | Verb | 2nd (main clause) | Ich **lerne** Deutsch. |
 | Adverb (time) | 1st or after verb | **Heute** lerne ich Deutsch. |
@@ -112,7 +113,7 @@ German sentence structure follows specific rules about word order, clause types,
 ### Fronting for emphasis:
 
 | Emphasis | German | English | فارسی |
-|----------|--------|---------|-------|
+| ---------- | -------- | --------- | ------- |
 | Time | **Morgen** fahre ich nach Berlin. | TOMORROW I'm going to Berlin. | **فردا** به برلین می‌روم. |
 | Place | **In Berlin** wohne ich seit Jahren. | IN BERLIN I've lived for years. | **در برلین** سال‌هاست زندگی می‌کنم. |
 | Manner | **Gern** lerne ich Deutsch. | GLADLY I learn German. | **با کمال میل** آلمانی یاد می‌گیرم. |
@@ -121,7 +122,7 @@ German sentence structure follows specific rules about word order, clause types,
 ### Inverted word order after fronted elements:
 
 | Fronted Element | Structure | Example |
-|-----------------|-----------|---------|
+| ----------------- | ----------- | --------- |
 | Adverb | Adv + V + S | **Heute** **lerne** ich Deutsch. |
 | Object | O + V + S | **Deutsch** **lerne** ich gern. |
 | Prepositional phrase | PP + V + S | **In Berlin** **wohne** ich. |
@@ -131,7 +132,7 @@ German sentence structure follows specific rules about word order, clause types,
 ## Types of Main Clauses / انواع جملات اصلی
 
 | Type | Structure | Example |
-|------|-----------|---------|
+| ------ | ----------- | --------- |
 | Statement | S + V + ... | Ich lerne Deutsch. |
 | Yes/No Question | V + S + ... | Lernst du Deutsch? |
 | W-Question | Wh + V + S + ... | Was lernst du? |
@@ -161,7 +162,7 @@ German sentence structure follows specific rules about word order, clause types,
 ### Reorder the words:
 
 | # | Words | Correct Order | English |
-|---|-------|---------------|---------|
+| --- | ------- | --------------- | --------- |
 | 1 | ich / Deutsch / heute / lerne | Ich lerne heute Deutsch. | I learn German today. |
 | 2 | Deutsch / ich / gern / lerne | Deutsch lerne ich gern. | I like learning German. |
 | 3 | in / ich / Berlin / wohne | Ich wohne in Berlin. | I live in Berlin. |
@@ -170,7 +171,7 @@ German sentence structure follows specific rules about word order, clause types,
 ### Fill in the verb position:
 
 | # | German | Answer | English |
-|---|--------|--------|---------|
+| --- | -------- | -------- | --------- |
 | 1 | Ich ___ heute Deutsch. | lerne | I learn German today. |
 | 2 | Heute ___ ich Deutsch. | lerne | Today I learn German. |
 | 3 | Deutsch ___ ich gern. | lerne | I like learning German. |
@@ -189,6 +190,7 @@ German sentence structure follows specific rules about word order, clause types,
 7. **Comma**: Always use comma between main and subordinate clauses
 
 **نکات کلیدی:**
+
 1. **قانون V2**: فعل همیشه در جایگاه دوم در جملات اصلی است
 2. **جمله وابسته**: فعل به انتهای جمله وابسته می‌رود
 3. **TeKaMoLo**: ترتیب قید = زمانی، علتی، وجهی، مکانی

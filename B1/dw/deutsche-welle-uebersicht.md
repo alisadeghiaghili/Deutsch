@@ -1,7 +1,9 @@
 # Deutsche Welle B1 Übersicht
+
 # DW B1 Course Overview
 
 **Verified entry points (B1):**
+
 - Nicos Weg: https://learngerman.dw.com/en/nicos-weg/c-36519789
 - Profis gesucht – Deutsch im Job: https://learngerman.dw.com/de/profis-gesucht-deutsch-im-job/s-40003247
 - Fortgeschrittene hub: https://learngerman.dw.com/de/fortgeschrittene/s-62079033
@@ -16,6 +18,7 @@
 ### Hauptkurse / Main Courses
 
 #### 1. Deutsch - warum nicht? / German - why not?
+
 - **Level:** A1-B1
 - **Format:** Audio course with exercises
 - **Content:** Daily life situations, grammar, vocabulary
@@ -24,6 +27,7 @@
 - **Description:** Complete audio course from beginner to intermediate
 
 #### 2. Deutsch perfekt / German perfectly
+
 - **Level:** B1-B2
 - **Format:** Magazine + online exercises
 - **Content:** Current topics, grammar, vocabulary
@@ -32,6 +36,7 @@
 - **Description:** Monthly magazine with online exercises
 
 #### 3. Jojo sucht das Glück / Jojo looks for happiness
+
 - **Level:** A2-B1
 - **Format:** Video series
 - **Content:** Everyday life, relationships, work
@@ -40,6 +45,7 @@
 - **Description:** Video series about a young woman's life
 
 #### 4. Nicos Weg / Nico's Way
+
 - **Level:** A1-B1
 - **Format:** Video series
 - **Content:** Daily life in Germany
@@ -48,6 +54,7 @@
 - **Description:** Video series following Nico's experiences in Germany
 
 #### 5. Fit fürs B1 - Zertifikat Deutsch
+
 - **Level:** B1
 - **Format:** Online course
 - **Content:** Exam preparation
@@ -58,6 +65,7 @@
 ### Zusätzliche Kurse / Additional Courses
 
 #### 6. Deutsche Grammatik / German Grammar
+
 - **Level:** A2-B2
 - **Format:** Online exercises
 - **Content:** Grammar explanations and practice
@@ -65,6 +73,7 @@
 - **Free:** Yes
 
 #### 7. Deutsch für Integrationskurse / German for Integration Courses
+
 - **Level:** A1-B1
 - **Format:** Textbook + online
 - **Content:** Integration course material
@@ -78,6 +87,7 @@
 ### Für B1 Niveau / For B1 Level
 
 #### 1. Easy German
+
 - **URL:** youtube.com/easygerman
 - **Content:** Street interviews, cultural topics
 - **Level:** A2-B2
@@ -85,6 +95,7 @@
 - **Frequency:** Weekly videos
 
 #### 2. Deutsch mit Marija
+
 - **URL:** youtube.com/deutschmitmarija
 - **Content:** Grammar, vocabulary, culture
 - **Level:** A2-B2
@@ -92,6 +103,7 @@
 - **Frequency:** Regular updates
 
 #### 3. Learn German with Anja
+
 - **URL:** youtube.com/learngermanwithanja
 - **Content:** Grammar, vocabulary, pronunciation
 - **Level:** A1-B2
@@ -99,6 +111,7 @@
 - **Frequency:** Weekly videos
 
 #### 4. Dein Sprachcoach
+
 - **URL:** youtube.com/deinsprachcoach
 - **Content:** Grammar, vocabulary, B1 exam prep
 - **Level:** A2-B2
@@ -106,6 +119,7 @@
 - **Frequency:** Regular updates
 
 #### 5. Deutsch für Euch
+
 - **URL:** youtube.com/deutschfureuch
 - **Content:** Grammar, vocabulary, culture
 - **Level:** A2-B2
@@ -113,6 +127,7 @@
 - **Frequency:** Weekly videos
 
 #### 6. Kurzgesagt – In a Nutshell (German)
+
 - **URL:** youtube.com/kurzgesagt
 - **Content:** Science, technology, culture
 - **Level:** B1-B2
@@ -120,6 +135,7 @@
 - **Frequency:** Bi-weekly videos
 
 #### 7. MrWissen2go
+
 - **URL:** youtube.com/mrwissen2go
 - **Content:** Current events, politics, society
 - **Level:** B1-B2
@@ -133,6 +149,7 @@
 ### Für B1 Niveau / For B1 Level
 
 #### 1. Slow German
+
 - **URL:** slowgerman.com
 - **Content:** Culture, history, current topics
 - **Level:** A2-B2
@@ -141,6 +158,7 @@
 - **Duration:** 10-20 minutes
 
 #### 2. DW Deutsch - Lerntipps
+
 - **URL:** dw.com/podcasts
 - **Content:** Learning tips, grammar, vocabulary
 - **Level:** A2-B2
@@ -149,6 +167,7 @@
 - **Duration:** 5-15 minutes
 
 #### 3. Deutsch Perfekt Audio
+
 - **URL:** dw.com/deutschperfekt
 - **Content:** Current topics, interviews
 - **Level:** B1-B2
@@ -157,6 +176,7 @@
 - **Duration:** 10-20 minutes
 
 #### 4. Lage der Nation
+
 - **URL:** lagedernation.com
 - **Content:** Politics, current events
 - **Level:** B1-B2
@@ -165,6 +185,7 @@
 - **Duration:** 60-90 minutes
 
 #### 5. Fest & Flauschig
+
 - **URL:** festundflauschig.de
 - **Content:** Comedy, life, culture
 - **Level:** B1-B2
@@ -173,6 +194,7 @@
 - **Duration:** 60-90 minutes
 
 #### 6. Gemischtes Hack
+
 - **URL:** gemischteshack.de
 - **Content:** Comedy, daily life
 - **Level:** B1-B2
@@ -181,6 +203,7 @@
 - **Duration:** 60-90 minutes
 
 #### 7. Alles gesagt?
+
 - **URL:** allessagt.de
 - **Content:** Interviews with celebrities
 - **Level:** B1-B2
@@ -195,6 +218,7 @@
 ### Für B1 Niveau / For B1 Level
 
 #### 1. Deutsch Perfekt Magazine
+
 - **Level:** B1-B2
 - **Format:** Monthly magazine
 - **Content:** Current topics, grammar, exercises
@@ -203,6 +227,7 @@
 - **Why:** Excellent for vocabulary and grammar
 
 #### 2. Grammatik aktiv B1
+
 - **Level:** B1
 - **Format:** Workbook
 - **Content:** Grammar exercises
@@ -211,6 +236,7 @@
 - **Why:** Comprehensive grammar practice
 
 #### 3. Mit Erfolg zum Goethe-Zertifikat B1
+
 - **Level:** B1
 - **Format:** Exam preparation book
 - **Content:** Test practice, strategies
@@ -219,6 +245,7 @@
 - **Why:** Excellent exam preparation
 
 #### 4. Aspekte neu B1
+
 - **Level:** B1
 - **Format:** Textbook
 - **Content:** Complete B1 course
@@ -227,14 +254,16 @@
 - **Why:** Standard B1 textbook
 
 #### 5. Netzwerk neu B1
+
 - **Level:** B1
 - **Format:** Textbook
 - **Content:** Complete B1 course
-- **Publisher:** Klett
+- **Publisher:** Hueber
 - **Price:** ~€30
 - **Why:** Modern, communicative approach
 
 #### 6. Menschen B1
+
 - **Level:** B1
 - **Format:** Textbook
 - **Content:** Complete B1 course
@@ -243,6 +272,7 @@
 - **Why:** Popular, well-structured
 
 #### 7. Sicher! B1
+
 - **Level:** B1
 - **Format:** Textbook
 - **Content:** Complete B1 course
@@ -251,6 +281,7 @@
 - **Why:** Clear structure, good exercises
 
 #### 8. Erkundungen B1
+
 - **Level:** B1
 - **Format:** Textbook
 - **Content:** Complete B1 course
@@ -303,12 +334,14 @@
 ### B1 Prüfung / B1 Exam
 
 **Goethe-Zertifikat B1:**
+
 - Lesen (Reading): 65 minutes
 - Hören (Listening): 40 minutes
 - Schreiben (Writing): 60 minutes
 - Sprechen (Speaking): 15 minutes
 
 **TestDaF:**
+
 - Lesen (Reading): 60 minutes
 - Hören (Listening): 40 minutes
 - Schreiben (Writing): 60 minutes
@@ -343,15 +376,18 @@
 ### Vorschlag / Suggestion
 
 **Morgens / Morning:**
+
 - 15 Min DW Hören
 - 10 Min Vokabeln lernen
 - 5 Min Grammatik wiederholen
 
 **Mittags / Midday:**
+
 - 15 Min Podcast hören
 - 10 Min Lesen üben
 
 **Abends / Evening:**
+
 - 20 Min Schreiben üben
 - 15 Min Sprechpraxis
 - 10 Min Wortschatz wiederholen

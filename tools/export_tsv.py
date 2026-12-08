@@ -143,16 +143,22 @@ def parse_verbs(path: Path) -> list[dict[str, str]]:
         return rows
     header: list[str] | None = None
     idx: dict[str, int] = {}
+    in_verb_table = False
     for line in path.read_text(encoding="utf-8", errors="replace").splitlines():
         cells = split_row(line)
         if not cells:
             continue
-        if is_header(cells) and header is None:
-            header = [c.lower() for c in cells]
-            for i, h in enumerate(header):
-                idx[h] = i
+        if is_header(cells):
+            low = " ".join(c.lower() for c in cells)
+            verb_header = any(k in low for k in ("präteritum", "perfekt", "class", "auxiliary"))
+            if header is None or verb_header:
+                header = [c.lower() for c in cells]
+                idx = {}
+                for i, h in enumerate(header):
+                    idx[h] = i
+            in_verb_table = verb_header
             continue
-        if header is None or is_header(cells):
+        if header is None or not in_verb_table:
             continue
         if len(cells) < 3:
             continue

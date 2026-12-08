@@ -1,10 +1,10 @@
 {
   "name": "deutsch-study-notes",
   "private": true,
-  "version": "0.6.0",
+  "version": "0.7.0",
   "description": "CEFR German study notes with Persian glosses",
   "scripts": {
-    "lint": "markdownlint-cli '**/*.md' --config .markdownlint.json --ignore node_modules --ignore legacy",
+    "lint": "markdownlint '**/*.md' --config .markdownlint.json --ignore node_modules --ignore legacy",
     "validate": "python tools/validate_corpus.py --root .",
     "export:tsv": "python tools/export_tsv.py --root .",
     "check:tsv": "python tools/check_tsv_drift.py --root .",

@@ -4,6 +4,10 @@
 Checks (blocking by default):
   - encoding corruption characters and mixed-script Persian glosses
   - vocabulary rows: gender emoji vs Gender/Article coherence
+  - vocabulary rows: lemma article vs Gender cell coherence
+  - vocabulary rows: full-case stamps (Nom/Acc/Dat/Gen) are banned (POLICY §3)
+  - vocabulary rows: Plural == lemma warning (possible invented plural)
+  - verb rows: adjective-as-verb entries (e.g. appetitlich, POLICY §2.3)
   - known-bad infinitives / Präteritum patterns
   - TSV flashcards: header presence, field count, mixed-script Persian
   - listening filenames match folder level
@@ -29,6 +33,11 @@ from pathlib import Path
 CORRUPTION = re.compile(r"[断]|[^\x00-\x7F؀-ۿݐ-ݿऀ-ॿ一-鿿]")
 # Persian block + common punctuation; Latin 'den/ten/en' glued to Persian is a defect
 MIXED_PERSIAN = re.compile(r"[؀-ۿ]+(?:den|ten|en)\b")
+# Persian/Arabic-script letter directly followed by an ASCII letter = glued-token defect
+# (catches e.g. 'می‌کردdom', 'دادEN', 'یاQuizlet' regardless of case or stem)
+MIXED_SCRIPT_ADJACENT = re.compile(r"[؀-ۿ][A-Za-z]")
+# CJK characters in a German/Persian corpus are corruption (e.g. 反射, 回头, 写字楼)
+CJK_CHARACTERS = re.compile(r"[一-鿿぀-ヿ㐀-䶿]")
 # Latin letters that appear *inside* a Persian-looking token after a space-run of Persian
 KARDEN = re.compile(r"کرden|دادen|گفten|یافten|شناسen")
 
@@ -101,6 +110,12 @@ def check_text_corruption(path: Path, text: str, report: Report) -> None:
             report.err(path, i, "encoding corruption character 断")
         if KARDEN.search(line):
             report.err(path, i, f"mixed-script Persian gloss: {KARDEN.search(line).group(0)!r}")
+        m = MIXED_SCRIPT_ADJACENT.search(line)
+        if m:
+            report.err(path, i, f"mixed-script Persian+Latin glued token: {m.group(0)!r} (missing space or corruption)")
+        c = CJK_CHARACTERS.search(line)
+        if c:
+            report.err(path, i, f"CJK characters in content (corruption): {c.group(0)!r}")
         # detect Persian + Latin suffix glued: e.g. کرden
         for m in re.finditer(r"[؀-ۿ]{2,}(?:den|ten|en)\b", line):
             report.err(path, i, f"mixed-script Persian suffix: {m.group(0)!r}")
@@ -199,6 +214,96 @@ def check_verb_class_vs_form(path: Path, text: str, report: Report) -> None:
             report.err(path, i, f"separable verb labeled regular with irregular form {prateritum!r}")
 
 
+def check_vocab_lemma_article(path: Path, text: str, report: Report) -> None:
+    """Lemma's own article (der/die/das) must match the Gender cell (POLICY §3)."""
+    expected = {"maskulin": "der", "feminin": "die", "neutral": "das", "neutrum": "das", "plural": "die"}
+    for i, line in enumerate(text.splitlines(), 1):
+        if not is_md_table_row(line):
+            continue
+        parts = cells(line)
+        if len(parts) < 5:
+            continue
+        first = parts[0]
+        m = re.match(r"^(?:[🔵🔴🟢🟡⭐💡]\s*)?(der|die|das)\s+", first)
+        if not m:
+            continue
+        lemma_article = m.group(1).lower()
+        gender_cell = ""
+        for p in parts[1:]:
+            if p.lower().rstrip(".") in {"maskulin", "feminin", "neutral", "neutrum", "plural"}:
+                gender_cell = p.lower().rstrip(".")
+                break
+        if not gender_cell:
+            continue
+        exp = expected.get(gender_cell)
+        if exp and lemma_article != exp:
+            report.err(path, i, f"lemma article '{lemma_article}' contradicts Gender '{gender_cell}' (expected '{exp}')")
+
+
+def is_full_case_stamp(value: str) -> bool:
+    """True for full-case stamps like 'Nom/Acc/Dat/Gen', '[Nom][Akk][Dat][Gen]',
+    '[Nom] [Akk] [Dat] [Dat] [Gen]' (malformed variants), 'Akk, Dat, Gen'."""
+    n = re.sub(r"[\s,]+", "", value.strip())
+    if n in {"AkkDatGen"}:
+        return True
+    has_nom = "[Nom]" in n or n.startswith("Nom")
+    has_gen = "[Gen]" in n or n.endswith("Gen")
+    return has_nom and has_gen
+
+
+FLASHCARD_STAMP = re.compile(r"\[Nom\]\s*\[Akk\]|\bNom/Acc/Dat/Gen\b|\bAkk,\s*Dat,\s*Gen\b")
+
+
+def check_flashcard_stamp_lines(path: Path, text: str, report: Report) -> None:
+    """Catch case stamps anywhere in flashcard decks, including list items
+    (they are not always markdown table rows)."""
+    for i, line in enumerate(text.splitlines(), 1):
+        if FLASHCARD_STAMP.search(line):
+            report.err(path, i, f"full-case stamp in flashcard deck banned (POLICY §3): {line.strip()[:60]!r}")
+
+
+def check_cases_stamp(path: Path, text: str, report: Report) -> None:
+    """Ban full-case stamps in vocabulary tables and flashcard decks (POLICY §3)."""
+    for i, line in enumerate(text.splitlines(), 1):
+        if not is_md_table_row(line):
+            continue
+        for p in cells(line):
+            if is_full_case_stamp(p):
+                report.err(path, i, f"full-case stamp {p!r} banned (POLICY §3): use — or an irregular note")
+
+
+def check_plural_identity(path: Path, text: str, report: Report) -> None:
+    """Warn when the Plural cell equals the singular lemma cell verbatim and Gender is not
+    Plural — e.g. 'die Armut … die Armut'. Legitimate zero-plurals differ in article
+    (das Gemälde … die Gemälde) and therefore do not fire."""
+    for i, line in enumerate(text.splitlines(), 1):
+        if not is_md_table_row(line):
+            continue
+        parts = cells(line)
+        if len(parts) < 7:
+            continue
+        if set(parts[0]) <= set("-: "):
+            continue
+        lemma_cell = re.sub(r"^[🔵🔴🟢🟡⭐💡]\s*", "", parts[0]).strip()
+        gender = parts[3].lower()
+        if parts[5].strip() == lemma_cell and gender != "plural":
+            report.warn(path, i, f"Plural cell equals lemma ({lemma_cell!r}) — verify it is a real zero-plural, not an invented one")
+
+
+def check_adj_as_verb(path: Path, text: str, report: Report) -> None:
+    """Adjectives must not appear as verb-table entries (POLICY §2.3)."""
+    bad = {"appetitlich"}
+    for i, line in enumerate(text.splitlines(), 1):
+        if not is_md_table_row(line):
+            continue
+        parts = cells(line)
+        if not parts:
+            continue
+        lemma = re.sub(r"^[🔵🔴🟢🟡⭐💡]\s*", "", parts[0]).strip().lower()
+        if lemma in bad:
+            report.err(path, i, f"adjective-as-verb entry {lemma!r} is invalid (POLICY §2.3)")
+
+
 def check_tsv(path: Path, report: Report) -> None:
     try:
         text = path.read_text(encoding="utf-8")
@@ -218,6 +323,10 @@ def check_tsv(path: Path, report: Report) -> None:
     for i, line in enumerate(lines, 1):
         if KARDEN.search(line) or re.search(r"[؀-ۿ]{2,}(?:den|ten|en)\b", line):
             report.err(path, i, "mixed-script Persian in TSV")
+        if MIXED_SCRIPT_ADJACENT.search(line):
+            report.err(path, i, f"mixed-script Persian+Latin glued token in TSV: {MIXED_SCRIPT_ADJACENT.search(line).group(0)!r}")
+        if CJK_CHARACTERS.search(line):
+            report.err(path, i, f"CJK characters in TSV (corruption): {CJK_CHARACTERS.search(line).group(0)!r}")
         if "geve " in line or " geve " in line:
             report.err(path, i, "typo: geve (expected gebe)")
         n = len(line.split("\t"))
@@ -242,7 +351,7 @@ def check_listening_names(root: Path, report: Report) -> None:
 def check_internal_links(root: Path, report: Report) -> None:
     link_re = re.compile(r"\[[^\]]+\]\(([^)]+)\)")
     for md in root.rglob("*.md"):
-        if any(part in {"legacy", "tools", "docs"} for part in md.parts):
+        if any(part in {"legacy", "tools", "docs", "node_modules", ".git"} for part in md.parts):
             continue
         text = md.read_text(encoding="utf-8", errors="replace")
         for i, line in enumerate(text.splitlines(), 1):
@@ -274,6 +383,10 @@ def iter_content_files(root: Path) -> list[Path]:
 
 
 def main(argv: list[str] | None = None) -> int:
+    try:
+        sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    except (AttributeError, ValueError):
+        pass
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", type=Path, default=Path.cwd())
     parser.add_argument("--warn-only", action="store_true")
@@ -290,8 +403,15 @@ def main(argv: list[str] | None = None) -> int:
         check_known_bad_german(path, text, report)
         if "vocabulary" in path.parts and path.name == "words.md":
             check_vocab_gender(path, text, report)
+            check_vocab_lemma_article(path, text, report)
+            check_plural_identity(path, text, report)
+            check_cases_stamp(path, text, report)
         if path.name == "verbs.md":
             check_verb_class_vs_form(path, text, report)
+            check_adj_as_verb(path, text, report)
+        if path.parent.name == "flashcards" and path.suffix == ".md":
+            check_cases_stamp(path, text, report)
+            check_flashcard_stamp_lines(path, text, report)
 
     check_listening_names(root, report)
     check_internal_links(root, report)

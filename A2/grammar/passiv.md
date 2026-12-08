@@ -24,7 +24,7 @@ The passive voice focuses on the **action** or the **object** being acted upon, 
 ### Conjugation of werden in present:
 
 | Person | werden | English | فارسی |
-|--------|--------|---------|-------|
+| -------- | -------- | --------- | ------- |
 | ich | werde | I become | من |
 | du | wirst | you become | تو |
 | er/sie/es | wird | he/she/it becomes | او |
@@ -35,7 +35,7 @@ The passive voice focuses on the **action** or the **object** being acted upon, 
 ### Examples / مثال‌ها:
 
 | Active (Aktiv) | Passive (Passiv) | English | فارسی |
-|----------------|-------------------|---------|-------|
+| ---------------- | ------------------- | --------- | ------- |
 | Man baut das Haus. | Das Haus **wird gebaut**. | The house is being built. | خانه در حال ساخته شدن است. |
 | Man schreibt die Briefe. | Die Briefe **werden geschrieben**. | The letters are being written. | نامه‌ها در حال نوشته شدن هستند. |
 | Man kocht das Essen. | Das Essen **wird gekocht**. | The food is being cooked. | غذا در حال پخته شدن است. |
@@ -54,7 +54,7 @@ The passive voice focuses on the **action** or the **object** being acted upon, 
 ### Examples / مثال‌ها:
 
 | Active (Präteritum) | Passive (Präteritum) | English | فارسی |
-|---------------------|----------------------|---------|-------|
+| --------------------- | ---------------------- | --------- | ------- |
 | Man baute das Haus. | Das Haus **wurde gebaut**. | The house was built. | خانه ساخته شد. |
 | Man schrieb die Briefe. | Die Briefe **wurden geschrieben**. | The letters were written. | نامه‌ها نوشته شدند. |
 | Man kochte das Essen. | Das Essen **wurde gekocht**. | The food was cooked. | غذا پخته شد. |
@@ -71,7 +71,7 @@ When you want to mention **who** performs the action, use **von + Dativ**.
 وقتی می‌خواهید ذکر کنید **چه کسی** عمل را انجام می‌دهد، از **von + حالت مفعولی (Dativ)** استفاده کنید.
 
 | Passive with Agent | English | فارسی |
-|--------------------|---------|-------|
+| -------------------- | --------- | ------- |
 | Das Haus wird **von dem Architekten** gebaut. | The house is being built by the architect. | خانه توسط معمار ساخته می‌شود. |
 | Die Briefe wurden **von mir** geschrieben. | The letters were written by me. | نامه‌ها توسط من نوشته شدند. |
 | Das Buch ist **von einem berühmten Autor** geschrieben. | The book was written by a famous author. | کتاب توسط یک نویسنده مشهور نوشته شده. |
@@ -82,7 +82,7 @@ When you want to mention **who** performs the action, use **von + Dativ**.
 **نکته مهم:** برای فاعل‌های زنده از von + Dativ و برای فاعل‌های غیرزنده می‌توانید از **durch + Akkusativ** نیز استفاده کنید.
 
 | Passive with durch | English | فارسی |
-|--------------------|---------|-------|
+| -------------------- | --------- | ------- |
 | Der Wald wurde **durch den Brand** zerstört. | The forest was destroyed by the fire. | جنگل توسط آتش‌سوزی نابود شد. |
 | Die Straße wurde **durch den Regen** beschädigt. | The street was damaged by the rain. | خیابان توسط باران آسیب دید. |
 
@@ -91,7 +91,7 @@ When you want to mention **who** performs the action, use **von + Dativ**.
 ## 4. More Common Passive Verbs / فعل‌های مجهول رایج‌تر
 
 | Partizip II | Infinitive | Meaning | فارسی | Passive Example |
-|-------------|------------|---------|-------|-----------------|
+| ------------- | ------------ | --------- | ------- | ----------------- |
 | gebaut | bauen | to build | ساختن | Das Haus wird gebaut. |
 | geschrieben | schreiben | to write | نوشتن | Der Brief wird geschrieben. |
 | gelesen | lesen | to read | خواندن | Das Buch wird gelesen. |
@@ -117,7 +117,7 @@ When you want to mention **who** performs the action, use **von + Dativ**.
 ## 5. Passive with Modal Verbs / مجهول با فعل‌های کمکی
 
 | Modal | Passive Example | English | فارسی |
-|-------|-----------------|---------|-------|
+| ------- | ----------------- | --------- | ------- |
 | müssen | Das muss **geschrieben** werden. | This must be written. | این باید نوشته شود. |
 | können | Das kann **gemacht** werden. | This can be done. | این می‌تواند انجام شود. |
 | sollen | Das soll **gekocht** werden. | This should be cooked. | این باید پخته شود. |
@@ -129,6 +129,7 @@ When you want to mention **who** performs the action, use **von + Dativ**.
 > Modal verb + Partizip II + werden
 
 **Examples with full sentences / مثال‌ها با جملات کامل:**
+
 - Das Auto **muss repariert werden**. / ماشین باید تعمیر شود.
 - Die Prüfung **kann verschoben werden**. / امتحان می‌تواند به تعویق بیفتد.
 - Das Essen **soll sofort gegessen werden**. / غذا باید فوراً خورده شود.
@@ -141,7 +142,7 @@ When you want to mention **who** performs the action, use **von + Dativ**.
 ### Use Passive when / از مجهول استفاده کنید وقتی:
 
 | Situation | English | فارسی | Example |
-|-----------|---------|-------|---------|
+| ----------- | --------- | ------- | --------- |
 | Unknown agent | The doer is unknown | فاعل ناشناخته است | Das Auto wurde gestohlen. / ماشین دزدیده شد. |
 | Unimportant agent | The doer is unimportant | فاعل مهم نیست | Das Buch wurde 1990 geschrieben. / کتاب در سال ۱۹۹۰ نوشته شد. |
 | General truth | General statement | بیان کلی | In Deutschland wird Deutsch gesprochen. / در آلمان آلمانی صحبت می‌شود. |
@@ -151,7 +152,7 @@ When you want to mention **who** performs the action, use **von + Dativ**.
 ### Use Active when / از فعیل استفاده کنید وقتی:
 
 | Situation | English | فارسی | Example |
-|-----------|---------|-------|---------|
+| ----------- | --------- | ------- | --------- |
 | Known agent | The doer is important | فاعل مهم است | Ich habe das Buch gelesen. / من کتاب را خواندم. |
 | Personal action | Personal responsibility | مسئولیت شخصی | Wir haben die Prüfung bestanden. / ما در امتحان قبول شدیم. |
 | Conversation | Everyday speech | مکالمه روزمره | Hast du die Tür geschlossen? / آیا در را بستی؟ |
@@ -161,7 +162,7 @@ When you want to mention **who** performs the action, use **von + Dativ**.
 ## 7. Common Mistakes / اشتباهات رایج
 
 | Mistake | فارسی | Correct | فارسی صحیح |
-|---------|-------|---------|------------|
+| --------- | ------- | --------- | ------------ |
 | Das Haus wird **bau**. | ❌ | Das Haus wird **gebaut**. | ✅ |
 | Die Briefe **wird** geschrieben. | ❌ (فعل اشتباه) | Die Briefe **werden** geschrieben. | ✅ (جمع) |
 | Das Auto wird **von ich** repariert. | ❌ | Das Auto wird **von mir** repariert. | ✅ (Dativ) |
@@ -171,7 +172,7 @@ When you want to mention **who** performs the action, use **von + Dativ**.
 ## 8. Summary / خلاصه
 
 | Tense | Structure | Example | English | فارسی |
-|-------|-----------|---------|---------|-------|
+| ------- | ----------- | --------- | --------- | ------- |
 | Present | werden + PII | Das wird gemacht. | This is done. | این انجام می‌شود. |
 | Past | wurde + PII | Das wurde gemacht. | This was done. | این انجام شد. |
 | + Modal | Modal + PII + werden | Das muss gemacht werden. | This must be done. | این باید انجام شود. |

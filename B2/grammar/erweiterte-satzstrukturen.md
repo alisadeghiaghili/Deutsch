@@ -13,7 +13,7 @@
 ### Structure | ساختار
 
 | Type | Example |
-|---|---|
+| --- | --- |
 | **Simple** | Ich weiß, dass er kommt. |
 | **2-level nesting** | Ich weiß, dass er sagt, dass sie kommt. |
 | **3-level nesting** | Ich glaube, dass er meint, dass sie sagt, dass es stimmt. |
@@ -33,7 +33,7 @@ very exciting.)
 ### Tips for Readability | نکات برای خوانایی
 
 | Tip | Example |
-|---|---|
+| --- | --- |
 | Use commas correctly | Ich weiß, **dass** er kommt. |
 | Avoid too many levels (max 3–4) | Split into two sentences if needed |
 | Use relative clauses for description | Der Mann, **der dort steht**, … |
@@ -49,7 +49,7 @@ very exciting.)
 ### Present Participle (Partizip I) | وجه وصفی حال
 
 | Structure | Example |
-|---|---|
+| --- | --- |
 | **das lachende Kind** | the laughing child (کودک خندان) |
 | **die singende Vögel** | the singing birds (پرندگان آوازخوان) |
 | **ein lächelnder Mann** | a smiling man (مرد لبخندزن) |
@@ -57,7 +57,7 @@ very exciting.)
 ### Past Participle (Partizip II) | وجه وصفی گذشته
 
 | Structure | Example |
-|---|---|
+| --- | --- |
 | **das gelesene Buch** | the read book (کتاب خوانده‌شده) |
 | **ein zerbrochenes Fenster** | a broken window (پنجره شکسته) |
 | **die geschlossene Tür** | the closed door (درب بسته) |
@@ -87,7 +87,7 @@ Vom Regen durchnässt, kam er nach Hause.
 ### Types | انواع
 
 | Structure | Example | Translation |
-|---|---|---|
+| --- | --- | --- |
 | **um … zu + Inf.** (in order to) | Er kam, **um** mir **zu helfen**. | He came to help me. |
 | **ohne … zu + Inf.** (without) | Sie ging, **ohne** etwas **zu sagen**. | She left without saying anything. |
 | **anstatt … zu + Inf.** (instead of) | Er blieb, **anstatt** zu **gehen**. | He stayed instead of going. |
@@ -122,7 +122,7 @@ Beim Essen telefonierte er.
 ### Types | انواع
 
 | Type | Example |
-|---|---|
+| --- | --- |
 | **Name** | Berlin, **die Hauptstadt Deutschlands**, ist groß. |
 | **Title** | Herr Müller, **der Geschäftsführer**, kam pünktlich. |
 | **Explanation** | Er trank Kaffee, **einen heißen, schwarzen Tee**. |
@@ -131,7 +131,7 @@ Beim Essen telefonierte er.
 ### Position Rules | قواعد جایگاه
 
 | Position | Example |
-|---|---|
+| --- | --- |
 | **Nachgestellt** (after the noun) | Der Chef, **Herr Schmidt**, kam. |
 | **Vorgestellt** (before the noun) | **Berliner**, die Hauptstadt, ist groß. |
 | **In parentheses** | Das Buch (meins, das neue) liegt dort. |
@@ -147,7 +147,7 @@ Beim Essen telefonierte er.
 ### Types | انواع
 
 | Type | Example |
-|---|---|
+| --- | --- |
 | **Parenthese (Klammern)** | Er kam – ich weiß nicht wann – und ging. |
 | **Einschub (commas)** | Er kam, ich glaube um 5 Uhr, und ging. |
 | **Apposition** | Mein Bruder, ein Arzt, wohnt in Berlin. |
@@ -170,7 +170,7 @@ Er sagte – das war gestern – er würde kommen.
 ## 6. Complete Examples | مثال‌های کامل
 
 | German | English | Persian |
-|---|---|---|
+| --- | --- | --- |
 | Der Mann, **der dort steht**, sagt, dass er kommt. | The man standing there says he is coming. | مردی که آنجا ایستاده می‌گوید می‌آید. |
 | Das **vom Wind bewegte** Blatt fiel. | The leaf moved by the wind fell. | برگی که توسط باد حرکت داده شده بود افتاد. |
 | **Um** den Zug **zu erreichen**, musste er rennen. | To catch the train, he had to run. | برای رسیدن به قطار، مجبور شد بدود. |

@@ -1,25 +1,27 @@
 # B1 Alltagsphrasen / B1 Everyday Phrases
+
 ## Bilingual (English + Persian) / دوزبانه (انگلیسی + فارسی)
 
 ---
 
 ## 1. Formal Writing / Schriftlich Formell
+
 ### نوشتن رسمی
 
 | German | English | Persian |
-|--------|---------|---------|
+| -------- | --------- | --------- |
 | Sehr geehrte Damen und Herren, | Dear Sir or Madam, | با سلام خدمت خانم‌ها و آقایان محترم، |
 | mit freundlichen Grüßen, | Sincerely, | با احترام، |
 | hiermit möchte ich... | I would like to... | با این نامه می‌خواهم... |
 | ich beziehe mich auf... | I am referring to... | منظور من... است |
 | ich bitte um... | I request... | درخواست... دارم |
 | ich würde gern... | I would like to... | دوست دارم... |
-| could you please... | Could you please... | لطفاً می‌توانید... |
+| Könnten Sie bitte ...? | Could you please... | لطفاً می‌توانید... |
 | für weitere Informationen... | For further information... | برای اطلاعات بیشتر... |
 | ich bin Ihnen dankbar für... | I am grateful to you for... | از شما برای... متشکرم |
 | bitte zögern Sie nicht, mich zu kontaktieren | please do not hesitate to contact me | لطفاً در تماس با من دریغ نکنید |
 | ich freue mich auf Ihre Antwort | I look forward to your answer | منتظر پاسخ شما هستم |
-| hiermit bestätige ich... | I hereby confirm... | اینجا تأیید می‌کنم... |
+| hiermit bestätige ich... | I hereby confirm... | بدینوسیله تأیید می‌کنم... |
 | ich möchte mich für... bedanken | I would like to thank you for... | می‌خواهم برای... از شما تشکر کنم |
 | nach Rücksprache mit... | after consultation with... | پس از مشورت با... |
 | bis zum [Datum] | by [date] | تا تاریخ [تاریخ] |
@@ -27,10 +29,11 @@
 ---
 
 ## 2. Job Interview / Vorstellungsgespräch
+
 ### مصاحبه کاری
 
 | German | English | Persian |
-|--------|---------|---------|
+| -------- | --------- | --------- |
 | Kann ich mich kurz vorstellen? | May I briefly introduce myself? | می‌توانم خودم را معرفی کنم؟ |
 | Ich habe mich auf die Stelle beworben, weil... | I applied for this position because... | برای این موقعیت درخواست دادم زیرا... |
 | Meine Stärken sind... | My strengths are... | نقاط قوت من... هستند |
@@ -43,26 +46,27 @@
 | Können Sie unter Druck arbeiten? | Can you work under pressure? | می‌توانید تحت فشار کار کنید؟ |
 | Ich bin teamfähig und lernbereit. | I am a team player and willing to learn. | من کار تیمی بلدم و آماده یادگیری هستم. |
 | Wann könnte ich anfangen? | When could I start? | کی می‌توانم شروع کنم؟ |
-| Wie hoch ist Ihr Gehaltsvorstellung? | What are your salary expectations? | انتظار حقوقی شما چقدر است? |
+| Wie hoch ist Ihre Gehaltsvorstellung? | What are your salary expectations? | حقوق درخواستی شما چقدر است? |
 | Haben Sie Fragen an uns? | Do you have any questions for us? | سؤالی از ما دارید؟ |
 | Vielen Dank für das Gespräch. | Thank you for the interview. | ممنون از مصاحبه. |
 
 ---
 
 ## 3. Doctor Visit / Arztbesuch
+
 ### ویزیت پزشک
 
 | German | English | Persian |
-|--------|---------|---------|
+| -------- | --------- | --------- |
 | Ich möchte einen Termin vereinbaren. | I would like to make an appointment. | می‌خواهم وقت ویزیت بگیرم. |
 | Was fehlt Ihnen? | What's the matter? | چه مشکلی دارید؟ |
 | Mir tut [Körperteil] weh. | My [body part] hurts. | [عضو بدن]‌ام درد می‌کند. |
 | Ich habe Kopfschmerzen. | I have a headache. | سردرد دارم. |
 | Ich habe Fieber. | I have a fever. | تب دارم. |
 | Ich bin allergisch gegen... | I am allergic to... | به... آلرژی دارم. |
-| Nehme ich die Tabletten vor oder nach dem Essen? | Should I take the pills before or after eating? | قرص‌ها را قبل یا بعد از غذا بخورم؟ |
+| Soll ich die Tabletten vor oder nach dem Essen einnehmen? | Should I take the pills before or after eating? | قرص‌ها را قبل یا بعد از غذا بخورم؟ |
 | Wie oft soll ich die Tabletten einnehmen? | How often should I take the pills? | چند بار قرص‌ها را بخورم? |
-| Haben Sie Nebenwirkungen? | Are there any side effects? | عوارض جانبی دارد? |
+| Gibt es Nebenwirkungen? | Are there any side effects? | عوارض جانبی دارد? |
 | Ich brauche ein Rezept. | I need a prescription. | به نسخه نیاز دارم. |
 | Wo kann ich die Tabletten abholen? | Where can I pick up the pills? | کجا می‌توانم قرص‌ها را تحویل بگیرم? |
 | Wann soll ich wiederkommen? | When should I come back? | کی باید برگردم? |
@@ -73,10 +77,11 @@
 ---
 
 ## 4. University / Universität
+
 ### دانشگاه
 
 | German | English | Persian |
-|--------|---------|---------|
+| -------- | --------- | --------- |
 | Wo ist die Vorlesung? | Where is the lecture? | کلاس سخنرانی کجاست? |
 | Wann ist die nächste Übung? | When is the next tutorial? | جلسه تمرین بعدی کی است? |
 | Ich habe eine Frage zur Hausarbeit. | I have a question about the homework. | درباره تکلیف سؤال دارم. |
@@ -96,10 +101,11 @@
 ---
 
 ## 5. Business / Geschäft
+
 ### کسب‌وکار
 
 | German | English | Persian |
-|--------|---------|---------|
+| -------- | --------- | --------- |
 | Ich möchte einen Termin mit... vereinbaren. | I would like to schedule an appointment with... | می‌خواهم با... قرار ملاقات بگذارم. |
 | Können Sie mir ein Angebot machen? | Can you give me a quote? | می‌توانید پیشنهاد قیمت بدهید? |
 | Was ist der Preis dafür? | What is the price for that? | قیمت آن چقدر است? |
@@ -119,10 +125,11 @@
 ---
 
 ## 6. Opinions / Meinungen
+
 ### نظرات
 
 | German | English | Persian |
-|--------|---------|---------|
+| -------- | --------- | --------- |
 | Meiner Meinung nach... | In my opinion... | به نظر من... |
 | Ich finde, dass... | I think that... | فکر می‌کنم که... |
 | Ich bin der Meinung, dass... | I am of the opinion that... | نظر من این است که... |
@@ -142,10 +149,11 @@
 ---
 
 ## 7. Arguing / Streiten
+
 ### بحث کردن
 
 | German | English | Persian |
-|--------|---------|---------|
+| -------- | --------- | --------- |
 | Das ist nicht fair! | That's not fair! | این منصفانه نیست! |
 | Du hast Unrecht! | You're wrong! | اشتباه می‌کنی! |
 | Ich habe recht! | I'm right! | من درست می‌گویم! |
@@ -165,10 +173,11 @@
 ---
 
 ## 8. Apologizing / Sich entschuldigen
+
 ### عذرخواهی کردن
 
 | German | English | Persian |
-|--------|---------|---------|
+| -------- | --------- | --------- |
 | Es tut mir leid. | I'm sorry. | متأسفم. |
 | Entschuldigen Sie bitte. | Please excuse me. | لطفاً ببخشید. |
 | Verzeihen Sie. | Forgive me. | ببخشید. |
@@ -188,10 +197,11 @@
 ---
 
 ## 9. Persuading / Überzeugen
+
 ### متقاعد کردن
 
 | German | English | Persian |
-|--------|---------|---------|
+| -------- | --------- | --------- |
 | Ich bin sicher, dass das die richtige Entscheidung ist. | I'm sure that's the right decision. | مطمئنم این تصمیم درست است. |
 | Das ist eine Chance, die wir nicht verpassen sollten. | That's a chance we shouldn't miss. | این فرصتی است که نباید از دست بدهیم. |
 | Denk mal darüber nach. | Think about it. | بهش فکر کن. |
@@ -215,12 +225,14 @@
 ### Formal vs. Informal / Formell vs. Informell
 
 **Use formal (Sie) when:**
+
 - Writing to strangers or superiors
 - In business situations
 - At the doctor's office
 - At university with professors
 
 **Use informal (du) when:**
+
 - Talking to friends and family
 - With children
 - In casual settings
@@ -238,5 +250,5 @@
 ---
 
 *B1 Level = Intermediate / Mittelstufe*
-*B1 Phrases = ~300 essential phrases*
+*B1 Phrases = ~135 essential phrases*
 *B1 Conversations = Complex daily situations*

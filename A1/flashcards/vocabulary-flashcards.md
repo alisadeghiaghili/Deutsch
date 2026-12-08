@@ -1,5 +1,7 @@
 # Flashcards - Vocabulary
 
+<!-- markdownlint-disable MD010 -->
+
 - [Markdown Format](#markdown-flashcards)
 - [Anki Import Format](#anki-import-format)
 
@@ -12,30 +14,31 @@ Use these for studying in any text editor. Cover the right side and try to recal
 ### Menschen (People)
 
 #### Front (Test Yourself)
+
 **der ______** (man)
 **die ______** (woman)
 **das ______** (child)
-**die ______** (boy)
-**die ______** (teacher - male)
+**der ______** (boy)
+**der ______** (teacher - male)
 **die ______** (teacher - female)
 **die ______** (mother)
-**die ______** (father)
+**der ______** (father)
 
 #### Back (Answer)
-- **der Mann** = مرد (man) | Plural: die Männer | Cases: [Nom] [Akk] [Dat] [Gen]
-- **die Frau** = زن (woman) | Plural: die Frauen | Cases: [Nom] [Akk] [Dat] [Gen]
-- **das Kind** = کودک (child) | Plural: die Kinder | Cases: [Nom] [Akk] [Dat] [Gen]
-- **der Junge** = پسر (boy) | Plural: die Jungen | Cases: [Nom] [Akk] [Dat] [Gen]
-- **der Lehrer** = معلم مرد (male teacher) | Plural: die Lehrer | Cases: [Nom] [Akk] [Dat] [Gen]
-- **die Lehrerin** = معلم زن (female teacher) | Plural: die Lehrerinnen | Cases: [Nom] [Akk] [Dat] [Gen]
-- **die Mutter** = مادر (mother) | Plural: die Mütter | Cases: [Nom] [Akk] [Dat] [Gen]
-- **der Vater** = پدر (father) | Plural: die Väter | Cases: [Nom] [Akk] [Dat] [Gen]
 
----
+- **der Mann** = مرد (man) | Plural: die Männer
+- **die Frau** = زن (woman) | Plural: die Frauen
+- **das Kind** = کودک (child) | Plural: die Kinder
+- **der Junge** = پسر (boy) | Plural: die Jungen
+- **der Lehrer** = معلم مرد (male teacher) | Plural: die Lehrer
+- **die Lehrerin** = معلم زن (female teacher) | Plural: die Lehrerinnen
+- **die Mutter** = مادر (mother) | Plural: die Mütter
+- **der Vater** = پدر (father) | Plural: die Väter
 
 ### Familie (Family)
 
 #### Front
+
 **die ______** (sister)
 **der ______** (brother)
 **die ______** (grandmother)
@@ -46,6 +49,7 @@ Use these for studying in any text editor. Cover the right side and try to recal
 **der ______** (uncle)
 
 #### Back
+
 - **die Schwester** = خواهر (sister) | Plural: die Schwestern
 - **der Bruder** = برادر (brother) | Plural: die Brüder
 - **die Großmutter** = مادربزرگ (grandmother) | Plural: die Großmütter
@@ -60,6 +64,7 @@ Use these for studying in any text editor. Cover the right side and try to recal
 ### Essen und Trinken (Food & Drink)
 
 #### Front
+
 **das ______** (bread)
 **der ______** (coffee)
 **die ______** (milk)
@@ -70,6 +75,7 @@ Use these for studying in any text editor. Cover the right side and try to recal
 **der ______** (cheese)
 
 #### Back
+
 - **das Brot** = نان (bread) | Plural: die Brote
 - **der Kaffee** = قهوه (coffee) | Plural: die Kaffees
 - **die Milch** = شیر (milk) | No plural
@@ -84,6 +90,7 @@ Use these for studying in any text editor. Cover the right side and try to recal
 ### Farben (Colors)
 
 #### Front
+
 **rot** = ______
 **blau** = ______
 **grün** = ______
@@ -94,6 +101,7 @@ Use these for studying in any text editor. Cover the right side and try to recal
 **orange** = ______
 
 #### Back
+
 - **rot** = قرمز (red)
 - **blau** = آبی (blue)
 - **grün** = سبز (green)
@@ -108,6 +116,7 @@ Use these for studying in any text editor. Cover the right side and try to recal
 ### Zahlen (Numbers)
 
 #### Front
+
 **eins** = ______
 **zwei** = ______
 **drei** = ______
@@ -118,6 +127,7 @@ Use these for studying in any text editor. Cover the right side and try to recal
 **hundert** = ______
 
 #### Back
+
 - **eins** = یک (one)
 - **zwei** = دو (two)
 - **drei** = سه (three)
@@ -135,30 +145,30 @@ Copy the content below into a .txt file and import into Anki with tab separator.
 
 ```
 German	English	Persian	Gender	Plural	Cases	Example
-Mann	man	مرد	Maskulin	die Männer	[Nom][Akk][Dat][Gen]	Der Mann liest.
-Frau	woman	زن	Feminin	die Frauen	[Nom][Akk][Dat][Gen]	Die Frau arbeitet.
-Kind	child	کودک	Neutral	die Kinder	[Nom][Akk][Dat][Gen]	Das Kind spielt.
-Junge	boy	پسر	Maskulin	die Jungen	[Nom][Akk][Dat][Gen]	Der Junge läuft.
-Lehrer	teacher (male)	معلم	Maskulin	die Lehrer	[Nom][Akk][Dat][Gen]	Der Lehrer unterrichtet.
-Lehrerin	teacher (female)	معلم	Feminin	die Lehrerinnen	[Nom][Akk][Dat][Gen]	Die Lehrerin unterrichtet.
-Mutter	mother	مادر	Feminin	die Mütter	[Nom][Akk][Dat][Gen]	Die Mutter kocht.
-Vater	father	پدر	Maskulin	die Väter	[Nom][Akk][Dat][Gen]	Der Vater liest.
-Bruder	brother	برادر	Maskulin	die Brüder	[Nom][Akk][Dat][Gen]	Der Bruder spielt.
-Schwester	sister	خواهر	Feminin	die Schwestern	[Nom][Akk][Dat][Gen]	Die Schwester singt.
-Großvater	grandfather	پدربزرگ	Maskulin	die Großväter	[Nom][Akk][Dat][Gen]	Der Großvater ist alt.
-Großmutter	grandmother	مادربزرگ	Feminin	die Großmütter	[Nom][Akk][Dat][Gen]	Die Großmutter kocht.
-Sohn	son	پسر	Maskulin	die Söhne	[Nom][Akk][Dat][Gen]	Der Sohn ist klein.
-Tochter	daughter	دختر	Feminin	die Töchter	[Nom][Akk][Dat][Gen]	Die Tochter liest.
-Brot	bread	نان	Neutral	die Brote	[Nom][Akk][Dat][Gen]	Das Brot ist frisch.
-Kaffee	coffee	قهوه	Maskulin	die Kaffees	[Nom][Akk][Dat][Gen]	Der Kaffee ist heiß.
-Milch	milk	شیر	Feminin	-	[Nom][Akk][Dat][Gen]	Die Milch ist kalt.
-Wasser	water	آب	Neutral	-	[Nom][Akk][Dat][Gen]	Das Wasser ist kalt.
-Apfel	apple	سیب	Maskulin	die Äpfel	[Nom][Akk][Dat][Gen]	Der Apfel ist rot.
-Banane	banana	موز	Feminin	die Bananen	[Nom][Akk][Dat][Gen]	Die Banane ist gelb.
-Ei	egg	تخم مرغ	Neutral	die Eier	[Nom][Akk][Dat][Gen]	Das Ei ist weiß.
-Käse	cheese	پنیر	Maskulin	-	[Nom][Akk][Dat][Gen]	Der Käse schmeckt gut.
-Hund	dog	سگ	Maskulin	die Hunde	[Nom][Akk][Dat][Gen]	Der Hund bellt.
-Katze	cat	گربه	Feminin	die Katzen	[Nom][Akk][Dat][Gen]	Die Katze schläft.
+Mann	man	مرد	Maskulin	die Männer	—	Der Mann liest.
+Frau	woman	زن	Feminin	die Frauen	—	Die Frau arbeitet.
+Kind	child	کودک	Neutral	die Kinder	—	Das Kind spielt.
+Junge	boy	پسر	Maskulin	die Jungen	—	Der Junge läuft.
+Lehrer	teacher (male)	معلم	Maskulin	die Lehrer	—	Der Lehrer unterrichtet.
+Lehrerin	teacher (female)	معلم	Feminin	die Lehrerinnen	—	Die Lehrerin unterrichtet.
+Mutter	mother	مادر	Feminin	die Mütter	—	Die Mutter kocht.
+Vater	father	پدر	Maskulin	die Väter	—	Der Vater liest.
+Bruder	brother	برادر	Maskulin	die Brüder	—	Der Bruder spielt.
+Schwester	sister	خواهر	Feminin	die Schwestern	—	Die Schwester singt.
+Großvater	grandfather	پدربزرگ	Maskulin	die Großväter	—	Der Großvater ist alt.
+Großmutter	grandmother	مادربزرگ	Feminin	die Großmütter	—	Die Großmutter kocht.
+Sohn	son	پسر	Maskulin	die Söhne	—	Der Sohn ist klein.
+Tochter	daughter	دختر	Feminin	die Töchter	—	Die Tochter liest.
+Brot	bread	نان	Neutral	die Brote	—	Das Brot ist frisch.
+Kaffee	coffee	قهوه	Maskulin	die Kaffees	—	Der Kaffee ist heiß.
+Milch	milk	شیر	Feminin	-	—	Die Milch ist kalt.
+Wasser	water	آب	Neutral	-	—	Das Wasser ist kalt.
+Apfel	apple	سیب	Maskulin	die Äpfel	—	Der Apfel ist rot.
+Banane	banana	موز	Feminin	die Bananen	—	Die Banane ist gelb.
+Ei	egg	تخم مرغ	Neutral	die Eier	—	Das Ei ist weiß.
+Käse	cheese	پنیر	Maskulin	-	—	Der Käse schmeckt gut.
+Hund	dog	سگ	Maskulin	die Hunde	—	Der Hund bellt.
+Katze	cat	گربه	Feminin	die Katzen	—	Die Katze schläft.
 ```
 
 ---
@@ -172,21 +182,23 @@ Katze	cat	گربه	Feminin	die Katzen	[Nom][Akk][Dat][Gen]	Die Katze schläft.
 ### آدم‌ها (Menschen)
 
 #### جلو (خودتان را آزمایش کنید)
+
 **der ______** (مرد)
 **die ______** (زن)
 **das ______** (کودک)
-**die ______** (پسر)
-**die ______** (معلم مرد)
+**der ______** (پسر)
+**der ______** (معلم مرد)
 **die ______** (معلم زن)
 **die ______** (مادر)
-**die ______** (پدر)
+**der ______** (پدر)
 
 #### پشت (پاسخ)
-- **der Mann** = مرد (man) | جمع: die Männer | حالات: [Nom] [Akk] [Dat] [Gen]
-- **die Frau** = زن (woman) | جمع: die Frauen | حالات: [Nom] [Akk] [Dat] [Gen]
-- **das Kind** = کودک (child) | جمع: die Kinder | حالات: [Nom] [Akk] [Dat] [Gen]
-- **der Junge** = پسر (boy) | جمع: die Jungen | حالات: [Nom] [Akk] [Dat] [Gen]
-- **der Lehrer** = معلم مرد (male teacher) | جمع: die Lehrer | حالات: [Nom] [Akk] [Dat] [Gen]
-- **die Lehrerin** = معلم زن (female teacher) | جمع: die Lehrerinnen | حالات: [Nom] [Akk] [Dat] [Gen]
-- **die Mutter** = مادر (mother) | جمع: die Mütter | حالات: [Nom] [Akk] [Dat] [Gen]
-- **der Vater** = پدر (father) | جمع: die Väter | حالات: [Nom] [Akk] [Dat] [Gen]
+
+- **der Mann** = مرد (man) | جمع: die Männer
+- **die Frau** = زن (woman) | جمع: die Frauen
+- **das Kind** = کودک (child) | جمع: die Kinder
+- **der Junge** = پسر (boy) | جمع: die Jungen
+- **der Lehrer** = معلم مرد (male teacher) | جمع: die Lehrer
+- **die Lehrerin** = معلم زن (female teacher) | جمع: die Lehrerinnen
+- **die Mutter** = مادر (mother) | جمع: die Mütter
+- **der Vater** = پدر (father) | جمع: die Väter

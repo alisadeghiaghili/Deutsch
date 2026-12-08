@@ -4,6 +4,7 @@
 - [فارسی](#دوره‌های-dw-سطح-a1)
 
 **Verified entry points (A1):**
+
 - Nicos Weg A1: https://learngerman.dw.com/en/nicos-weg/c-36519789
 - Deutschtrainer: https://learngerman.dw.com/en/deutschtrainer/c-56705009
 - Artikeltrainer: https://learngerman.dw.com/de/artikeltrainer
@@ -24,6 +25,7 @@ Deutsche Welle (DW) is Germany's international broadcaster offering free German 
 A classic DW course with Stefan and Andreas. 4 series covering A1-B1.
 
 **A1 Content (Series 1):**
+
 - Stefan arrives in Germany
 - Self-introduction and greetings
 - Numbers and time
@@ -34,6 +36,7 @@ A classic DW course with Stefan and Andreas. 4 series covering A1-B1.
 - Work and profession
 
 **Key Vocabulary Themes:**
+
 - [ ] Begrüßung (Greetings)
 - [ ] Vorstellung (Self-introduction)
 - [ ] Zahlen (Numbers)
@@ -43,6 +46,7 @@ A classic DW course with Stefan and Andreas. 4 series covering A1-B1.
 - [ ] Berufe (Occupations)
 
 **Key Grammar Topics:**
+
 - [ ] Präsens (Present tense)
 - [ ] Akkusativ (Accusative)
 - [ ] Dativ (Dative)
@@ -56,6 +60,7 @@ A classic DW course with Stefan and Andreas. 4 series covering A1-B1.
 A video-based series for A1-B1. Nico moves from Spain to Germany.
 
 **A1 Content (Level A1):**
+
 - Nico's arrival in Germany
 - Meeting people
 - Everyday situations
@@ -64,6 +69,7 @@ A video-based series for A1-B1. Nico moves from Spain to Germany.
 - Shopping and eating out
 
 **Key Vocabulary Themes:**
+
 - [ ] Ankunft (Arrival)
 - [ ] Menschen treffen (Meeting people)
 - [ ] Alltag (Everyday life)
@@ -72,6 +78,7 @@ A video-based series for A1-B1. Nico moves from Spain to Germany.
 - [ ] Einkaufen (Shopping)
 
 **Key Grammar Topics:**
+
 - [ ] Wortstellung (Word order)
 - [ ] Perfekt (Perfect tense)
 - [ ] Wechselpräpositionen (Two-way prepositions)
@@ -84,6 +91,7 @@ A video-based series for A1-B1. Nico moves from Spain to Germany.
 A soap opera style series for A1-B1.
 
 **A1 Content:**
+
 - Jojo's daily life
 - Friends and family
 - Work and career
@@ -91,6 +99,7 @@ A soap opera style series for A1-B1.
 - City life
 
 **Key Vocabulary Themes:**
+
 - [ ] Glück (Happiness)
 - [ ] Freundschaft (Friendship)
 - [ ] Beruf (Career)
@@ -99,11 +108,12 @@ A soap opera style series for A1-B1.
 
 ---
 
-### 4. Slow German (Langsam gesprochene Nachrichten)
+### 4. Langsam gesprochene Nachrichten (DW slow news)
 
 Slow-paced news for beginners. Great for listening practice.
 
 **Topics:**
+
 - Current events
 - Culture
 - Science
@@ -117,6 +127,7 @@ Slow-paced news for beginners. Great for listening practice.
 Weekly podcast/radio show for A1-B2 levels.
 
 **Content:**
+
 - Cultural topics
 - Grammar explanations
 - Vocabulary building
@@ -127,12 +138,14 @@ Weekly podcast/radio show for A1-B2 levels.
 ## DW Learning Resources
 
 ### Website Resources
+
 - **dw.com/deutsch** - Main learning portal
 - **Nicos Weg interactive exercises** - Grammar and vocabulary practice
 - **Deutsch - warum nicht? exercises** - Course companion exercises
-- **Slow German podcast** - Downloadable audio
+- **Langsam gesprochene Nachrichten** - Downloadable audio
 
 ### Audio/Video
+
 - All courses available as video and audio
 - Downloadable PDFs for offline study
 - Interactive quizzes and exercises
@@ -152,6 +165,7 @@ Deutsche Welle (DW) پخش کننده بین‌المللی آلمان است ک
 یک دوره کلاسیک DW با استفان و آندریاس. ۴ سری A1-B1.
 
 **محتوای A1 (سری ۱):**
+
 - استفان به آلمان می‌رسد
 - معرفی خود و سلام کردن
 - اعداد و زمان
@@ -168,6 +182,7 @@ Deutsche Welle (DW) پخش کننده بین‌المللی آلمان است ک
 یک سری ویدیویی برای A1-B1. نیکو از اسپانیا به آلمان نقل مکان می‌کند.
 
 **محتوای A1 (سطح A1):**
+
 - رسیدن نیکو به آلمان
 - ملاقات با مردم
 - موقعیت‌های روزمره
@@ -186,12 +201,14 @@ Deutsche Welle (DW) پخش کننده بین‌المللی آلمان است ک
 ## منابع یادگیری DW
 
 ### منابع وب‌سایت
+
 - **dw.com/deutsch** - پورتال اصلی یادگیری
 - **Nicos Weg تمرین‌های تعاملی** - تمرین گرامر و واژگان
 - **Deutsch - warum nicht? تمرین‌ها** - تمرین‌های مکمل دوره
-- **Slow German پادکست** - صوت قابل دانلود
+- **Langsam gesprochene Nachrichten پادکست** - صوت قابل دانلود
 
 ### صوت/ویدیو
+
 - تمام دوره‌ها به صورت ویدیو و صوت موجود هستند
 - PDFهای قابل دانلود برای مطالعه آفلاین
 - آزمون‌ها و تمرین‌های تعاملی
