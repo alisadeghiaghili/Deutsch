@@ -56,7 +56,7 @@ jobs:
       - name: Check links
         uses: lycheeverse/lychee-action@v2
         with:
-          args: '--verbose --no-progress --offline --include-fragments false "*.md" "A1/**/*.md" "A2/**/*.md" "B1/**/*.md" "B2/**/*.md" "docs/**/*.md"'
+          args: '--verbose --no-progress --offline "*.md" "A1/**/*.md" "A2/**/*.md" "B1/**/*.md" "B2/**/*.md" "docs/**/*.md"'
           fail: true
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
