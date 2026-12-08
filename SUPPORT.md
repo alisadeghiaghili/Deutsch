@@ -5,7 +5,7 @@ This is a personal study-notes corpus maintained in free time. There is no paid 
 ## Where to get help
 
 | Need | Where to go |
-|------|-------------|
+| --- | --- |
 | A wrong German form, gloss, plural, or schema violation | Open a **Content correction** issue (include the file, line, and the reference you checked — Duden/DWDS/PONS). |
 | How to study with this repo | Read [README.md](README.md) ("How to study") and the per-level `resources.md` files. |
 | A validator, exporter, lint, or CI problem | Open a **Tool or CI issue** with the command and its output. |

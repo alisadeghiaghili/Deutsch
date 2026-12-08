@@ -40,7 +40,7 @@ CI runs the same gates plus an offline internal-link check (lychee). A pull requ
 ### Common gate failures
 
 | Symptom | Fix |
-|---------|-----|
+| --- | --- |
 | TSV drift | You edited a Markdown table without regenerating: run `npm run export:tsv`, commit Markdown **and** TSV together. |
 | Duplicate lemmas | `npm run dedupe:check` lists them; merge or remove the duplicates. |
 | Validator error | The message gives `file:line` and the rule; see POLICY §2 (accuracy) and §3 (schema). |
