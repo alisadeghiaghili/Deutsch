@@ -7,6 +7,24 @@ on:
     branches: [main]
 
 jobs:
+  unit-tests:
+    name: Tool unit tests
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install test dependencies
+        run: python -m pip install -e ".[dev]"
+
+      - name: Run pytest
+        run: python -m pytest
+
   validate:
     name: Corpus gates
     runs-on: ubuntu-latest
@@ -18,6 +36,9 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+
+      - name: Install tools (editable)
+        run: python -m pip install -e ".[dev]"
 
       - name: Validate study corpus
         run: python tools/validate_corpus.py --root .
@@ -40,11 +61,11 @@ jobs:
         with:
           node-version: '20'
 
-      - name: Install markdownlint-cli
-        run: npm install
+      - name: Install dependencies (locked)
+        run: npm ci
 
       - name: Run markdownlint
-        run: npx markdownlint-cli '**/*.md' --config .markdownlint.json --ignore node_modules --ignore legacy
+        run: npm run lint
 
   link-check:
     name: Internal link check
