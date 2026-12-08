@@ -177,7 +177,7 @@ Some adjectives can also be used as adverbs. They do NOT change form.
 | gut | well | خوب | Er spricht **gut** Deutsch. / او خوب آلمانی صحبت می‌کند. |
 | schnell | fast | سریع | Er läuft **schnell**. / او سریع می‌دود. |
 | oft | often | اغلب | Ich gehe **oft** ins Kino. / من اغلب به سینما می‌روم. |
-| gern | gladly | با کمال ميل | Ich lese **gern**. / من با کمال میل می‌خوانم. |
+| gern | gladly | با کمال میل | Ich lese **gern**. / من با کمال میل می‌خوانم. |
 | viel | much | زیاد | Er arbeitet **viel**. / او زیاد کار می‌کند. |
 | wenig | little | کم | Sie isst **wenig**. / او کم می‌خورد. |
 

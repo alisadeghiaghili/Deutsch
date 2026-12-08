@@ -94,7 +94,7 @@
 | --- | --------- | ------ | -------------- | --------- |
 | 1 | Slow German | https://www.slowgerman.com | Langsam gesprochene Themen | موضوعات آهسته گفته شده |
 | 2 | Easy German Podcast | https://www.easygerman.fm | Gespräche über Alltagsthemen | مکالمات درباره موضوعات روزمره |
-| 3 | Coffee Break German | https://wwwcoffeebreaklanguages.com/german | Fortgeschrittene Lektionen | درس‌های پیشرفته |
+| 3 | Coffee Break German | https://www.coffeebreaklanguages.com/german | Fortgeschrittene Lektionen | درس‌های پیشرفته |
 | 4 | Deutsch — Perfekt | https://www.dw.com/de/deutsch-perfekt/s-28421 | Wortschatz und Kultur | واژگان و فرهنگ |
 | 5 | Auf Deutsch gesagt | https://aufdeutschgesagt.com | Authentische Gespräche | مکالمات اصیل |
 | 6 | DW Nachrichten Podcast | https://www.dw.com/podcast/nachrichten/s-49623588 | Nachrichten in einfachem Deutsch | اخبار به آلمانی ساده |
@@ -105,8 +105,8 @@
 
 | # | Buch | Verlag | Beschreibung | Persian |
 | --- | ------ | -------- | -------------- | --------- |
-| 1 | Netzwerk B2 | Klett | Lehrbuch mit CD und Online-Übungen | کتاب درسی با سی‌دی و تمرینات آنلاین |
-| 2 | Erkundungen B2 | Klett | Kursbuch mit grammatikalischen Schwerpunkten | کتاب درسی با تأکید بر گرامر |
+| 1 | Netzwerk B2 | Hueber | Lehrbuch mit CD und Online-Übungen | کتاب درسی با سی‌دی و تمرینات آنلاین |
+| 2 | Erkundungen B2 | Hueber | Kursbuch mit grammatikalischen Schwerpunkten | کتاب درسی با تأکید بر گرامر |
 | 3 | Aspekte neu B2 | Klett | Lehrbuch für fortgeschrittene Lerner | کتاب درسی برای یادگیرندگان پیشرفته |
 | 4 | Mit Erfolg zum B2-TestDaF | Klett | Prüfungsvorbereitung | آمادگی برای آزمون |
 | 5 | Duden — Die Grammatik | Duden | Nachschlagewerk für Grammatik | مرجع گرامر |

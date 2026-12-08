@@ -16,12 +16,12 @@
 | ich beziehe mich auf... | I am referring to... | منظور من... است |
 | ich bitte um... | I request... | درخواست... دارم |
 | ich würde gern... | I would like to... | دوست دارم... |
-| could you please... | Could you please... | لطفاً می‌توانید... |
+| Könnten Sie bitte ...? | Could you please... | لطفاً می‌توانید... |
 | für weitere Informationen... | For further information... | برای اطلاعات بیشتر... |
 | ich bin Ihnen dankbar für... | I am grateful to you for... | از شما برای... متشکرم |
 | bitte zögern Sie nicht, mich zu kontaktieren | please do not hesitate to contact me | لطفاً در تماس با من دریغ نکنید |
 | ich freue mich auf Ihre Antwort | I look forward to your answer | منتظر پاسخ شما هستم |
-| hiermit bestätige ich... | I hereby confirm... | اینجا تأیید می‌کنم... |
+| hiermit bestätige ich... | I hereby confirm... | بدینوسیله تأیید می‌کنم... |
 | ich möchte mich für... bedanken | I would like to thank you for... | می‌خواهم برای... از شما تشکر کنم |
 | nach Rücksprache mit... | after consultation with... | پس از مشورت با... |
 | bis zum [Datum] | by [date] | تا تاریخ [تاریخ] |
@@ -46,7 +46,7 @@
 | Können Sie unter Druck arbeiten? | Can you work under pressure? | می‌توانید تحت فشار کار کنید؟ |
 | Ich bin teamfähig und lernbereit. | I am a team player and willing to learn. | من کار تیمی بلدم و آماده یادگیری هستم. |
 | Wann könnte ich anfangen? | When could I start? | کی می‌توانم شروع کنم؟ |
-| Wie hoch ist Ihr Gehaltsvorstellung? | What are your salary expectations? | انتظار حقوقی شما چقدر است? |
+| Wie hoch ist Ihre Gehaltsvorstellung? | What are your salary expectations? | حقوق درخواستی شما چقدر است? |
 | Haben Sie Fragen an uns? | Do you have any questions for us? | سؤالی از ما دارید؟ |
 | Vielen Dank für das Gespräch. | Thank you for the interview. | ممنون از مصاحبه. |
 
@@ -64,9 +64,9 @@
 | Ich habe Kopfschmerzen. | I have a headache. | سردرد دارم. |
 | Ich habe Fieber. | I have a fever. | تب دارم. |
 | Ich bin allergisch gegen... | I am allergic to... | به... آلرژی دارم. |
-| Nehme ich die Tabletten vor oder nach dem Essen? | Should I take the pills before or after eating? | قرص‌ها را قبل یا بعد از غذا بخورم؟ |
+| Soll ich die Tabletten vor oder nach dem Essen einnehmen? | Should I take the pills before or after eating? | قرص‌ها را قبل یا بعد از غذا بخورم؟ |
 | Wie oft soll ich die Tabletten einnehmen? | How often should I take the pills? | چند بار قرص‌ها را بخورم? |
-| Haben Sie Nebenwirkungen? | Are there any side effects? | عوارض جانبی دارد? |
+| Gibt es Nebenwirkungen? | Are there any side effects? | عوارض جانبی دارد? |
 | Ich brauche ein Rezept. | I need a prescription. | به نسخه نیاز دارم. |
 | Wo kann ich die Tabletten abholen? | Where can I pick up the pills? | کجا می‌توانم قرص‌ها را تحویل بگیرم? |
 | Wann soll ich wiederkommen? | When should I come back? | کی باید برگردم? |
@@ -250,5 +250,5 @@
 ---
 
 *B1 Level = Intermediate / Mittelstufe*
-*B1 Phrases = ~300 essential phrases*
+*B1 Phrases = ~135 essential phrases*
 *B1 Conversations = Complex daily situations*

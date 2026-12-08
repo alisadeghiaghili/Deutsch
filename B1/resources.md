@@ -6,7 +6,7 @@ B1 is the hinge level: Passiv, Konjunktiv, job/study German, argumentative parag
 
 | Book | Publisher | Use at B1 |
 | ------ | ----------- | ----------- |
-| **Netzwerk neu B1** or **Aspekte neu B1** (Kursbuch + Arbeitsbuch) | Hueber | Spine for independent learners |
+| **Netzwerk neu B1** or **Aspekte neu B1** (Kursbuch + Arbeitsbuch) | Hueber / Klett | Spine for independent learners |
 | **Sicher! aktuell B1** | Hueber | Stronger reading/writing units |
 | **Grammatik aktiv A1–B1** — B1 section | Hueber | Konjunktiv I/II, Passiv, Wortbildung drills |
 

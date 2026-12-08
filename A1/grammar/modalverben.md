@@ -13,7 +13,7 @@ Modal verbs express **ability, necessity, permission, or desire**. They always a
 
 1. The main verb goes to the **end** of the sentence in infinitive form
 2. The modal verb is conjugated and takes position 2
-3. In "du" form, modal verbs have stem vowel changes
+3. In the singular (ich/du/er/sie/es), modal verbs have no personal ending (ich kann, er kann) and most show a stem vowel change (können → kann)
 
 ## Modal Verb Conjugation (Präsens)
 
@@ -150,7 +150,7 @@ Modal verbs express **ability, necessity, permission, or desire**. They always a
 **Note:** The subjunctive form **möchte** (would like) is more commonly used:
 
 - Ich **möchte** einen Kaffee, bitte. (یک قهوه لطفاً.)
-- **Möchten** Sie etwas trinken? (چیزی می‌نوشید؟)
+- **Möchten** Sie etwas trinken? (چیزی میل دارید؟)
 
 ---
 
@@ -190,7 +190,7 @@ Modal verbs express **ability, necessity, permission, or desire**. They always a
 
 1. فعل اصلی در انتهای جمله در حالت مصدری قرار می‌گیرد
 2. فعل مدال صرف شده و جایگاه دوم را می‌گیرد
-3. در فرم "du"، افعال مدال تغییراتی در مصوت ریشه دارند
+3. در مفرد (ich/du/er/sie/es)، افعال مدال شناسه شخصی ندارند (ich kann, er kann) و بیشترشان تغییر مصوت ریشه دارند (können → kann)
 
 ## صرف افعال مدال (زمان حال)
 
@@ -300,7 +300,7 @@ Modal verbs express **ability, necessity, permission, or desire**. They always a
 - Ich **mag** Schokolade. (من شکلات را دوست دارم.)
 - **Magst** du Kaffee? (قهوه را دوست داری؟)
 
-**نکته:** فرم ا侷alomی **möchte** (می‌خواهم - مؤدبانه) بیشتر استفاده می‌شود:
+**نکته:** فرم التزامی **möchte** (می‌خواهم - مؤدبانه) بیشتر استفاده می‌شود:
 
 - Ich **möchte** einen Kaffee, bitte. (یک قهوه لطفاً.)
 

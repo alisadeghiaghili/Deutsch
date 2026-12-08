@@ -108,7 +108,7 @@ A soap opera style series for A1-B1.
 
 ---
 
-### 4. Slow German (Langsam gesprochene Nachrichten)
+### 4. Langsam gesprochene Nachrichten (DW slow news)
 
 Slow-paced news for beginners. Great for listening practice.
 
@@ -142,7 +142,7 @@ Weekly podcast/radio show for A1-B2 levels.
 - **dw.com/deutsch** - Main learning portal
 - **Nicos Weg interactive exercises** - Grammar and vocabulary practice
 - **Deutsch - warum nicht? exercises** - Course companion exercises
-- **Slow German podcast** - Downloadable audio
+- **Langsam gesprochene Nachrichten** - Downloadable audio
 
 ### Audio/Video
 
@@ -205,7 +205,7 @@ Deutsche Welle (DW) پخش کننده بین‌المللی آلمان است ک
 - **dw.com/deutsch** - پورتال اصلی یادگیری
 - **Nicos Weg تمرین‌های تعاملی** - تمرین گرامر و واژگان
 - **Deutsch - warum nicht? تمرین‌ها** - تمرین‌های مکمل دوره
-- **Slow German پادکست** - صوت قابل دانلود
+- **Langsam gesprochene Nachrichten پادکست** - صوت قابل دانلود
 
 ### صوت/ویدیو
 

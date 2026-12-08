@@ -61,7 +61,7 @@ die Prüfung	die Prüfung = امتحان (exam) | Plural: die Prüfungen
 der Arzt	der Arzt = پزشک مرد (male doctor) | Plural: die Ärzte
 die Ärztin	die Ärztin = پزشک زن (female doctor) | Plural: die Ärztinnen
 das Krankenhaus	das Krankenhaus = بیمارستان (hospital) | Plural: die Krankenhäuser
-die Medizin	die Medizin = دارو (medicine) | Plural: die Medizinien
+die Medizin	die Medizin = دارو (medicine) | No plural
 der Beruf	der Beruf = شغل (profession) | Plural: die Berufe
 die Arbeit	die Arbeit = کار (work) | Plural: die Arbeiten
 das Büro	das Büro = دفتر (office) | Plural: die Büros
@@ -98,7 +98,7 @@ jung	jung = جوان (young)
 
 ```
 gehen	gehen = رفتن (to go) | Prät: ging | Perf: ist gegangen | Auxiliary: sein | Example: Ich gehe zur Schule.
-kommen	kommen = آمدن (to come) | Prät: kam | Perf: ist gekommen | Auxiliary: sein | Example: Ich komme aus Iran.
+kommen	kommen = آمدن (to come) | Prät: kam | Perf: ist gekommen | Auxiliary: sein | Example: Ich komme aus dem Iran.
 fahren	fahren = راندن/رفتن (to drive/go) | Prät: fuhr | Perf: ist gefahren | Auxiliary: sein | Example: Ich fahre mit dem Auto.
 essen	essen = خوردن (to eat) | Prät: aß | Perf: hat gegessen | Auxiliary: haben | Example: Ich esse Brot.
 trinken	trinken = نوشیدن (to drink) | Prät: trank | Perf: hat getrunken | Auxiliary: haben | Example: Ich trinke Wasser.
@@ -140,7 +140,6 @@ zeigen	zeigen = نشان دادن (to show) | Prät: zeigte | Perf: hat gezeigt 
 wünschen	wünschen = آرزو کردن (to wish) | Prät: wünschte | Perf: hat gewünscht | Auxiliary: haben | Example: Ich wünsche dir alles Gute.
 vorstellen	vorstellen = معرفی کردن (to introduce) | Prät: stellte vor | Perf: hat vorgestellt | Auxiliary: haben | Example: Ich stelle mich vor.
 vergessen	vergessen = فراموش کردن (to forget) | Prät: vergaß | Perf: hat vergessen | Auxiliary: haben | Example: Ich vergesse meinen Schlüssel.
-fahren (sein)	fahren = راندن/رفتن (to drive/go) | Prät: fuhr | Perf: ist gefahren | Auxiliary: sein | Example: Ich fahre nach Berlin.
 fliegen	fliegen = پرواز کردن (to fly) | Prät: flog | Perf: ist geflogen | Auxiliary: sein | Example: Ich fliege nach Berlin.
 laufen	laufen = دویدن (to run) | Prät: lief | Perf: ist gelaufen | Auxiliary: sein | Example: Ich laufe im Park.
 fallen	fallen = افتادن (to fall) | Prät: fiel | Perf: ist gefallen | Auxiliary: sein | Example: Ich falle auf den Boden.
@@ -207,7 +206,7 @@ Uhrzeit	Es ist drei Uhr. | Es ist halb vier. | Es ist Viertel nach drei. | Es is
 Präpositionen Akkusativ	durch(از طریق), für(برای), gegen(علیه), ohne(بدون), um(دور)
 Präpositionen Dativ	aus(از), bei(در نزد), mit(با), nach(به), seit(از), von(از), zu(به)
 Wechselpräpositionen	an, auf, hinter, in, neben, über, unter, vor, zwischen | Akk = Bewegung (wohin?) | Dat = Ort (wo?)
-Adjektivdeklination nach dem	-e (Nom/Akk) oder -en (Dat/Gen/Plural) | der große Mann, den großen Mann
+Adjektivdeklination nach dem	-e (Nom; Akk fem/neut) oder -en (Akk mask; Dat/Gen/Plural) | der große Mann, den großen Mann
 Adjektivdeklination nach ein	-er (Nom mask), -e (Nom fem), -es (Nom neut), -en (rest) | ein großer Mann, einen großen Mann
 Adjektivdeklination ohne Artikel	-er (Nom mask), -e (Nom fem), -es (Nom neut), varies (rest) | großer Mann, guten Mann
 ```

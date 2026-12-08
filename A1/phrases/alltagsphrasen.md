@@ -24,7 +24,7 @@
 | **Mir geht's gut, danke.** | I'm fine, thanks. | خوبم، ممنون. | Response |
 | **Und Ihnen?** | And you? (formal) | شما چطور؟ | Formal response |
 | **Und dir?** | And you? (informal) | تو چطور؟ | Informal response |
-| **Nicht so gut.** | Not so good. | خوب نیستم. | Negative response |
+| **Nicht so gut.** | Not so good. | خیلی هم نه. | Negative response |
 
 ### Goodbyes (Verabschiedungen)
 
@@ -89,7 +89,7 @@
 | **Super!** | Super! | عالی! |
 | **Toll!** | Great! | عالی! |
 | **Wunderbar!** | Wonderful! | فوق‌العاده! |
-| **Klasse!** | Class! (Great!) | عالی! |
+| **Klasse!** | Awesome! (Great!) | عالی! |
 | **Prima!** | Great! | عالی! |
 | **Hervorragend!** | Excellent! | عالی! |
 | **Oh je!** | Oh dear! | وای! |

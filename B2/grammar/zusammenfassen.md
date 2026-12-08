@@ -50,7 +50,7 @@ diese Veränderungen zu bewältigen.
 ```
 Die Digitalisierung verändert die Arbeitswelt. Viele Menschen 
 arbeiten im Homeoffice, was Zeit und Geld spart, aber den 
-sozialen Kontakt减少. Unternehmen müssen sich anpassen.
+sozialen Kontakt reduziert. Unternehmen müssen sich anpassen.
 ```
 
 ---

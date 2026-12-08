@@ -8,7 +8,7 @@ B2 target: structured argument, formal writing, native media with selective supp
 | ------ | ----------- | ----------- |
 | **Aspekte neu B2** (Kursbuch + Arbeitsbuch) | Hueber | Primary B2 spine |
 | **Sicher! aktuell B2** | Hueber | Strong text/production units |
-| **Übungsgrammatik für die Grundstufe** or **C-Grammatik** (selected B2 chapters) | Schubert / Hueber | Precision passives, Nominalstil, connectors |
+| **Übungsgrammatik für die Grundstufe** or **C-Grammatik** (Grammar-Review + selected B2 chapters) | Schubert / Hueber | Precision passives, Nominalstil, connectors |
 
 ## Deutsche Welle
 

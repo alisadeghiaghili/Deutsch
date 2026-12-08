@@ -54,7 +54,7 @@ The **Imperativ** is used for commands, requests, and instructions. German has t
 | **Geh**! | Go! | برو! |
 | **Sitz**! | Sit! | بنشین! |
 | **Steh**! | Stand! | بایست! |
-| **Hör** (auf)! | Stop! (Listen!) | گوش بده!/停下! |
+| **Hör** (auf)! | Stop! (Listen!) | گوش بده! |
 | **Lies**! | Read! | بخوان! |
 | **Schreib**! | Write! | بنویس! |
 | **Sprich**! | Speak! | صحبت کن! |

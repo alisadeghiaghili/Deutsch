@@ -59,8 +59,8 @@ Konjunktiv I is used to report what someone else has said (indirect speech / Red
 | Rule | Example | Explanation | توضیح |
 | ------ | --------- | ------------- | ------- |
 | If form = Indikativ | Er sagt, er **lernt**. | Use Konjunktiv II instead: er **lerne** | اگر شکل = اندیکاتیو باشد، از کانژانکتیو دوم استفاده کنید |
-| After „dass" | Ich denke, **dass** er **sei**. | „dass“ triggers Konjunktiv I | پس از dass از کانژانکتیو اول استفاده می‌شود |
-| After „ob" | Ich frage, **ob** er **kommen** könne. | „ob“ triggers Konjunktiv I | پس از ob از کانژانکتیو اول استفاده می‌شود |
+| After „dass“ | Ich denke, **dass** er **sei**. | „dass“ triggers Konjunktiv I | پس از dass از کانژانکتیو اول استفاده می‌شود |
+| After „ob“ | Ich frage, **ob** er **kommen** könne. | „ob“ triggers Konjunktiv I | پس از ob از کانژانکتیو اول استفاده می‌شود |
 | After reporting verbs | Er sagt, meint, glaubt... | All reporting verbs trigger it | تمام افعال گزارش‌دهی آن را فعال می‌کنند |
 
 ---

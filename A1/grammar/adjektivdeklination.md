@@ -18,7 +18,7 @@ In German, adjectives change their endings depending on the **article** and **ca
 | Dativ | dem groß**en** Mann | der groß**en** Frau | dem groß**en** Kind | den groß**en** Kindern |
 | Genitiv | des groß**en** Mannes | der groß**en** Frau | des groß**en** Kindes | der groß**en** Kinder |
 
-**Rule:** After definite article: **-e** (Nom/Akk) or **-en** (Dat/Gen/Plural)
+**Rule:** After definite article: **-e** (Nominativ all genders; Akkusativ Feminine/Neutral) or **-en** (Akkusativ Maskulin; all Dativ; all Genitiv; all Plural)
 
 ## After Indefinite Article (ein/eine)
 
@@ -96,7 +96,7 @@ When used after **sein/werden** or as a **predicate**, adjectives don't decline:
 | داتیو | dem groß**en** Mann | der groß**en** Frau | dem groß**en** Kind | den groß**en** Kindern |
 | ژنیتیو | des groß**en** Mannes | der groß**en** Frau | des groß**en** Kindes | der groß**en** Kinder |
 
-**قانون:** بعد از حرف تعریف معین: **-e** (نوم/آکو) یا **-en** (دات/ژنی/جمع)
+**قانون:** بعد از حرف تعریف معین: **-e** (نومیناتیو همه جنسیت‌ها؛ آکوزاتیو مؤنث/خنثی) یا **-en** (آکوزاتیو مذکر؛ همه داتیو؛ همه ژنیتیو؛ همه جمع)
 
 ## بعد از حرف تعریف نامعین (ein/eine)
 

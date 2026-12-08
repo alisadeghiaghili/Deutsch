@@ -45,7 +45,7 @@ The **Partizip II** (past participle) is used to form the **Perfekt** tense and 
 | kommen | -komm- | **ge-komm-en** | come | آمده |
 | fahren | -fahr- | **ge-fahr-en** | driven | رانده شده |
 | essen | -gess- | **ge-gess-en** | eaten | خورده شده |
-| trinken | -trunk- | **ge-trunk-en** | drunk | نوشيده شده |
+| trinken | -trunk- | **ge-trunk-en** | drunk | نوشیده شده |
 | schlafen | -schlaf- | **ge-schlaf-en** | slept | خوابیده |
 | sehen | -seh- | **ge-seh-en** | seen | دیده شده |
 | lesen | -les- | **ge-les-en** | read | خوانده شده |
@@ -138,7 +138,7 @@ The **Partizip II** (past participle) is used to form the **Perfekt** tense and 
 | kommen | -komm- | **ge-komm-en** | come | آمده |
 | fahren | -fahr- | **ge-fahr-en** | driven | رانده شده |
 | essen | -gess- | **ge-gess-en** | eaten | خورده شده |
-| trinken | -trunk- | **ge-trunk-en** | drunk | نوشيده شده |
+| trinken | -trunk- | **ge-trunk-en** | drunk | نوشیده شده |
 | schlafen | -schlaf- | **ge-schlaf-en** | slept | خوابیده |
 | sehen | -seh- | **ge-seh-en** | seen | دیده شده |
 | lesen | -les- | **ge-les-en** | read | خوانده شده |

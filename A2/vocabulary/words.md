@@ -817,7 +817,7 @@
 | -------- | --------- | --------- | -------- | --------- | -------- | ------- |
 | 🔵 Pullover | sweater | پلیور | Maskulin | der | die Pullover | — |
 | 🔵 Mantel | coat | کت بلند | Maskulin | der | die Mäntel | — |
-| 🔵 Anzug | suit | کت و شلوار | Maskulin | der | die Anzüge | [Nom] [Akk] [Dat] [Dat] [Gen] |
+| 🔵 Anzug | suit | کت و شلوار | Maskulin | der | die Anzüge | — |
 | 🔵 Gürtel | belt | کمربند | Maskulin | der | die Gürtel | — |
 | 🔵 Kragen | collar | یقه | Maskulin | der | die Kragen | — |
 | 🔵 Reißverschluss | zipper | زیپ | Maskulin | der | die Reißverschlüsse | — |

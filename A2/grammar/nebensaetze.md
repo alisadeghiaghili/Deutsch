@@ -193,7 +193,7 @@ Nebensätze (جملات فرعی) جملاتی هستند که نمی‌توان
 | Er kommt nicht, **weil** er krank ist. | He doesn't come because he's sick. | او نمی‌آید چون مریض است. |
 | Ich glaube, **dass** du recht hast. | I believe that you're right. | باور دارم که تو حق داری. |
 | **Wenn** ich Zeit habe, komme ich. | If I have time, I'll come. | اگر وقت داشته باشم، می‌آیم. |
-| **Als** ich klein war, spielte ich viel. | When I was small, I played a lot. | وقتی کوچک بودم، زیاد بازی می‌کرdom. |
+| **Als** ich klein war, spielte ich viel. | When I was small, I played a lot. | وقتی کوچک بودم، زیاد بازی می‌کردم. |
 | Ich frage mich, **ob** er kommt. | I wonder whether he's coming. | از خودم می‌پرسم آیا می‌آید. |
 | **Obwohl** es kalt ist, gehe ich spazieren. | Although it's cold, I'm going for a walk. | با اینکه سرد است، برای پیاده‌روی می‌روم. |
 | **Bevor** ich gehe, esse ich. | Before I go, I eat. | قبل از اینکه بروم، می‌خورم. |

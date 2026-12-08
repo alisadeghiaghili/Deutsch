@@ -25,15 +25,15 @@
 | N n | enn | like "n" in "no" | Nein (خیر) |
 | O o | oh | like "o" in "go" | Orange (پرتقال) |
 | P p | peh | like "p" in "pen" | Papa (پدر) |
-| Q q | kuh | like "q" in "queen" | Qual (کیفیت) |
+| Q q | kuh | like "q" in "queen" | Qualität (کیفیت) |
 | R r | err | like French "r" (guttural) | Rot (قرمز) |
 | S s | ess | like "z" in "zoo" (before vowels) | Sonne (خورشید) |
 | T t | teh | like "t" in "table" | Tee (چای) |
-| U u | uh | like "oo" in "moon" | Uhr (ساعت) |
+| U u | oo | like "oo" in "moon" | Uhr (ساعت) |
 | V v | fau | like "f" in "fish" | Vater (پدر) |
 | W w | veh | like "v" in "vine" | Wasser (آب) |
 | X x | iks | like "x" in "box" | Taxi (تاکسی) |
-| Y y | üpsilon | like German "ü" | Yoga (یوگا) |
+| Y y | Upsilon | like German "ü" | Typ (تیپ) |
 | Z z | tsett | like "ts" in "cats" | Zeit (زمان) |
 
 ## Special Characters
@@ -43,7 +43,7 @@
 | Letter | Pronunciation | Example |
 | -------- | --------------- | --------- |
 | **ä** | like "e" in "bed" or "æ" | Mädchen (دختر) |
-| **ö** | like "eu" in French "peu" (rounded "ö") | Schöffel (قاشق) |
+| **ö** | like "eu" in French "peu" (rounded "ö") | Löffel (قاشق) |
 | **ü** | like French "u" (rounded "ü") | über (بالای) |
 
 **How to pronounce ö:**
@@ -70,7 +70,7 @@
 | ------- | ------- | --------- |
 | **a** | "ah" as in "father" | Vater (پدر) |
 | **e** | "eh" as in "bed" | Bett (تخت) |
-| **i** | "ee" as in "see" | Kindle (بچه) |
+| **i** | "ee" as in "see" | Kind (بچه) |
 | **o** | "oh" as in "go" | Sohn (پسر) |
 | **u** | "oo" as in "moon" | Buch (کتاب) |
 
@@ -78,7 +78,7 @@
 
 | Diphthong | Sound | Example |
 | ----------- | ------- | --------- |
-| **ei/ai** | like "eye" in "eye" | Eins (یک), MAINZ |
+| **ei/ai** | like "eye" in "eye" | Eins (یک), Mainz |
 | **au** | like "ow" in "cow" | Auto (ماشین) |
 | **eu/äu** | like "oy" in "boy" | neu (جدید), Häuser (خانه‌ها) |
 
@@ -101,7 +101,7 @@
 | Pronouncing "j" as "j" in English | "y" sound | Ja = "Ya" |
 | Pronouncing "z" as "z" in English | "ts" sound | Zeit = "Tsait" |
 | Not rolling "r" | Guttural "r" | Practice with "Rrr" |
-| Ignoring ummlauts | Must pronounce | ä, ö, ü are different letters |
+| Ignoring umlauts | Must pronounce | ä, ö, ü are different letters |
 
 ---
 
@@ -142,7 +142,7 @@
 | حرف | تلفظ | مثال |
 | ------ | ------- | ------ |
 | **ä** | مانند "e" در "bed" | Mädchen (دختر) |
-| **ö** | مانند "eu" در فرانسوی "peu" | Schöffel (قاشق) |
+| **ö** | مانند "eu" در فرانسوی "peu" | Löffel (قاشق) |
 | **ü** | مانند "u" فرانسوی | über (بالای) |
 
 **نحوه تلفظ ö:**

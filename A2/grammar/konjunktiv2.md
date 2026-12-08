@@ -143,7 +143,7 @@ Some verbs have special Konjunktiv II forms that are used instead of "würde + I
 | Infinitive | Konjunktiv II | Meaning | فارسی |
 | ------------ | --------------- | --------- | ------- |
 | sein | **wäre** | would be | می‌بود |
-| haben | **hätte** | would have | داشت |
+| haben | **hätte** | would have | می‌داشت |
 | wissen | **wüsste** | would know | می‌دانست |
 | geben | **gäbe** | would give | می‌داد |
 | nehmen | **nähme** | would take | می‌گرفت |

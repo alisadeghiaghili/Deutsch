@@ -10,7 +10,7 @@
 
 ---
 
-## Deklination am Beispiel „der Student" | صرف در نمونه „der Student"
+## Deklination am Beispiel „der Student" | صرف در نمونه „der Student“
 
 | Kasus | Singular | Plural |
 | ------- | ---------- | -------- |
@@ -52,7 +52,6 @@
 | der Dozent | des Dozenten | lecturer | دانشیار/مدرس |
 | der Journalist | des Journalisten | journalist | روزنامه‌نگار |
 | der Techniker | des Technikers | technician | تکنسین |
-| der Manager | des Managers | manager | مدیر |
 | der Lotse | des Lotse**n** | guide | راهنما |
 | der Fürst | des Fürsten | prince | شاهزاده |
 | der Held | des Helden | hero | قهرمان |
@@ -70,6 +69,7 @@
 | Nomen | Genitiv Singular | Typ |
 | ------- | ------------------ | ----- |
 | der Name | des Namens | Mischform (Akk.: den Namen) |
+| der Manager | des Managers | strong (-s) |
 | der Professor | des Professors | strong (-s) |
 | der Film | des Films | strong (-s) |
 | der Motor | des Motors | strong (-s) |

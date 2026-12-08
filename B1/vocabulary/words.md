@@ -1261,7 +1261,7 @@
 | 🔴 Feuerwehr | fire station | آتش‌نشانی | Feminin | die | die Feuerwehren | — |
 | 🔴 Botschaft | embassy | سفارت | Feminin | die | die Botschaften | — |
 | 🟢 Konsulat | consulate | کنسولگری | Neutral | das | die Konsulate | — |
-| 🔴 Bürod写字楼 | office building | ساختمان اداری | Feminin | die | die Bürod写字楼e | — |
+| 🟢 Bürogebäude | office building | ساختمان اداری | Neutral | das | die Bürogebäude | — |
 | 🟢 Wohngebäude | residential building | ساختمان مسکونی | Neutral | das | die Wohngebäude | — |
 | 🟢 Einkaufszentrum | shopping center | مرکز خرید | Neutral | das | die Einkaufszentren | — |
 | 🟢 Parkhaus | parking garage | پارکینگ طبقاتی | Neutral | das | die Parkhäuser | — |

@@ -25,7 +25,7 @@
 
 | # | German | English | Persian |
 | --- | -------- | --------- | --------- |
-| 1 | Ich bringe Erfahrung in der Bereich... mit | I bring experience in the area of... | تجربه‌ای در زمینه... دارم |
+| 1 | Ich bringe Erfahrung im Bereich ... mit | I bring experience in the area of... | تجربه‌ای در زمینه... دارم |
 | 2 | Meine Stärken liegen in... | My strengths lie in... | نقاط قوت من در... است |
 | 3 | Ich bin teamfähig und eigenverantwortlich | I am a team player and work independently | من کار تیمی بلدم و مستقل کار می‌کنم |
 | 4 | Warum möchten Sie bei uns arbeiten? | Why would you like to work for us? | چرا می‌خواهید برای ما کار کنید؟ |
@@ -59,7 +59,7 @@
 | 2 | Das Angebot klingt interessant, aber... | The offer sounds interesting, but... | پیشنهاد جالب به نظر می‌رسد، اما... |
 | 3 | Ich bin bereit, entgegenzukommen | I am willing to make concessions | حاضرم کوتاه بیایم |
 | 4 | Unter welchen Bedingungen könnten Sie...? | Under what conditions could you...? | تحت چه شرایطی می‌توانید...؟ |
-| 5 | Das ist meine letzte Angebotspreis | This is my final offer price | این آخرین قیمت پیشنهادی من است |
+| 5 | Das ist mein letzter Angebotspreis | This is my final offer price | این آخرین قیمت پیشنهادی من است |
 | 6 | Wir könnten auch eine Alternative anbieten | We could also offer an alternative | می‌توانیم یک جایگزین هم پیشنهاد دهیم |
 
 ---
@@ -90,7 +90,7 @@
 | 5 | Ich freue mich auf Ihre baldige Rückmeldung | I look forward to your prompt reply | منتظر پاسخ سریع شما هستم |
 | 6 | Mit freundlichen Grüßen | Kind regards | با احترام، |
 | 7 | Bezugnehmend auf Ihr Schreiben vom... | Referring to your letter of... | با اشاره به نامه شما مورخ... |
-| 8 | Ich bestätige hiermit den Erhalt Ihres Schreibens | I hereby confirm receipt of your letter | اینجا دریافت نامه شما را تأیید می‌کنم |
+| 8 | Ich bestätige hiermit den Erhalt Ihres Schreibens | I hereby confirm receipt of your letter | بدینوسیله دریافت نامه شما را تأیید می‌کنم |
 
 ---
 

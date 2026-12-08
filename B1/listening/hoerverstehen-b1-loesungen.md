@@ -10,13 +10,13 @@
 
 ### Audio 1: Im Café
 
-Kellner: „Guten Tag! Was darf es sein?"
+Kellner: „Guten Tag! Was darf es sein?“
 
-Gast: „Ich möchte einen großen Kaffee und ein Stück Apfelkuchen."
+Gast: „Ich möchte einen großen Kaffee und ein Stück Apfelkuchen.“
 
-Kellner: „Das macht zusammen 4,50 Euro."
+Kellner: „Das macht zusammen 4,50 Euro.“
 
-Gast: „Ich möchte bitte am Fenster sitzen."
+Gast: „Ich möchte bitte am Fenster sitzen.“
 
 **Antworten:**
 
@@ -26,7 +26,7 @@ Gast: „Ich möchte bitte am Fenster sitzen."
 
 ### Audio 2: Telefonat
 
-„Guten Tag, hier ist Julia Meinhardt von der Musikschule. Ich rufe wegen des Elterngesprächs an. Können wir den Termin am Donnerstag um 15 Uhr machen? — Perfekt, danke. Bis Donnerstag!"
+„Guten Tag, hier ist Julia Meinhardt von der Musikschule. Ich rufe wegen des Elterngesprächs an. Können wir den Termin am Donnerstag um 15 Uhr machen? — Perfekt, danke. Bis Donnerstag!“
 
 **Antworten:**
 
@@ -36,7 +36,7 @@ Gast: „Ich möchte bitte am Fenster sitzen."
 
 ### Audio 3: Nachrichtensendung
 
-„Und jetzt nach Berlin: Gestern Abend brannte es in einem Lagerhaus am Hafen. Die Feuerwehr konnte das Feuer schnell löschen. Zum Glück gab es keine Verletzten. Der Schaden beträgt etwa eine Million Euro."
+„Und jetzt nach Berlin: Gestern Abend brannte es in einem Lagerhaus am Hafen. Die Feuerwehr konnte das Feuer schnell löschen. Zum Glück gab es keine Verletzten. Der Schaden beträgt etwa eine Million Euro.“
 
 **Antworten:**
 
@@ -50,7 +50,7 @@ Gast: „Ich möchte bitte am Fenster sitzen."
 
 ### Audio 4: Reiseplanung
 
-„Die Reise geht nach Lissabon. Wir fliegen am 15. Mai und bleiben eine Woche. Im Preis sind Flug, Hotel und Frühstück enthalten. Das Abendessen müssen wir selbst bezahlen."
+„Die Reise geht nach Lissabon. Wir fliegen am 15. Mai und bleiben eine Woche. Im Preis sind Flug, Hotel und Frühstück enthalten. Das Abendessen müssen wir selbst bezahlen.“
 
 **Antworten:**
 
@@ -60,7 +60,7 @@ Gast: „Ich möchte bitte am Fenster sitzen."
 
 ### Audio 5: Jobinterview
 
-„Mein Name ist David Öztürk. Ich bin Schreiner von Beruf und habe drei Jahre Erfahrung. Ich könnte sofort anfangen, am liebsten ab nächstem Monat."
+„Mein Name ist David Öztürk. Ich bin Schreiner von Beruf und habe drei Jahre Erfahrung. Ich könnte sofort anfangen, am liebsten ab nächstem Monat.“
 
 **Antworten:**
 
@@ -70,7 +70,7 @@ Gast: „Ich möchte bitte am Fenster sitzen."
 
 ### Audio 6: Arztgespräch
 
-„Was fehlt Ihnen? — Ich habe seit vier Tagen Halsschmerzen und Husten. — Nehmen Sie das Medikament dreimal täglich und bleiben Sie zwei Tage zu Hause. Kommen Sie bitte in einer Woche wieder."
+„Was fehlt Ihnen? — Ich habe seit vier Tagen Halsschmerzen und Husten. — Nehmen Sie das Medikament dreimal täglich und bleiben Sie zwei Tage zu Hause. Kommen Sie bitte in einer Woche wieder.“
 
 **Antworten:**
 
@@ -84,7 +84,7 @@ Gast: „Ich möchte bitte am Fenster sitzen."
 
 ### Audio 7: Diskussion
 
-„Ich bin für die Maßnahme, denn sie bringt mehr Sicherheit in die Stadt. Meine Kollegin ist dagegen, weil ihr die Kosten zu hoch sind. Die Argumente: einerseits mehr Sicherheit, andererseits mehr Geld für andere Projekte."
+„Ich bin für die Maßnahme, denn sie bringt mehr Sicherheit in die Stadt. Meine Kollegin ist dagegen, weil ihr die Kosten zu hoch sind. Die Argumente: einerseits mehr Sicherheit, andererseits mehr Geld für andere Projekte.“
 
 **Antworten:**
 
@@ -94,7 +94,7 @@ Gast: „Ich möchte bitte am Fenster sitzen."
 
 ### Audio 8: Interview
 
-„Was ist Ihre Meinung zum ÖPNV? — Ich finde, die Takte müssen häufiger werden. Als Lösung schlage ich mehr Busse im Taktverkehr vor. Perspektivisch hoffe ich auf mehr Fördergeld vom Bund."
+„Was ist Ihre Meinung zum ÖPNV? — Ich finde, die Takte müssen häufiger werden. Als Lösung schlage ich mehr Busse im Taktverkehr vor. Perspektivisch hoffe ich auf mehr Fördergeld vom Bund.“
 
 **Antworten:**
 
@@ -104,7 +104,7 @@ Gast: „Ich möchte bitte am Fenster sitzen."
 
 ### Audio 9: Kritik
 
-„Kritisiert wird die neue App der Stadt: Sie ist zu langsam und die Registrierung funktioniert nicht. Die Hauptvorwürfe sind Datenschutz und technische Fehler. Als Lösungsvorschläge fordern die Nutzer mehr Serverkapazität und eine bessere Kundenberatung."
+„Kritisiert wird die neue App der Stadt: Sie ist zu langsam und die Registrierung funktioniert nicht. Die Hauptvorwürfe sind Datenschutz und technische Fehler. Als Lösungsvorschläge fordern die Nutzer mehr Serverkapazität und eine bessere Kundenberatung.“
 
 **Antworten:**
 
@@ -118,7 +118,7 @@ Gast: „Ich möchte bitte am Fenster sitzen."
 
 ### Audio 10: Wegbeschreibung
 
-„Starten Sie am Hauptbahnhof. Gehen Sie die Hauptstraße geradeaus und nehmen Sie nach der Brücke die erste Straße links. Das Ziel ist das Stadtmuseum; es liegt direkt neben der Kirche."
+„Starten Sie am Hauptbahnhof. Gehen Sie die Hauptstraße geradeaus und nehmen Sie nach der Brücke die erste Straße links. Das Ziel ist das Stadtmuseum; es liegt direkt neben der Kirche.“
 
 **Antworten:**
 
@@ -128,7 +128,7 @@ Gast: „Ich möchte bitte am Fenster sitzen."
 
 ### Audio 11: Rezepte
 
-„Für den Apfelkuchen brauchen wir sechs Äpfel, Mehl, Zucker, Butter und Eier. Der erste Schritt: den Ofen auf 180 Grad vorheizen und die Äpfel schälen. Der Kuchen braucht dann etwa 45 Minuten."
+„Für den Apfelkuchen brauchen wir sechs Äpfel, Mehl, Zucker, Butter und Eier. Der erste Schritt: den Ofen auf 180 Grad vorheizen und die Äpfel schälen. Der Kuchen braucht dann etwa 45 Minuten.“
 
 **Antworten:**
 
@@ -138,7 +138,7 @@ Gast: „Ich möchte bitte am Fenster sitzen."
 
 ### Audio 12: Bedienungsanleitung
 
-„Wofür ist das Gerät? Der Luftreiniger reinigt die Luft im Raum. Wie benutzt man es? Stecken Sie den Stecker in die Steckdose und drücken Sie die Ein-Taste. Was muss man beachten? Reinigen Sie den Filter einmal im Monat und stellen Sie das Gerät nicht in die Nähe von Wasser."
+„Wofür ist das Gerät? Der Luftreiniger reinigt die Luft im Raum. Wie benutzt man es? Stecken Sie den Stecker in die Steckdose und drücken Sie die Ein-Taste. Was muss man beachten? Reinigen Sie den Filter einmal im Monat und stellen Sie das Gerät nicht in die Nähe von Wasser.“
 
 **Antworten:**
 

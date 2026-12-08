@@ -30,7 +30,7 @@ Study them after core B2 vocabulary, not as the main exam list.
 | ⭐ die Methode | method | روش | Feminin | die | die Methoden | — |
 | ⭐ das Ergebnis | result | نتیجه | Neutral | das | die Ergebnisse | — |
 | ⭐ die Daten | data | داده‌ها | Plural | die | die Daten | — |
-| 🔴 die These | thesis | پایان‌نامه/thesis | Feminin | die | die Thesen | — |
+| 🔴 die These | thesis | تز / پایان‌نامه | Feminin | die | die Thesen | — |
 | 🔴 die Antithese | antithesis | نقیض | Feminin | die | die Antithesen | — |
 | 🔴 die Quantenphysik | quantum physics | فیزیک کوانتومی | Feminin | die | — | — |
 | 🔴 die Evolutionslehre | theory of evolution | نظریه تکامل | Feminin | die | — | — |

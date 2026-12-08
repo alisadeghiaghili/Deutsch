@@ -33,6 +33,11 @@ from pathlib import Path
 CORRUPTION = re.compile(r"[断]|[^\x00-\x7F؀-ۿݐ-ݿऀ-ॿ一-鿿]")
 # Persian block + common punctuation; Latin 'den/ten/en' glued to Persian is a defect
 MIXED_PERSIAN = re.compile(r"[؀-ۿ]+(?:den|ten|en)\b")
+# Persian/Arabic-script letter directly followed by an ASCII letter = glued-token defect
+# (catches e.g. 'می‌کردdom', 'دادEN', 'یاQuizlet' regardless of case or stem)
+MIXED_SCRIPT_ADJACENT = re.compile(r"[؀-ۿ][A-Za-z]")
+# CJK characters in a German/Persian corpus are corruption (e.g. 反射, 回头, 写字楼)
+CJK_CHARACTERS = re.compile(r"[一-鿿぀-ヿ㐀-䶿]")
 # Latin letters that appear *inside* a Persian-looking token after a space-run of Persian
 KARDEN = re.compile(r"کرden|دادen|گفten|یافten|شناسen")
 
@@ -105,6 +110,12 @@ def check_text_corruption(path: Path, text: str, report: Report) -> None:
             report.err(path, i, "encoding corruption character 断")
         if KARDEN.search(line):
             report.err(path, i, f"mixed-script Persian gloss: {KARDEN.search(line).group(0)!r}")
+        m = MIXED_SCRIPT_ADJACENT.search(line)
+        if m:
+            report.err(path, i, f"mixed-script Persian+Latin glued token: {m.group(0)!r} (missing space or corruption)")
+        c = CJK_CHARACTERS.search(line)
+        if c:
+            report.err(path, i, f"CJK characters in content (corruption): {c.group(0)!r}")
         # detect Persian + Latin suffix glued: e.g. کرden
         for m in re.finditer(r"[؀-ۿ]{2,}(?:den|ten|en)\b", line):
             report.err(path, i, f"mixed-script Persian suffix: {m.group(0)!r}")
@@ -230,9 +241,25 @@ def check_vocab_lemma_article(path: Path, text: str, report: Report) -> None:
 
 
 def is_full_case_stamp(value: str) -> bool:
-    """True for full-case stamps like 'Nom/Acc/Dat/Gen', '[Nom][Akk][Dat][Gen]', 'Akk, Dat, Gen'."""
+    """True for full-case stamps like 'Nom/Acc/Dat/Gen', '[Nom][Akk][Dat][Gen]',
+    '[Nom] [Akk] [Dat] [Dat] [Gen]' (malformed variants), 'Akk, Dat, Gen'."""
     n = re.sub(r"[\s,]+", "", value.strip())
-    return n in {"Nom/Acc/Dat/Gen", "Nom/Acc/Dat/Gen", "[Nom][Akk][Dat][Gen]", "NomAkkDatGen", "AkkDatGen"}
+    if n in {"AkkDatGen"}:
+        return True
+    has_nom = "[Nom]" in n or n.startswith("Nom")
+    has_gen = "[Gen]" in n or n.endswith("Gen")
+    return has_nom and has_gen
+
+
+FLASHCARD_STAMP = re.compile(r"\[Nom\]\s*\[Akk\]|\bNom/Acc/Dat/Gen\b|\bAkk,\s*Dat,\s*Gen\b")
+
+
+def check_flashcard_stamp_lines(path: Path, text: str, report: Report) -> None:
+    """Catch case stamps anywhere in flashcard decks, including list items
+    (they are not always markdown table rows)."""
+    for i, line in enumerate(text.splitlines(), 1):
+        if FLASHCARD_STAMP.search(line):
+            report.err(path, i, f"full-case stamp in flashcard deck banned (POLICY §3): {line.strip()[:60]!r}")
 
 
 def check_cases_stamp(path: Path, text: str, report: Report) -> None:
@@ -296,6 +323,10 @@ def check_tsv(path: Path, report: Report) -> None:
     for i, line in enumerate(lines, 1):
         if KARDEN.search(line) or re.search(r"[؀-ۿ]{2,}(?:den|ten|en)\b", line):
             report.err(path, i, "mixed-script Persian in TSV")
+        if MIXED_SCRIPT_ADJACENT.search(line):
+            report.err(path, i, f"mixed-script Persian+Latin glued token in TSV: {MIXED_SCRIPT_ADJACENT.search(line).group(0)!r}")
+        if CJK_CHARACTERS.search(line):
+            report.err(path, i, f"CJK characters in TSV (corruption): {CJK_CHARACTERS.search(line).group(0)!r}")
         if "geve " in line or " geve " in line:
             report.err(path, i, "typo: geve (expected gebe)")
         n = len(line.split("\t"))
@@ -380,6 +411,7 @@ def main(argv: list[str] | None = None) -> int:
             check_adj_as_verb(path, text, report)
         if path.parent.name == "flashcards" and path.suffix == ".md":
             check_cases_stamp(path, text, report)
+            check_flashcard_stamp_lines(path, text, report)
 
     check_listening_names(root, report)
     check_internal_links(root, report)

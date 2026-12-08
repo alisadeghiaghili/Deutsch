@@ -103,7 +103,7 @@ Wenn ich mutiger wäre, hätte ich das Angebot angenommen.
 
 ---
 
-## 4.替代形式: würde + Infinitiv | جایگزین‌ها
+## 4. Ersatzformen: würde + Infinitiv | جایگزین‌ها
 
 **English:** "Würde + Infinitiv" is the standard modern alternative to strong Konjunktiv II forms.
 

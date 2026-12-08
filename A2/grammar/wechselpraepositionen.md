@@ -52,7 +52,7 @@ These nine prepositions can take **either** the Akkusativ **or** the Dativ. The 
 | Wir gehen **vor das Haus**. | Wir sitzen **vor dem Haus**. |
 | Sie fährt **in die Stadt**. | Sie ist **in der Stadt**. |
 
-**Übersetzung / ترجمه:** „Ich hänge das Bild an die Wand." = من تابلو را به دیوار آویزان می‌کنم (حرکت → Akkusativ). „Das Bild hängt an der Wand." = تابلو به دیوار آویزان است (مکان → Dativ).
+**Übersetzung / ترجمه:** „Ich hänge das Bild an die Wand." = من تابلو را به دیوار آویزان می‌کنم (حرکت → Akkusativ). „Das Bild hängt an der Wand.“ = تابلو به دیوار آویزان است (مکان → Dativ).
 
 ---
 

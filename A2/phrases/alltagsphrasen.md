@@ -26,11 +26,11 @@
 | That's true. | Das stimmt. | درسته. |
 | Absolutely! | Absolut! | مطلقاً! |
 | Of course! | Natürlich! | البته! |
-| That's exactly what I think. | Das denke ich auch genau so. | من هم دقیقاً همین فکر را میکنم. |
+| That's exactly what I think. | Das sehe ich auch so. | من هم همینطور. |
 | I think so too. | Das denke ich auch. | من هم همینطور فکر میکنم. |
-| I have the same opinion. | Ich bin gleicher Meinung. | همین نظر را دارم. |
+| I have the same opinion. | Ich bin derselben Meinung. | همین نظر را دارم. |
 | You can say that again! | Da haben Sie vollkommen recht! | کاملاً حق با شماست! |
-| I couldn't agree more. | Ich könnte nicht mehr zustimmen. | نمیتوانم بیشتر موافقت کنم. |
+| I couldn't agree more. | Ich stimme voll und ganz zu. | کاملاً موافقم. |
 
 ## Disagreement / مخالفت
 
@@ -52,7 +52,7 @@
 | English | German | Persian |
 | --------- | -------- | --------- |
 | I'm sorry. | Es tut mir leid. | متأسفم. |
-| I apologize. | Ich entschidy mich. | عذرخواهی میکنم. |
+| I apologize. | Ich entschuldige mich. | عذرخواهی میکنم. |
 | I'm terribly sorry. | Es tut mir sehr leid. | خیلی متأسفم. |
 | I didn't mean to. | Das war nicht meine Absicht. | قصد نداشتم. |
 | Please forgive me. | Bitte verzeihen Sie mir. | لطفاً مرا ببخشید. |
@@ -75,7 +75,7 @@
 | I'd like to file a complaint. | Ich möchte eine Beschwerde einreichen. | میخواهم شکایت کنم. |
 | This is not acceptable. | Das geht nicht. | این قابل قبول نیست. |
 | I've been waiting for too long. | Ich warte schon viel zu lange. | خیلی وقت است منتظرم. |
-| I want a refund. | Ich möchte mein Geld zurück. | میخواهم پولم پس بگیرم. |
+| I want a refund. | Ich möchte mein Geld zurückhaben. | میخواهم پولم پس بگیرم. |
 
 ## Suggestions / پیشنهادات
 
@@ -119,7 +119,7 @@
 | I'll have the... | Ich nehme den/die/das... | من ... را میگیرم. |
 | The bill, please. | Die Rechnung, bitte. | لطفاً حساب را بدهید. |
 | Can I pay by card? | Kann ich mit Karte zahlen؟ | میتوانم با کارت پرداخت کنم؟ |
-| Is service included? | Ist die Bedienung inbegriffen؟ | سرویس شامل میشود؟ |
+| Is service included? | Ist das Service im Preis inbegriffen؟ | سرویس شامل میشود؟ |
 | The food is delicious. | Das Essen ist lecker. | غذا خیلی خوشمزه است. |
 
 ## Shopping / خرید
@@ -145,7 +145,7 @@
 | May I speak to...? | Kann ich mit... sprechen؟ | میتوانم با ... صحبت کنم؟ |
 | He's not available right now. | Er ist gerade nicht da. | الان در دسترس نیست. |
 | Can I leave a message? | Kann ich eine Nachricht hinterlassen؟ | میتوانم پیام بگذارم؟ |
-| Could you call me back? | Könnten Sie mir zurückrufen؟ | میتوانید به من زنگ بزنید؟ |
+| Could you call me back? | Könnten Sie mich zurückrufen؟ | میتوانید دوباره به من زنگ بزنید؟ |
 | I'll call again later. | Ich rufe später noch einmal an. | بعداً دوباره زنگ میزنم. |
 | The number is... | Die Nummer ist... | شماره ... است. |
 | I think you have the wrong number. | Ich glaube, Sie haben die falsche Nummer. | فکر میکنم شماره اشتباه است. |

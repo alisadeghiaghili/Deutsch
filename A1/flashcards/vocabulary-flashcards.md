@@ -18,24 +18,22 @@ Use these for studying in any text editor. Cover the right side and try to recal
 **der ______** (man)
 **die ______** (woman)
 **das ______** (child)
-**die ______** (boy)
-**die ______** (teacher - male)
+**der ______** (boy)
+**der ______** (teacher - male)
 **die ______** (teacher - female)
 **die ______** (mother)
-**die ______** (father)
+**der ______** (father)
 
 #### Back (Answer)
 
-- **der Mann** = مرد (man) | Plural: die Männer | Cases: [Nom] [Akk] [Dat] [Gen]
-- **die Frau** = زن (woman) | Plural: die Frauen | Cases: [Nom] [Akk] [Dat] [Gen]
-- **das Kind** = کودک (child) | Plural: die Kinder | Cases: [Nom] [Akk] [Dat] [Gen]
-- **der Junge** = پسر (boy) | Plural: die Jungen | Cases: [Nom] [Akk] [Dat] [Gen]
-- **der Lehrer** = معلم مرد (male teacher) | Plural: die Lehrer | Cases: [Nom] [Akk] [Dat] [Gen]
-- **die Lehrerin** = معلم زن (female teacher) | Plural: die Lehrerinnen | Cases: [Nom] [Akk] [Dat] [Gen]
-- **die Mutter** = مادر (mother) | Plural: die Mütter | Cases: [Nom] [Akk] [Dat] [Gen]
-- **der Vater** = پدر (father) | Plural: die Väter | Cases: [Nom] [Akk] [Dat] [Gen]
-
----
+- **der Mann** = مرد (man) | Plural: die Männer
+- **die Frau** = زن (woman) | Plural: die Frauen
+- **das Kind** = کودک (child) | Plural: die Kinder
+- **der Junge** = پسر (boy) | Plural: die Jungen
+- **der Lehrer** = معلم مرد (male teacher) | Plural: die Lehrer
+- **die Lehrerin** = معلم زن (female teacher) | Plural: die Lehrerinnen
+- **die Mutter** = مادر (mother) | Plural: die Mütter
+- **der Vater** = پدر (father) | Plural: die Väter
 
 ### Familie (Family)
 
@@ -188,19 +186,19 @@ Katze	cat	گربه	Feminin	die Katzen	—	Die Katze schläft.
 **der ______** (مرد)
 **die ______** (زن)
 **das ______** (کودک)
-**die ______** (پسر)
-**die ______** (معلم مرد)
+**der ______** (پسر)
+**der ______** (معلم مرد)
 **die ______** (معلم زن)
 **die ______** (مادر)
-**die ______** (پدر)
+**der ______** (پدر)
 
 #### پشت (پاسخ)
 
-- **der Mann** = مرد (man) | جمع: die Männer | حالات: [Nom] [Akk] [Dat] [Gen]
-- **die Frau** = زن (woman) | جمع: die Frauen | حالات: [Nom] [Akk] [Dat] [Gen]
-- **das Kind** = کودک (child) | جمع: die Kinder | حالات: [Nom] [Akk] [Dat] [Gen]
-- **der Junge** = پسر (boy) | جمع: die Jungen | حالات: [Nom] [Akk] [Dat] [Gen]
-- **der Lehrer** = معلم مرد (male teacher) | جمع: die Lehrer | حالات: [Nom] [Akk] [Dat] [Gen]
-- **die Lehrerin** = معلم زن (female teacher) | جمع: die Lehrerinnen | حالات: [Nom] [Akk] [Dat] [Gen]
-- **die Mutter** = مادر (mother) | جمع: die Mütter | حالات: [Nom] [Akk] [Dat] [Gen]
-- **der Vater** = پدر (father) | جمع: die Väter | حالات: [Nom] [Akk] [Dat] [Gen]
+- **der Mann** = مرد (man) | جمع: die Männer
+- **die Frau** = زن (woman) | جمع: die Frauen
+- **das Kind** = کودک (child) | جمع: die Kinder
+- **der Junge** = پسر (boy) | جمع: die Jungen
+- **der Lehrer** = معلم مرد (male teacher) | جمع: die Lehrer
+- **die Lehrerin** = معلم زن (female teacher) | جمع: die Lehrerinnen
+- **die Mutter** = مادر (mother) | جمع: die Mütter
+- **der Vater** = پدر (father) | جمع: die Väter

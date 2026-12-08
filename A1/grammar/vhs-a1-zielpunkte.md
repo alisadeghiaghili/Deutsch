@@ -1,4 +1,4 @@
-# VHS A1 Lernzielle (VHS A1 Learning Objectives)
+# VHS A1 Lernziele (VHS A1 Learning Objectives)
 
 - [English](#vhs-a1-curriculum)
 - [فارسی](# برنامه-درسی-vhs-a1)

@@ -12,7 +12,7 @@ Präteritum زمان گذشته ساده در آلمانی است. این زما
 
 ---
 
-## 1. Regular Verbs (Regelmäßige Verben) / ا فعل منظم
+## 1. Regular Verbs (Regelmäßige Verben) / فعل منظم
 
 **Formation:** Verb stem + **-te** + personal ending
 
@@ -51,7 +51,7 @@ Präteritum زمان گذشته ساده در آلمانی است. این زما
 
 ---
 
-## 2. Irregular Verbs (Unregelmäßige Verben) / ا فعل نامنظم
+## 2. Irregular Verbs (Unregelmäßige Verben) / فعل نامنظم
 
 **Formation:** Changed stem + **-en** (no -te ending)
 
@@ -59,7 +59,7 @@ Präteritum زمان گذشته ساده در آلمانی است. این زما
 
 ### Important: Irregular verbs often have a **stem vowel change**.
 
-### مهم: ا فعل نامنظم اغلب دارای **تغییر حرف صدادار بن** هستند.
+### مهم: فعل نامنظم اغلب دارای **تغییر حرف صدادار بن** هستند.
 
 ---
 
@@ -122,7 +122,7 @@ Präteritum زمان گذشته ساده در آلمانی است. این زما
 
 ---
 
-## 4. Common Irregular Verbs — Full Conjugation / ا فعل نامنظم رایج
+## 4. Common Irregular Verbs — Full Conjugation / فعل نامنظم رایج
 
 ### fahren (to drive/go) / راندن/رفتن
 
@@ -174,10 +174,10 @@ Präteritum زمان گذشته ساده در آلمانی است. این زما
 | Person | Präteritum | English | فارسی |
 | -------- | ------------ | --------- | ------- |
 | ich | **las** | I read | من خواندم |
-| du | **lasst** | you read | تو خواندی |
+| du | **lasest** | you read | تو خواندی |
 | er/sie/es | **las** | he/she/it read | او خواند |
 | wir | **lasen** | we read | ما خواندیم |
-| ihr | **last** | you read | شما خواندید |
+| ihr | **laset** | you read | شما خواندید |
 | sie/Sie | **lasen** | they read | آنها خواندند |
 
 **Example:** Ich **las** ein Buch. / من یک کتاب خواندم.
@@ -350,7 +350,7 @@ Präteritum زمان گذشته ساده در آلمانی است. این زما
 
 - Das Unternehmen **erreichte** seine Ziele. / شرکت به اهدافش رسید.
 
-### With auxiliary/modal verbs (also in speech) / با فعل‌های کمکی/.modal (حتی در صحبت)
+### With auxiliary/modal verbs (also in speech) / با فعل‌های کمکی و مدال (حتی در گفتار)
 
 - Ich **hatte** keine Zeit. / من وقت نداشتم.
 - Er **wollte** gehen. / او می‌خواست برود.

@@ -6,6 +6,16 @@ Versioning follows SemVer as in `POLICY.md`.
 
 ## [0.7.0] — critical audit fixes
 
+### Second-pass audit (deck/phrase/grammar/fact deep-dive)
+
+- **CJK corruption removed (7 files):** repeated-CJK table rows in `infinitiv-mit-zu.md`; CJK-suffixed B1 lemma → `Bürogebäude` (Neutral); CJK inside Persian glosses (→ `افعال بازتابی`, `التزامی`, `گوش بده!`); CJK inside a German sentence (`zusammenfassen.md` → `reduziert`); CJK heading (`konjunktiv2-komplex.md` → `Ersatzformen`)
+- **Arabic yā/kaf → Persian ی/ک:** A2 Anki deck (226 chars) + `partizip.md`, A1 `words.md`, `adjektivdeklination-erweitert.md`, A2 `dw`
+- **Flashcard decks:** `die Erfolg`→`der`, `die Gepäckstück`/`die Vertrauen`/`die Bürgerrecht`→`das`, `die Tabletten`→`die Tablette`, `Medizinien`→`No plural`, missing tab in `entdecken` row, `sich`-verbs (beziehen/sorgen/freuen/bitten/verabschieden), `fehlen`/`stimmen` glosses, `aus dem Iran`, `nahm mit` (was `nehme mit`), modal Ersatzinfinitiv (können/müssen/sollen/dürfen — not `*gekonnt/*gemusst`), `sollen`/`dürfen`/`anrufen` → Irregular, duplicate cards removed, `die Junge/Lehrer/Vater` front-side articles → `der`, collapsed Back lines split, suffix examples fixed (`frei→die Freiheit` etc.), Konjunktiv I relabeled (indirect speech, not "شرطی اول"), `zum Hier essen`→`hier essen`, `Können Sie mir etwas empfehlen?`
+- **Phrases:** `Ich entschuldige mich` (was `entschidy`), `Geld zurückhaben`, `mich zurückrufen` (Akk), `Gehaltsvorstellung` (Ihre), `im Bereich`/`mein letzter Angebotspreis`, `hiermit`→`بدین‌وسیله`, `Gibt es Nebenwirkungen?`, `Soll ich … einnehmen?`, `Das sehe ich auch so`, `Ich stimme voll und ganz zu`, `derselben Meinung`, `Awesome!` gloss, B1 German-column English replaced, phrase count corrected
+- **Grammar:** `infinitiv-mit-zu.md` nonsense examples repaired + `um...zu` rule corrected (same subject, not different) + `vorschlagen` moved out of inseparable table + `lernen`+zu → `versprechen`+zu; `adjektivdeklination` rule refined (Akk Maskulin = -en); `praeteritum.md` `lesen`: `du lasest`/`ihr laset` (was `lasst`/`last`) + stray alef removed; `modalverben` singular-vowel-change rule corrected + `möchte` gloss; `n-deklination.md` `Manager` moved to exceptions (takes -s)
+- **Facts:** `Löffel` (was `Schöffel`), `Kind` (was `Kindle`), `Qualität` (was `Qual`≠quality), `umlauts`, `Upsilon`/`Typ`, `Mainz`; Netzwerk/Erkundungen = Hueber, Aspekte neu = Klett; `Slow German` (Annik Rubens) de-conflated from DW's `Langsam gesprochene Nachrichten`; YouTube `/@dwlearngerman`; Coffee-Break URL; `Lernziele` (was `Lernzielle`); B2 resources Grundstufe framing
+- **Validator:** CJK-character check, flashcard line-level stamp check, malformed-stamp variants (`[Dat] [Dat]`), mixed-script Persian+Latin adjacency check
+
 ### Added
 
 - `A2/grammar/wechselpraepositionen.md` — dedicated two-way prepositions file (A2 core topic, previously only an Anki card)

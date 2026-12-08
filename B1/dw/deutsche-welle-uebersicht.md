@@ -258,7 +258,7 @@
 - **Level:** B1
 - **Format:** Textbook
 - **Content:** Complete B1 course
-- **Publisher:** Klett
+- **Publisher:** Hueber
 - **Price:** ~€30
 - **Why:** Modern, communicative approach
 

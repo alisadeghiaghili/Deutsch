@@ -37,7 +37,7 @@ This deck is designed for Anki import. Use the corresponding TSV files:
 | die Untersuchung | examination | معاینه |
 | die Diagnose | diagnosis | تشخیص |
 | die Behandlung | treatment | درمان |
-| die Tabletten | pills / tablets | قرص‌ها |
+| die Tablette | pill / tablet | قرص |
 | die Spritze | injection | تزریق / آمپول |
 | die Wunde | wound | زخم |
 | das Fieber | fever | تب |
@@ -68,7 +68,7 @@ This deck is designed for Anki import. Use the corresponding TSV files:
 | die Übernachtung | overnight stay | اقامت شبانه |
 | die Reiseleitung | travel guide | راهنمای سفر |
 | die Unterkunft | accommodation | اقامتگاه |
-| die Gepäckstück | piece of luggage | چمدان |
+| das Gepäckstück | piece of luggage | قطعه بار |
 | die Rückreise | return journey | سفر برگشت |
 | die Hinreise | outward journey | سفر رفت |
 | der Reisepass | passport | پاسپورت |
@@ -110,7 +110,7 @@ This deck is designed for Anki import. Use the corresponding TSV files:
 | German | English | Persian |
 | -------- | --------- | --------- |
 | die Beziehung | relationship | رابطه |
-| die Vertrauen | trust | اعتماد |
+| das Vertrauen | trust | اعتماد |
 | die Eifersucht | jealousy | حسادت |
 | die Einsamkeit | loneliness | تنهایی |
 | die Begeisterung | enthusiasm | شور و اشتیاق |
@@ -129,7 +129,7 @@ This deck is designed for Anki import. Use the corresponding TSV files:
 | die Partei | party | حزب |
 | die Regierung | government | دولت |
 | die Opposition | opposition | مخالفان |
-| die Bürgerrecht | civil right | حق شهروندی |
+| das Bürgerrecht | civil right | حق شهروندی |
 | die Freiheit | freedom | آزادی |
 | die Gleichheit | equality | برابری |
 | die Sozialversicherung | social insurance | بیمه اجتماعی |
@@ -259,13 +259,13 @@ This deck is designed for Anki import. Use the corresponding TSV files:
 
 **Suffixes:**
 
-- -ung (die Hilfe → die Hilfeleistung)
-- -keit (die Frei → die Freiheit)
-- -heit (die Gesund → die Gesundheit)
-- -schaft (die Freund → die Freundschaft)
-- -lich (die Freund → die freundlich)
-- -bar (die Trink → die Trinkbar)
-- -los (die Hoffnung → die hoffnungslos)
+- -ung (bilden → die Bildung)
+- -keit (frei → die Freiheit)
+- -heit (gesund → die Gesundheit)
+- -schaft (der Freund → die Freundschaft)
+- -lich (der Freund → freundlich)
+- -bar (trinken → trinkbar)
+- -los (die Hoffnung → hoffnungslos)
 
 ### 6. Konnektoren (Connectors) / Konnektoren
 
@@ -275,7 +275,7 @@ This deck is designed for Anki import. Use the corresponding TSV files:
 
 **Subordinating (Nebensatz):**
 
-- dass, weil, obwohl, wenn, als, damit, damit, ohne, um
+- dass, weil, obwohl, wenn, als, damit, bis, seit
 
 **Adverbial connectors:**
 
@@ -284,7 +284,7 @@ This deck is designed for Anki import. Use the corresponding TSV files:
 - außerdem (furthermore)
 - dagegen (on the other hand)
 - beispielsweise (for example)
-- außerdem (moreover)
+- dennoch (yet)
 - jedoch (however)
 - nämlich (namely)
 
@@ -292,7 +292,7 @@ This deck is designed for Anki import. Use the corresponding TSV files:
 
 **Formation:**
 
-- sein/haben (im Perfekt) + Partizip II
+- hatte/war (Präteritum von haben/sein) + Partizip II
 
 **Examples:**
 

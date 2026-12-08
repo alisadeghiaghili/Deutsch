@@ -156,11 +156,11 @@ German idioms and expressions are fixed phrases whose meaning cannot be understo
 
 ### At a restaurant:
 
-> „Einen Tisch für zwei, bitte." – „Hier bitte, die Speisekarte." – „Ich hätte gern das Schweineschnitzel." – „Sehr gut. Und zum Trinken?" – „Ein Bier, bitte." – „Das macht zusammen 25 Euro." – „Die Rechnung, bitte." – „Danke, es war sehr lecker!“
+> „Einen Tisch für zwei, bitte." – „Hier bitte, die Speisekarte." – „Ich hätte gern das Schweineschnitzel." – „Sehr gut. Und zum Trinken?" – „Ein Bier, bitte." – „Das macht zusammen 25 Euro." – „Die Rechnung, bitte.“ – „Danke, es war sehr lecker!“
 
 ### Making plans:
 
-> „Was machst du am Wochenende?" – „Ich habe Lust auf Kino. Lass uns gehen!" – „Super Idee! Ich drücke dir die Daumen, dass der Film gut ist." – „Danke! Wir treffen uns um 19 Uhr?" – „Das klingt gut. Bis bald!“
+> „Was machst du am Wochenende?" – „Ich habe Lust auf Kino. Lass uns gehen!" – „Super Idee! Ich drücke dir die Daumen, dass der Film gut ist." – „Danke! Wir treffen uns um 19 Uhr?“ – „Das klingt gut. Bis bald!“
 
 ---
 

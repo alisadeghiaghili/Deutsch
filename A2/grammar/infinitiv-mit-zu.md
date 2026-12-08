@@ -33,17 +33,17 @@ With separable prefix verbs, "zu" goes **between** the prefix and the stem.
 | ausmachen | to turn off | خاموش کردن | **auszumachen** |
 | einkaufen | to shop | خرید کردن | **einzukaufen** |
 | fernsehen | to watch TV | تلویزیون دیدن | **fernzusehen** |
-| 回头回头回头**回头** | 回头 | | |
-| 回头**回头** | 回头 | | |
-| 回头**回头** | 回头 | | |
-| 回头**回头** | 回头 | | |
+| mitkommen | to come along | آمدن همراه | **mitzukommen** |
+| mitnehmen | to take along | با خود بردن | **mitzunehmen** |
+| vorbereiten | to prepare | آماده کردن | **vorzubereiten** |
+| abholen | to pick up | تحویل گرفتن | **abzuholen** |
 
 ### Examples / مثال‌ها:
 
 | German | English | فارسی |
 | -------- | --------- | ------- |
-| Ich fange **anzufangen** an. | I am starting to start. | من دارم شروع می‌کنم. |
-| Er hört **aufzuhören** auf. | He is stopping to stop. | او دارد متوقف می‌شود. |
+| Ich habe vor, bald **anzufangen**. | I plan to start soon. | من قصد دارم به‌زودی شروع کنم. |
+| Er hat vor, mit dem Rauchen **aufzuhören**. | He plans to quit smoking. | او قصد دارد سیگار کشیدن را ترک کند. |
 | Ich versuche, Deutsch **zu lernen**. | I am trying to learn German. | من دارم تلاش می‌کنم آلمانی یاد بگیرم. |
 
 **Full sentences with separable prefix verbs:**
@@ -53,7 +53,7 @@ With separable prefix verbs, "zu" goes **between** the prefix and the stem.
 | Ich fange **an**, Deutsch **zu lernen**. | I am starting to learn German. | من دارم شروع می‌کنم آلمانی یاد بگیرم. |
 | Er hört **auf**, zu rauchen. | He stops smoking. | او سیگار کشیدن را متوقف می‌کند. |
 | Ich rufe **an**, um nachzufragen. | I call to ask. | من زنگ می‌زنم تا بپرسم. |
-| Wir fahren **ab**, früh **aufzustehen**. | We start getting up early. | ما زود بیدار شدن را شروع می‌کنیم. |
+| Ich habe vor, früh **aufzustehen**. | I plan to get up early. | من قصد دارم زود بیدار شوم. |
 | Kannst du das Licht **ausmachen**? | Can you turn off the light? | می‌توانی چراغ را خاموش کنی؟ |
 
 ---
@@ -72,7 +72,7 @@ With inseparable prefix verbs, "zu" goes **before** the entire verb.
 | vergessen | to forget | فراموش کردن | **zu vergessen** |
 | verstehen | to understand | فهمیدن | **zu verstehen** |
 | verwenden | to use | استفاده کردن | **zu verwenden** |
-| vorschlagen | to suggest | پیشنهاد کردن | **vorzuschlagen** |
+| empfehlen | to recommend | توصیه کردن | **zu empfehlen** |
 
 ### Examples / مثال‌ها:
 
@@ -130,11 +130,11 @@ Some expressions use "haben" + "zu" to express obligation.
 
 ---
 
-## 5. After Verbs of Intention / بعد از فعل‌های قصد
+## 5. After Certain Verbs + zu / بعد از برخی اعال + zu
 
-Some verbs express intention and are followed by "zu + Infinitiv."
+Some verbs are followed by "zu + Infinitiv."
 
-بعضی فعل‌ها قصد را بیان می‌کنند و با "zu + مصدر" دنبال می‌شوند.
+بعضی فعل‌ها با "zu + مصدر" می‌آینند.
 
 | Verb | Meaning | فارسی | Example |
 | ------ | --------- | ------- | --------- |
@@ -142,7 +142,7 @@ Some verbs express intention and are followed by "zu + Infinitiv."
 | vergessen | to forget | فراموش کردن | Ich vergesse, dich **anzurufen**. |
 | aufhören | to stop | متوقف شدن | Er hört auf, zu rauchen. |
 | anfangen | to start | شروع کردن | Ich fange an, zu lesen. |
-| lernen | to learn | یاد گرفتن | Ich lerne, Deutsch **zu sprechen**. |
+| versprechen | to promise | قول دادن | Ich verspreche, dir **zu helfen**. |
 
 ### Examples / مثال‌ها:
 
@@ -157,9 +157,9 @@ Some verbs express intention and are followed by "zu + Infinitiv."
 
 ## 6. "um...zu" (in order to) / "um...zu" (به منظور)
 
-**"um...zu"** expresses **purpose** (why you do something). It always requires two different subjects.
+**"um...zu"** expresses **purpose** (why you do something). It is used when the subject of both clauses is the **same**.
 
-**"um...zu"** **هدف** را بیان می‌کند (چرا کاری را انجام می‌دهید). همیشه دو فاعل متفاوت نیاز دارد.
+**"um...zu"** **هدف** را بیان می‌کند (چرا کاری را انجام می‌دهید). وقتی فاعل هر دو جمله **یکی** باشد استفاده می‌شود.
 
 | German | English | فارسی |
 | -------- | --------- | ------- |

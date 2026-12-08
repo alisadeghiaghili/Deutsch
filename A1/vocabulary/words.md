@@ -481,7 +481,7 @@
 
 | German | English | Persian | Gender | Article | Plural | Cases |
 | -------- | --------- | --------- | -------- | --------- | -------- | ------- |
-| 🔵 Müsli | muesli | موسلي | Maskulin | der | die Müslis | — |
+| 🔵 Müsli | muesli | موسلی | Maskulin | der | die Müslis | — |
 | 🔵 Käse | cheese | پنیر | Maskulin | der | — | — |
 | 🔵 Joghurt | yogurt | ماست | Maskulin | der | die Joghurts | — |
 | 🔵 Reis | rice | برنج | Maskulin | der | — | — |
