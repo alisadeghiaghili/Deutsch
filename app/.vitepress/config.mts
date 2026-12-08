@@ -11,6 +11,7 @@ export default defineConfig({
       { text: 'Home', link: '/' },
       { text: 'Vocabulary', link: '/vocabulary' },
       { text: 'Verbs', link: '/verbs' },
+      { text: 'Browse', link: '/browse' },
     ],
     sidebar: false,
     outline: { level: [2, 3], label: 'On this page' },

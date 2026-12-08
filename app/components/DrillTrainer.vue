@@ -20,6 +20,7 @@ const input = ref('')
 const verdict = ref(null)
 const session = reactive({ seen: 0, correct: 0 })
 const progress = reactive(loadProgress())
+const reviewMissed = ref(false)
 
 function loadProgress() {
   try {
@@ -43,7 +44,13 @@ function recordFor(card) {
 
 function sourceCards() {
   if (!deck.value) return []
-  return props.kind === 'words' ? deck.value.words : deck.value.verbs
+  const all = props.kind === 'words' ? deck.value.words : deck.value.verbs
+  if (!reviewMissed.value) return all
+  // review mode: only cards with at least one recorded miss
+  return all.filter((card) => {
+    const rec = recordFor(card)
+    return rec && rec.wrong > 0
+  })
 }
 
 function eligible(card) {
@@ -84,7 +91,15 @@ async function loadDeck() {
 
 watch(level, loadDeck)
 watch(mode, rebuildQueue)
+watch(reviewMissed, rebuildQueue)
 onMounted(loadDeck)
+
+function resetProgress() {
+  if (!window.confirm('Delete all saved trainer progress in this browser?')) return
+  for (const key of Object.keys(progress)) delete progress[key]
+  saveProgress()
+  rebuildQueue()
+}
 
 function expectedFor(card) {
   if (props.kind === 'words') {
@@ -207,13 +222,22 @@ function onEnter() {
           </template>
         </select>
       </label>
+      <label class="check">
+        <input v-model="reviewMissed" type="checkbox" />
+        Review missed only
+      </label>
       <button type="button" class="ghost" @click="rebuildQueue">New session</button>
+      <button type="button" class="ghost" @click="resetProgress">Reset progress</button>
     </div>
 
     <p v-if="!deck" class="muted">Loading deck…</p>
 
     <div v-else-if="!queue.length" class="done">
-      <p>
+      <p v-if="reviewMissed && !stats.missed">
+        <strong>No missed cards yet.</strong>
+        Practice a session first — cards you miss are re-queued here automatically.
+      </p>
+      <p v-else>
         <strong>Session complete.</strong>
         {{ session.seen }} answers, {{ session.correct }} correct.
       </p>
@@ -316,6 +340,13 @@ function onEnter() {
   flex-direction: column;
   gap: 0.2rem;
   font-size: 0.85rem;
+}
+.controls label.check {
+  flex-direction: row;
+  align-items: center;
+  gap: 0.4rem;
+  padding-bottom: 0.4rem;
+  cursor: pointer;
 }
 .controls select {
   padding: 0.3rem 0.4rem;
