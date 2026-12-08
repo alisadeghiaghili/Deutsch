@@ -53,7 +53,7 @@ def main() -> int:
     root = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(".")
     total = 0
     for level in ("A1", "A2", "B1", "B2"):
-        for rel in ("vocabulary/words.md", "vocabulary/verbs.md"):
+        for rel in ("vocabulary/words.md", "vocabulary/verbs.md", "vocabulary/stretch.md"):
             path = root / level / rel
             if not path.exists():
                 continue

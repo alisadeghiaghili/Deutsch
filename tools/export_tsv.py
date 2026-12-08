@@ -13,6 +13,14 @@ vocabulary-anki.tsv
 verbs-anki.tsv
     German, English, Persian, Präteritum, Perfekt, Auxiliary, Class, Frame, Example
 
+grammar-anki.tsv (ROADMAP P5 — generated, not hand-maintained)
+    Question, Answer — from ``<level>/flashcards/grammar-qa.md``
+    (each ``### heading`` is one card question; the paragraph below is the answer)
+
+phrases-anki.tsv (ROADMAP P5 — generated, not hand-maintained)
+    Question, Answer — from the German/English/Persian tables in
+    ``<level>/phrases/*.md`` (Persian-script-only tables are skipped)
+
 Usage
 -----
     python tools/export_tsv.py [--root PATH] [--level A1] [--dry-run]
@@ -293,16 +301,155 @@ def write_tsv(path: Path, rows: list[dict[str, str]], fields: list[str], dry: bo
 
 VERB_FIELDS = ["German", "English", "Persian", "Präteritum", "Perfekt", "Auxiliary", "Class", "Frame", "Example"]
 WORD_FIELDS = ["German", "English", "Persian", "Gender", "Article", "Plural", "Cases", "Example"]
+QA_FIELDS = ["Question", "Answer"]
+
+QA_HEADING = re.compile(r"^###\s+(.+?)\s*$")
+SECTION_HEADING = re.compile(r"^##\s+")
+
+
+def clean_cell(value: str) -> str:
+    """Single-line cell text: strip bold markers and collapse whitespace."""
+    text = re.sub(r"\*\*(.+?)\*\*", r"\1", value or "")
+    return re.sub(r"\s+", " ", text).strip()
+
+
+def parse_grammar_qa(path: Path) -> list[dict[str, str]]:
+    """Parse ``grammar-qa.md``: ``### question`` headings with an answer body.
+
+    ``##`` headings are group labels (card boundary, not a card). Answers are
+    the non-empty lines between headings, collapsed to one line.
+    """
+    rows: list[dict[str, str]] = []
+    if not path.exists():
+        return rows
+    question: str | None = None
+    body: list[str] = []
+
+    def flush() -> None:
+        nonlocal question, body
+        if question is not None:
+            answer = re.sub(r"\s+", " ", " ".join(body)).strip()
+            rows.append({"Question": question, "Answer": answer or "—"})
+        question = None
+        body = []
+
+    for line in path.read_text(encoding="utf-8", errors="replace").splitlines():
+        s = line.strip()
+        if s.startswith("###"):
+            flush()
+            m = QA_HEADING.match(s)
+            if m:
+                question = clean_cell(m.group(1))
+            continue
+        if SECTION_HEADING.match(s):
+            flush()  # group label ends the previous card, starts no card
+            continue
+        if s.startswith("<!--") or s.startswith("# "):
+            continue  # comments and the file title are not cards
+        if question is not None and s and s != "---":
+            body.append(s)
+    flush()
+    return rows
+
+
+def _raw_table_cells(line: str) -> list[str] | None:
+    s = line.strip()
+    if not (s.startswith("|") and s.endswith("|")):
+        return None
+    return [c.strip() for c in s.strip("|").split("|")]
+
+
+def parse_phrases(path: Path) -> list[dict[str, str]]:
+    """Parse a phrases Markdown file into Q/A cards.
+
+    Accepts tables whose header contains German, English and Persian columns in
+    any order, with an optional leading ``#`` column and an optional trailing
+    note column (e.g. A1 "When to Use"). Persian-script-only tables (the
+    فارسی section of A1) are skipped because their headers do not match.
+    Duplicates (by German phrase, case-insensitive) keep the first occurrence.
+    """
+    rows: list[dict[str, str]] = []
+    if not path.exists():
+        return rows
+    seen: set[str] = set()
+    cols: dict[str, int] | None = None
+    extra_idx: int | None = None
+    for line in path.read_text(encoding="utf-8", errors="replace").splitlines():
+        cells = _raw_table_cells(line)
+        if cells is None:
+            cols = None  # any non-table line closes the current table
+            extra_idx = None
+            continue
+        if cells and all(set(c) <= set("-: ") for c in cells):
+            continue  # separator row keeps the active column mapping
+        low = [c.lower() for c in cells]
+        if "german" in low and "english" in low and "persian" in low:
+            cols = {"german": low.index("german"), "english": low.index("english"), "persian": low.index("persian")}
+            others = [i for i, c in enumerate(low) if c and c not in ("german", "english", "persian", "#")]
+            extra_idx = others[0] if len(others) == 1 else None
+            continue
+        if cols is None:
+            continue
+
+        def at(name: str) -> str:
+            i = cols[name]
+            return clean_cell(cells[i]) if i < len(cells) else ""
+
+        german = at("german")
+        if not german or german == "#":
+            continue
+        key = german.lower()
+        if key in seen:
+            continue
+        seen.add(key)
+        english = at("english")
+        persian = at("persian")
+        note = ""
+        if extra_idx is not None and extra_idx < len(cells):
+            note = clean_cell(cells[extra_idx])
+        answer_parts = [p for p in (persian, f"({english})" if english else "") if p]
+        answer = " ".join(answer_parts)
+        if note:
+            answer = f"{answer} - {note}" if answer else note
+        rows.append({"Question": german, "Answer": answer or "—"})
+    return rows
+
+
+def parse_phrases_dir(root: Path, level: str) -> list[dict[str, str]]:
+    """Aggregate Q/A cards from every Markdown file in ``<root>/<level>/phrases/``."""
+    rows: list[dict[str, str]] = []
+    folder = root / level / "phrases"
+    if folder.is_dir():
+        for md in sorted(folder.glob("*.md")):
+            rows.extend(parse_phrases(md))
+    return rows
+
+
+def parse_words_all(root: Path, level: str) -> list[dict[str, str]]:
+    """Core vocabulary list plus the optional stretch file (ROADMAP C3).
+
+    B2 keeps its C1-leaning abstracts in ``vocabulary/stretch.md``; the core
+    list in ``words.md`` stays B2-general. Exports read core first.
+    """
+    rows = parse_words(root / level / "vocabulary" / "words.md")
+    stretch = root / level / "vocabulary" / "stretch.md"
+    if stretch.exists():
+        rows = rows + parse_words(stretch)
+    return rows
 
 
 def export_level(root: Path, level: str, dry: bool) -> int:
     verbs = parse_verbs(root / level / "vocabulary" / "verbs.md")
-    words = parse_words(root / level / "vocabulary" / "words.md")
+    words = parse_words_all(root, level)
     if not verbs and not words:
         print(f"ERROR: no rows parsed for {level}", file=sys.stderr)
         return 1
     write_tsv(root / level / "flashcards" / "verbs-anki.tsv", verbs, VERB_FIELDS, dry)
     write_tsv(root / level / "flashcards" / "vocabulary-anki.tsv", words, WORD_FIELDS, dry)
+    grammar = parse_grammar_qa(root / level / "flashcards" / "grammar-qa.md")
+    write_tsv(root / level / "flashcards" / "grammar-anki.tsv", grammar, QA_FIELDS, dry)
+    phrases = parse_phrases_dir(root, level)
+    write_tsv(root / level / "flashcards" / "phrases-anki.tsv", phrases, QA_FIELDS, dry)
     return 0
 
 

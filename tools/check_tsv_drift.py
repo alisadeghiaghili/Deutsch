@@ -19,10 +19,13 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from export_tsv import (  # noqa: E402
     LEVELS,
+    QA_FIELDS,
     VERB_FIELDS,
     WORD_FIELDS,
+    parse_grammar_qa,
+    parse_phrases_dir,
     parse_verbs,
-    parse_words,
+    parse_words_all,
 )
 
 
@@ -50,7 +53,7 @@ def main(argv: list[str] | None = None) -> int:
             (
                 root / level / "vocabulary" / "words.md",
                 root / level / "flashcards" / "vocabulary-anki.tsv",
-                parse_words,
+                lambda p: parse_words_all(root, level),
                 WORD_FIELDS,
             ),
         )
@@ -66,6 +69,35 @@ def main(argv: list[str] | None = None) -> int:
             expected = render(parser_fn(md), fields)
             actual = tsv.read_text(encoding="utf-8")
             # normalize newlines
+            if expected.replace("\r\n", "\n") != actual.replace("\r\n", "\n"):
+                print(f"DRIFT {tsv.relative_to(root)} — run: python tools/export_tsv.py --root . --level {level}")
+                drift += 1
+            else:
+                print(f"OK    {tsv.relative_to(root)}")
+        # P5 decks: grammar Q/A file and the phrases Markdown folder
+        qa_pairs = (
+            (
+                root / level / "flashcards" / "grammar-qa.md",
+                root / level / "flashcards" / "grammar-anki.tsv",
+                parse_grammar_qa,
+            ),
+            (
+                root / level / "phrases",
+                root / level / "flashcards" / "phrases-anki.tsv",
+                lambda p: parse_phrases_dir(root, level),
+            ),
+        )
+        for source, tsv, parser_fn in qa_pairs:
+            if not source.exists():
+                print(f"ERROR missing markdown source: {source}")
+                drift += 1
+                continue
+            if not tsv.exists():
+                print(f"ERROR missing TSV: {tsv}")
+                drift += 1
+                continue
+            expected = render(parser_fn(source), QA_FIELDS)
+            actual = tsv.read_text(encoding="utf-8")
             if expected.replace("\r\n", "\n") != actual.replace("\r\n", "\n"):
                 print(f"DRIFT {tsv.relative_to(root)} — run: python tools/export_tsv.py --root . --level {level}")
                 drift += 1

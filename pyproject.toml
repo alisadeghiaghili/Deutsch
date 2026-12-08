@@ -1,0 +1,34 @@
+# Project metadata and tool configuration for the corpus tools.
+#
+# The tools under tools/ are standalone scripts (stdlib only, no runtime
+# dependencies). This file pins the development environment and configures
+# pytest; it does not make tools/ an installable package.
+#
+# Setup:
+#   python -m pip install -e ".[dev]"   # or: python -m pip install pytest
+#   python -m pytest
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+# tools/ are standalone scripts, not an importable package; metadata-only build.
+packages = []
+
+[project]
+name = "deutsch-tools"
+version = "0.8.0"
+description = "Corpus validators and exporters for the Deutsch study notes (A1-B2)"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

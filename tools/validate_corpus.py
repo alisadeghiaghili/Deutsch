@@ -401,7 +401,7 @@ def main(argv: list[str] | None = None) -> int:
         text = path.read_text(encoding="utf-8", errors="replace")
         check_text_corruption(path, text, report)
         check_known_bad_german(path, text, report)
-        if "vocabulary" in path.parts and path.name == "words.md":
+        if "vocabulary" in path.parts and path.name in {"words.md", "stretch.md"}:
             check_vocab_gender(path, text, report)
             check_vocab_lemma_article(path, text, report)
             check_plural_identity(path, text, report)

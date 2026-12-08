@@ -24,7 +24,7 @@ import json
 import sys
 from pathlib import Path
 
-from export_tsv import LEVELS, parse_verbs, parse_words
+from export_tsv import LEVELS, parse_verbs, parse_words_all
 
 WORD_KEYS = {
     "de": "German",
@@ -59,7 +59,7 @@ def project(row: dict[str, str], keys: dict[str, str]) -> dict[str, str]:
 
 
 def export_level(root: Path, level: str, out_dir: Path) -> int:
-    words = [project(r, WORD_KEYS) for r in parse_words(root / level / "vocabulary" / "words.md")]
+    words = [project(r, WORD_KEYS) for r in parse_words_all(root, level)]
     verbs = [project(r, VERB_KEYS) for r in parse_verbs(root / level / "vocabulary" / "verbs.md")]
     if not words and not verbs:
         print(f"ERROR: no rows parsed for {level}", file=sys.stderr)

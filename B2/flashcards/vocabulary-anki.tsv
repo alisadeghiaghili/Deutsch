@@ -1,4 +1,161 @@
 German	English	Persian	Gender	Article	Plural	Cases	Example
+Ausbildung	vocational training	آموزش حرفه‌ای / دوره آموزشی	Feminin	die	die Ausbildungen	—	—
+Beruf	profession / job	شغل / حرفه	Maskulin	der	die Berufe	—	—
+Bewerbung	job application	درخواست شغل	Feminin	die	die Bewerbungen	—	—
+Gehalt	salary	حقوق / مزد	Neutral	das	die Gehälter	—	—
+Arbeitsmarkt	labor market	بازار کار	Maskulin	der	die Arbeitsmärkte	—	—
+Erfahrung	experience	تجربه	Feminin	die	die Erfahrungen	—	—
+Entscheidung	decision	تصمیم	Feminin	die	die Entscheidungen	—	—
+Gelegenheit	opportunity	فرصت	Feminin	die	die Gelegenheiten	—	—
+Voraussetzung	prerequisite	پیش‌شرط	Feminin	die	die Voraussetzungen	—	—
+Auswirkung	effect / impact	اثر / پیامد	Feminin	die	die Auswirkungen	—	—
+Entwicklung	development	تحول / رشد	Feminin	die	die Entwicklungen	—	—
+Umgebung	surroundings	محیط و پیرامون	Feminin	die	die Umgebungen	—	—
+Fähigkeit	ability	توانایی	Feminin	die	die Fähigkeiten	—	—
+Beziehung	relationship	رابطه	Feminin	die	die Beziehungen	—	—
+Wunsch	wish	آرزو	Maskulin	der	die Wünsche	—	—
+Folge	consequence	پیامد / نتیجه	Feminin	die	die Folgen	—	—
+Zusammenhang	connection / context	ارتباط / زمینه	Maskulin	der	die Zusammenhänge	—	—
+Überzeugung	conviction	یقین / باور	Feminin	die	die Überzeugungen	—	—
+Ansicht	view / opinion	دیدگاه	Feminin	die	die Ansichten	—	—
+Argument	argument	استدلال	Neutral	das	die Argumente	—	—
+Begründung	justification / reason	دلیل / توجیه	Feminin	die	die Begründungen	—	—
+Hinweis	hint / notice	نکته / اشاره	Maskulin	der	die Hinweise	—	—
+Lebenslauf	curriculum vitae	رزومه	Maskulin	der	die Lebensläufe	—	—
+Arbeitszeugnis	employment reference	گواهی‌نامه کاری	Neutral	das	die Arbeitszeugnisse	—	—
+Stellenanzeige	job advertisement	آگهی شغلی	Feminin	die	die Stellenanzeigen	—	—
+Rente	pension	مستمری / بازنشستگی	Feminin	die	die Renten	—	—
+Ruhestand	retirement	بازنشستگی	Maskulin	der	—	—	—
+Weiterbildung	further education	آموزش مداوم	Feminin	die	die Weiterbildungen	—	—
+Qualifikation	qualification	اهلیت / مدرک	Feminin	die	die Qualifikationen	—	—
+Teilzeit	part-time	کار پاره‌وقت	Feminin	die	—	—	—
+Arbeitsvertrag	employment contract	قرارداد کاری	Maskulin	der	die Arbeitsverträge	—	—
+Klimaschutz	climate protection	حفاظت از آبوهوا	Maskulin	der	—	—	—
+Energiewende	energy transition	گذار انرژی	Feminin	die	—	—	—
+Termin	appointment	قرار / موعد	Maskulin	der	die Termine	—	—
+Frist	deadline	مهلت	Feminin	die	die Fristen	—	—
+Arbeitsplatz	workplace	محل کار	Maskulin	der	die Arbeitsplätze	—	—
+Vorstellungsgespräch	job interview	مصاحبه شغلی	Neutral	das	die Vorstellungsgespräche	—	—
+Arbeitsalltag	everyday working life	روزمرگی کاری	Maskulin	der	—	—	—
+Kollege	colleague (m.)	همکار (مرد)	Maskulin	der	die Kollegen	—	—
+Kollegin	colleague (f.)	همکار (زن)	Feminin	die	die Kolleginnen	—	—
+Mitarbeiter	employee	کارمند	Maskulin	der	die Mitarbeiter	—	—
+Führungskraft	executive	نیروی مدیریتی	Feminin	die	die Führungskräfte	—	—
+Vorgesetzte	superior	مافوق	Maskulin	der	die Vorgesetzten	—	—
+Praktikant	intern	کارآموز	Maskulin	der	die Praktikanten	—	—
+Umschulung	retraining	آموزش مجدد	Feminin	die	die Umschulungen	—	—
+Kündigung	notice / dismissal	لغو قرارداد / اخراج	Feminin	die	die Kündigungen	—	—
+Streik	strike	اعتصاب	Maskulin	der	die Streiks	—	—
+Gewerkschaft	trade union	اتحادیه کارگری	Feminin	die	die Gewerkschaften	—	—
+Betriebsrat	works council	شورای کارگاه	Maskulin	der	die Betriebsräte	—	—
+Selbstständigkeit	self-employment	خوداشتغالی	Feminin	die	—	—	—
+Freelancer	freelancer	فریلنسر	Maskulin	der	die Freelancer	—	—
+Homeoffice	home office	دورکاری	Neutral	das	—	—	—
+Arbeitsweg	commute	مسیر رفت‌وآمد به کار	Maskulin	der	die Arbeitswege	—	—
+Überstunde	overtime hour	ساعت اضافه‌کاری	Feminin	die	die Überstunden	—	—
+Pause	break	استراحت	Feminin	die	die Pausen	—	—
+Urlaub	vacation	مرخصی / تعطیلات	Maskulin	der	die Urlaube	—	—
+Krankmeldung	sick note	گواهی مرضی	Feminin	die	die Krankmeldungen	—	—
+Stress	stress	استرس	Maskulin	der	—	—	—
+Pflicht	duty	وظیفه / تعهد	Feminin	die	die Pflichten	—	—
+Zuständigkeit	area of responsibility	حوزه مسئولیت	Feminin	die	die Zuständigkeiten	—	—
+Aufgabe	task	وظیفه	Feminin	die	die Aufgaben	—	—
+Bescheinigung	certificate	گواهی	Feminin	die	die Bescheinigungen	—	—
+Sitzung	meeting	جلسه	Feminin	die	die Sitzungen	—	—
+Beschluss	resolution / decision	قطعنامه / تصمیم	Maskulin	der	die Beschlüsse	—	—
+Meldung	report / registration	اعلام / ثبت	Feminin	die	die Meldungen	—	—
+Antrag	(formal) application	درخواست رسمی	Maskulin	der	die Anträge	—	—
+Behörde	authority	اداره / مقام مسئول	Feminin	die	die Behörden	—	—
+Formular	form	فرم	Neutral	das	die Formulare	—	—
+Unterschrift	signature	امضا	Feminin	die	die Unterschriften	—	—
+Bescheid	official notice	اطلاع‌نامه اداری	Maskulin	der	die Bescheide	—	—
+Beratungsstelle	advice centre	مرکز مشاوره	Feminin	die	die Beratungsstellen	—	—
+Wartezeit	waiting time	زمان انتظار	Feminin	die	die Wartezeiten	—	—
+Hochschule	university / college	موسسه آموزش عالی	Feminin	die	die Hochschulen	—	—
+Universität	university	دانشگاه	Feminin	die	die Universitäten	—	—
+Studium	university studies	دوران تحصیل	Neutral	das	die Studien	—	—
+Vorlesung	lecture	سخنرانی دانشگاهی	Feminin	die	die Vorlesungen	—	—
+Seminar	seminar	سمینار	Neutral	das	die Seminare	—	—
+Examen	(state) exam	امتحان نهایی	Neutral	das	—	—	—
+Zeugnis	report card / certificate	کارنامه / گواهی	Neutral	das	die Zeugnisse	—	—
+Abschluss	degree / completion	مدرک / پایان دوره	Maskulin	der	die Abschlüsse	—	—
+Zertifikat	certificate	گواهینامه	Neutral	das	die Zertifikate	—	—
+Note	grade	نمره	Feminin	die	die Noten	—	—
+Lernstoff	learning material	محتوای درسی	Maskulin	der	—	—	—
+Lernstrategie	learning strategy	راهبرد یادگیری	Feminin	die	die Lernstrategien	—	—
+Wissen	knowledge	دانش	Neutral	das	—	—	—
+Bibliothek	library	کتابخانه	Feminin	die	die Bibliotheken	—	—
+Schulung	training	کارگاه آموزشی	Feminin	die	die Schulungen	—	—
+Fortbildung	further (professional) training	آموزش تکمیلی	Feminin	die	die Fortbildungen	—	—
+Miete	rent	اجاره‌بها	Feminin	die	die Mieten	—	—
+Vermieter	landlord	موجر	Maskulin	der	die Vermieter	—	—
+Mieter	tenant	مستأجر	Maskulin	der	die Mieter	—	—
+Nebenkosten	utility costs	هزینه‌های جانبی	Plural	die	die Nebenkosten	—	—
+Kaution	deposit	ودیعه / پول پیش	Feminin	die	die Kautionen	—	—
+Mietvertrag	rental contract	قرارداد اجاره	Maskulin	der	die Mietverträge	—	—
+Haushalt	household	مخارج خانه	Maskulin	der	die Haushalte	—	—
+Rechnung	bill / invoice	صورتحساب	Feminin	die	die Rechnungen	—	—
+Versicherung	insurance	بیمه	Feminin	die	die Versicherungen	—	—
+Krankenkasse	health insurance fund	صندوق بیمه درمانی	Feminin	die	die Krankenkassen	—	—
+Ratenzahlung	installment payment	پرداخت قسطی	Feminin	die	die Ratenzahlungen	—	—
+Kredit	loan	وام	Maskulin	der	die Kredite	—	—
+Lebenshaltungskosten	cost of living	هزینه‌های زندگی	Plural	die	die Lebenshaltungskosten	—	—
+Budget	budget	بودجه	Neutral	das	die Budgets	—	—
+Ausgabe	expense	هزینه	Feminin	die	die Ausgaben	—	—
+Einnahmen	income (receipts)	درآمدها	Plural	die	die Einnahmen	—	—
+Rabatt	discount	تخفیف	Maskulin	der	die Rabatte	—	—
+Garantie	warranty	گارانتی / ضمانت	Feminin	die	die Garantien	—	—
+Reklamation	complaint / return	شکایت / مرجوعی	Feminin	die	die Reklamationen	—	—
+Kundenservice	customer service	خدمات مشتریان	Maskulin	der	—	—	—
+Lieferung	delivery	تحویل / محموله	Feminin	die	die Lieferungen	—	—
+Bestellung	order	سفارش	Feminin	die	die Bestellungen	—	—
+Versand	mail order / shipping	پست / ارسال	Maskulin	der	—	—	—
+Attest	doctor's certificate	گواهی پزشکی	Neutral	das	die Atteste	—	—
+Nebenwirkung	side effect	عارضه جانبی	Feminin	die	die Nebenwirkungen	—	—
+Überweisung	referral / transfer	ارجاع / حواله	Feminin	die	die Überweisungen	—	—
+Vorsorge	preventive care	مراقبت‌های پیشگیرانه	Feminin	die	—	—	—
+Erholung	recovery	استراحت / بازیابی	Feminin	die	—	—	—
+Work-Life-Balance	work-life balance	تعادل کار و زندگی	Feminin	die	—	—	—
+Ernährung	nutrition	تغذیه	Feminin	die	—	—	—
+Bewegung	exercise / movement	تحرک / ورزش	Feminin	die	die Bewegungen	—	—
+Gewicht	weight	وزن	Neutral	das	die Gewichte	—	—
+Erkältung	(common) cold	سرماخوردگی	Feminin	die	die Erkältungen	—	—
+Allergie	allergy	حساسیت / آلرژی	Feminin	die	die Allergien	—	—
+Nachbarschaft	neighbourhood	محله / همسایگی	Feminin	die	die Nachbarschaften	—	—
+Verkehrsmittel	means of transport	وسیله نقلیه	Neutral	das	die Verkehrsmittel	—	—
+Fahrplan	timetable	جدول زمان‌بندی	Maskulin	der	die Fahrpläne	—	—
+Verspätung	delay	تأخیر	Feminin	die	die Verspätungen	—	—
+Steuern	taxes	مالیات‌ها	Plural	die	die Steuern	—	—
+Förderung	funding / support	حمایت / یارانه	Feminin	die	die Förderungen	—	—
+Bildung	education	تحصیلات / آموزش	Feminin	die	—	—	—
+Mitbestimmung	co-determination	مشارکت در تصمیم‌گیری	Feminin	die	—	—	—
+Vorurteil	prejudice	پیش‌داوری	Neutral	das	die Vorurteile	—	—
+Strukturwandel	structural change	دگرگونی ساختاری	Maskulin	der	—	—	—
+Umweltschutz	environmental protection	حفاظت از محیط زیست	Maskulin	der	—	—	—
+Entsorgung	disposal	دفع پسماند	Feminin	die	—	—	—
+Verpackung	packaging	بسته‌بندی	Feminin	die	die Verpackungen	—	—
+Lärm	noise	سر و صدا	Maskulin	der	—	—	—
+Strom	electricity	برق	Maskulin	der	—	—	—
+einerseits ... andererseits	on the one hand ... on the other hand	از یک طرف ... از طرف دیگر	Contrast	—	—	—	—
+obwohl / trotzdem	although / nevertheless	علی‌رغم / با این حال	Concession	—	—	—	—
+deshalb / deswegen	therefore	بنابراین	Cause-effect	—	—	—	—
+außerdem / zudem	moreover	علاوه بر این	Addition	—	—	—	—
+hingegen / dagegen	on the other hand	از طرف دیگر	Contrast	—	—	—	—
+beispielsweise / zum Beispiel	for example	به عنوان مثال	Example	—	—	—	—
+genau genommen	strictly speaking	به طور دقیق	Precision	—	—	—	—
+in der Regel	as a rule	به طور معمول	Frequency	—	—	—	—
+vor allem	especially	به ویژه	Emphasis	—	—	—	—
+meiner Meinung nach	in my opinion	به نظر من	Opinion	—	—	—	—
+es sei denn	unless	مگر اینکه	Condition	—	—	—	—
+sofern / vorausgesetzt	provided that	مشروط بر اینکه	Condition	—	—	—	—
+infolgedessen	as a consequence	در نتیجه	Consequence	—	—	—	—
+im Grunde genommen	basically	در اصل	Generalization	—	—	—	—
+mit anderen Worten	in other words	به عبارت دیگر	Reformulation	—	—	—	—
+was ... betrifft	as far as ... is concerned	در مورد ...	Topic	—	—	—	—
+aus diesem Grund	for this reason	به این دلیل	Reason	—	—	—	—
+unter Berücksichtigung von	taking into account	با توجه به	Consideration	—	—	—	—
+im Hinblick auf	with regard to	از نظر / در رابطه با	Reference	—	—	—	—
+nicht nur ... sondern auch	not only ... but also	نه تنها ... بلکه	Addition	—	—	—	—
 Hypothese	hypothesis	فرضیه	Feminin	die	die Hypothesen	—	—
 Theorie	theory	نظریه	Feminin	die	die Theorien	—	—
 Forschung	research	تحقیق	Feminin	die	die Forschungen	—	—
@@ -344,56 +501,3 @@ Rezept	prescription	نسخه	Neutral	das	die Rezepte	—	—
 Untersuchung	examination	معاینه	Feminin	die	die Untersuchungen	—	—
 Blutuntersuchung	blood test	آزمایش خون	Feminin	die	die Blutuntersuchungen	—	—
 Operation	operation	عمل جراحی	Feminin	die	die Operationen	—	—
-Ausbildung	vocational training	آموزش حرفه‌ای / دوره آموزشی	Feminin	die	die Ausbildungen	—	—
-Beruf	profession / job	شغل / حرفه	Maskulin	der	die Berufe	—	—
-Bewerbung	job application	درخواست شغل	Feminin	die	die Bewerbungen	—	—
-Gehalt	salary	حقوق / مزد	Neutral	das	die Gehälter	—	—
-Arbeitsmarkt	labor market	بازار کار	Maskulin	der	die Arbeitsmärkte	—	—
-Erfahrung	experience	تجربه	Feminin	die	die Erfahrungen	—	—
-Entscheidung	decision	تصمیم	Feminin	die	die Entscheidungen	—	—
-Gelegenheit	opportunity	فرصت	Feminin	die	die Gelegenheiten	—	—
-Voraussetzung	prerequisite	پیش‌شرط	Feminin	die	die Voraussetzungen	—	—
-Auswirkung	effect / impact	اثر / پیامد	Feminin	die	die Auswirkungen	—	—
-Entwicklung	development	تحول / رشد	Feminin	die	die Entwicklungen	—	—
-Umgebung	surroundings	محیط و پیرامون	Feminin	die	die Umgebungen	—	—
-Fähigkeit	ability	توانایی	Feminin	die	die Fähigkeiten	—	—
-Beziehung	relationship	رابطه	Feminin	die	die Beziehungen	—	—
-Wunsch	wish	آرزو	Maskulin	der	die Wünsche	—	—
-Folge	consequence	پیامد / نتیجه	Feminin	die	die Folgen	—	—
-Zusammenhang	connection / context	ارتباط / زمینه	Maskulin	der	die Zusammenhänge	—	—
-Überzeugung	conviction	یقین / باور	Feminin	die	die Überzeugungen	—	—
-Ansicht	view / opinion	دیدگاه	Feminin	die	die Ansichten	—	—
-Argument	argument	استدلال	Neutral	das	die Argumente	—	—
-Begründung	justification / reason	دلیل / توجیه	Feminin	die	die Begründungen	—	—
-Hinweis	hint / notice	نکته / اشاره	Maskulin	der	die Hinweise	—	—
-Lebenslauf	curriculum vitae	رزومه	Maskulin	der	die Lebensläufe	—	—
-Arbeitszeugnis	employment reference	گواهی‌نامه کاری	Neutral	das	die Arbeitszeugnisse	—	—
-Stellenanzeige	job advertisement	آگهی شغلی	Feminin	die	die Stellenanzeigen	—	—
-Rente	pension	مستمری / بازنشستگی	Feminin	die	die Renten	—	—
-Ruhestand	retirement	بازنشستگی	Maskulin	der	—	—	—
-Weiterbildung	further education	آموزش مداوم	Feminin	die	die Weiterbildungen	—	—
-Qualifikation	qualification	اهلیت / مدرک	Feminin	die	die Qualifikationen	—	—
-Teilzeit	part-time	کار پاره‌وقت	Feminin	die	—	—	—
-Arbeitsvertrag	employment contract	قرارداد کاری	Maskulin	der	die Arbeitsverträge	—	—
-Klimaschutz	climate protection	حفاظت از آبوهوا	Maskulin	der	—	—	—
-Energiewende	energy transition	گذار انرژی	Feminin	die	—	—	—
-einerseits ... andererseits	on the one hand ... on the other hand	از یک طرف ... از طرف دیگر	Contrast	—	—	—	—
-obwohl / trotzdem	although / nevertheless	علی‌رغم / با این حال	Concession	—	—	—	—
-deshalb / deswegen	therefore	بنابراین	Cause-effect	—	—	—	—
-außerdem / zudem	moreover	علاوه بر این	Addition	—	—	—	—
-hingegen / dagegen	on the other hand	از طرف دیگر	Contrast	—	—	—	—
-beispielsweise / zum Beispiel	for example	به عنوان مثال	Example	—	—	—	—
-genau genommen	strictly speaking	به طور دقیق	Precision	—	—	—	—
-in der Regel	as a rule	به طور معمول	Frequency	—	—	—	—
-vor allem	especially	به ویژه	Emphasis	—	—	—	—
-meiner Meinung nach	in my opinion	به نظر من	Opinion	—	—	—	—
-es sei denn	unless	مگر اینکه	Condition	—	—	—	—
-sofern / vorausgesetzt	provided that	مشروط بر اینکه	Condition	—	—	—	—
-infolgedessen	as a consequence	در نتیجه	Consequence	—	—	—	—
-im Grunde genommen	basically	در اصل	Generalization	—	—	—	—
-mit anderen Worten	in other words	به عبارت دیگر	Reformulation	—	—	—	—
-was ... betrifft	as far as ... is concerned	در مورد ...	Topic	—	—	—	—
-aus diesem Grund	for this reason	به این دلیل	Reason	—	—	—	—
-unter Berücksichtigung von	taking into account	با توجه به	Consideration	—	—	—	—
-im Hinblick auf	with regard to	از نظر / در رابطه با	Reference	—	—	—	—
-nicht nur ... sondern auch	not only ... but also	نه تنها ... بلکه	Addition	—	—	—	—
