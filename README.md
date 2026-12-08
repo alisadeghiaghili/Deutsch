@@ -6,6 +6,7 @@
   <img src="https://img.shields.io/badge/glosses-EN%C2%B7FA-lightgrey" alt="English and Persian glosses">
   <img src="https://img.shields.io/badge/Anki-ready-brightgreen" alt="Anki flashcards ready to import">
   <img src="https://img.shields.io/badge/entries-%7E3%2C500%2B-orange" alt="About 3,500 vocabulary and verb entries">
+  <a href="https://alisadeghiaghili.github.io/Deutsch/"><img src="https://img.shields.io/badge/live-practice%20site-2ea44f" alt="Live practice site"></a>
 </p>
 
 A complete, structured German course companion organized by CEFR level:
@@ -15,6 +16,11 @@ every word glossed in English **and Persian**.
 
 Built on one rule: **accuracy over volume**. A wrong article or verb form is worse
 than a missing entry, so the whole corpus is checked by automated gates on every push.
+
+Prefer drilling to reading? The same corpus powers a
+[live practice site](https://alisadeghiaghili.github.io/Deutsch/) with vocabulary and
+verb trainers (you type the articles, plurals, and forms yourself) and one-click
+Anki export of your misses — no account, no server, everything in the browser.
 
 <h2 dir="rtl" align="right">راهنمای فارسی</h2>
 
@@ -30,6 +36,11 @@ than a missing entry, so the whole corpus is checked by automated gates on every
   <li><strong>تمرین شنیداری (Hören)</strong> و <strong>عبارت‌های روزمره</strong></li>
   <li><strong>نقشه‌ی راه مطالعه‌ی رایگان:</strong> دوره‌های Deutsche Welle (<span dir="ltr">Nicos Weg</span>، <span dir="ltr">Deutschtrainer</span>)، کتاب‌ها، پادکست‌ها و کانال‌های معرفی‌شده در فایل <code>resources.md</code> هر سطح</li>
 </ul>
+
+<p dir="rtl" align="right">
+<strong>تمرین آنلاین:</strong> <a href="https://alisadeghiaghili.github.io/Deutsch/">سایت تمرین زنده</a>
+با تمرین‌های واژگان و فعل‌ها و خروجی Anki — بدون ثبت‌نام، مستقیم در مرورگر.
+</p>
 
 <p dir="rtl" align="right">
 <strong>شروع سریع:</strong> پوشه‌ی سطح خود را باز کنید (مثلاً <a href="A1/"><span dir="ltr">A1/</span></a>) ←
