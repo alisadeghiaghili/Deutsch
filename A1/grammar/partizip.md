@@ -16,7 +16,7 @@ The **Partizip II** (past participle) is used to form the **Perfekt** tense and 
 **ge- + stem + -t**
 
 | Infinitive | Stem | Partizip II | English | Persian |
-|------------|------|-------------|---------|---------|
+| ------------ | ------ | ------------- | --------- | --------- |
 | machen | mach- | **ge-mach-t** | done | انجام شده |
 | spielen | spiel- | **ge-spiel-t** | played | بازی شده |
 | lernen | lern- | **ge-lern-t** | learned | یاد گرفته شده |
@@ -24,11 +24,12 @@ The **Partizip II** (past participle) is used to form the **Perfekt** tense and 
 | arbeiten | arbeit- | **ge-arbeit-t** | worked | کار شده |
 
 **Special case: Verbs ending in -ieren**
+
 - No **ge-** prefix
 - Only **-t** ending
 
 | Infinitive | Partizip II | English | Persian |
-|------------|-------------|---------|---------|
+| ------------ | ------------- | --------- | --------- |
 | studieren | **studier-t** | studied | تحصیل کرده |
 | telefonieren | **telefonier-t** | telephoned | تلفن زده |
 | informieren | **informier-t** | informed | اطلاع رسانی شده |
@@ -39,7 +40,7 @@ The **Partizip II** (past participle) is used to form the **Perfekt** tense and 
 **ge- + changed stem + -en**
 
 | Infinitive | Stem Change | Partizip II | English | Persian |
-|------------|-------------|-------------|---------|---------|
+| ------------ | ------------- | ------------- | --------- | --------- |
 | gehen | -gang- | **ge-gang-en** | gone | رفته |
 | kommen | -komm- | **ge-komm-en** | come | آمده |
 | fahren | -fahr- | **ge-fahr-en** | driven | رانده شده |
@@ -56,7 +57,7 @@ The **Partizip II** (past participle) is used to form the **Perfekt** tense and 
 **prefix + ge + stem + -t/-en**
 
 | Infinitive | Partizip II | English | Persian |
-|------------|-------------|---------|---------|
+| ------------ | ------------- | --------- | --------- |
 | anfangen | **an-ge-fang-en** | started | شروع شده |
 | aufstehen | **auf-ge-stand-en** | gotten up | بلند شده |
 | einkaufen | **ein-ge-kauf-t** | shopped | خرید شده |
@@ -69,7 +70,7 @@ The **Partizip II** (past participle) is used to form the **Perfekt** tense and 
 **No ge- prefix** (be-, er-, ent-, ver-, zer-, ge-, miss-)
 
 | Infinitive | Partizip II | English | Persian |
-|------------|-------------|---------|---------|
+| ------------ | ------------- | --------- | --------- |
 | besuchen | **besuch-t** | visited | بازدید شده |
 | verstehen | **verstand-en** | understood | فهمیده شده |
 | vergessen | **vergess-en** | forgotten | فراموش شده |
@@ -80,7 +81,7 @@ The **Partizip II** (past participle) is used to form the **Perfekt** tense and 
 ## Partizip II as Adjective
 
 | Partizip II | English | Persian | Example |
-|-------------|---------|---------|---------|
+| ------------- | --------- | --------- | --------- |
 | geöffnet | opened | باز شده | die geöffnete Tür (the opened door) |
 | geschlossen | closed | بسته شده | das geschlossene Fenster (the closed window) |
 | gekauft | bought | خریداری شده | das gekaufte Buch (the bought book) |
@@ -89,7 +90,7 @@ The **Partizip II** (past participle) is used to form the **Perfekt** tense and 
 ## Summary Table
 
 | Type | Rule | Example |
-|------|------|---------|
+| ------ | ------ | --------- |
 | Regular | ge- + stem + -t | gemacht |
 | -ieren verbs | stem + -t (no ge-) | studiert |
 | Irregular | ge- + changed stem + -en | gegangen |
@@ -111,18 +112,19 @@ The **Partizip II** (past participle) is used to form the **Perfekt** tense and 
 **ge- + ریشه + -t**
 
 | مصدر | ریشه | شکل سوم | انگلیسی | فارسی |
-|------|------|---------|---------|-------|
+| ------ | ------ | --------- | --------- | ------- |
 | machen | mach- | **ge-mach-t** | done | انجام شده |
 | spielen | spiel- | **ge-spiel-t** | played | بازی شده |
 | lernen | lern- | **ge-lern-t** | learned | یاد گرفته شده |
 | kaufen | kauf- | **ge-kauf-t** | bought | خریداری شده |
 
 **نکته: افعالی که به -ieren ختم می‌شوند**
+
 - پیشوند **ge-** ندارند
 - فقط پایان **-t** دارند
 
 | مصدر | شکل سوم | انگلیسی | فارسی |
-|------|---------|---------|-------|
+| ------ | --------- | --------- | ------- |
 | studieren | **studier-t** | studied | تحصیل کرده |
 | telefonieren | **telefonier-t** | telephoned | تلفن زده |
 
@@ -131,7 +133,7 @@ The **Partizip II** (past participle) is used to form the **Perfekt** tense and 
 **ge- + ریشه تغییر یافته + -en**
 
 | مصدر | تغییر ریشه | شکل سوم | انگلیسی | فارسی |
-|------|------------|---------|---------|-------|
+| ------ | ------------ | --------- | --------- | ------- |
 | gehen | -gang- | **ge-gang-en** | gone | رفته |
 | kommen | -komm- | **ge-komm-en** | come | آمده |
 | fahren | -fahr- | **ge-fahr-en** | driven | رانده شده |
@@ -148,7 +150,7 @@ The **Partizip II** (past participle) is used to form the **Perfekt** tense and 
 **پیشوند + ge + ریشه + -t/-en**
 
 | مصدر | شکل سوم | انگلیسی | فارسی |
-|------|---------|---------|-------|
+| ------ | --------- | --------- | ------- |
 | anfangen | **an-ge-fang-en** | started | شروع شده |
 | aufstehen | **auf-ge-stand-en** | gotten up | بلند شده |
 | einkaufen | **ein-ge-kauf-t** | shopped | خرید شده |
@@ -159,7 +161,7 @@ The **Partizip II** (past participle) is used to form the **Perfekt** tense and 
 **بدون پیشوند ge-** (be-, er-, ent-, ver-, zer-, ge-, miss-)
 
 | مصدر | شکل سوم | انگلیسی | فارسی |
-|------|---------|---------|-------|
+| ------ | --------- | --------- | ------- |
 | besuchen | **besuch-t** | visited | بازدید شده |
 | verstehen | **verstand-en** | understood | فهمیده شده |
 | vergessen | **vergess-en** | forgotten | فراموش شده |
@@ -168,7 +170,7 @@ The **Partizip II** (past participle) is used to form the **Perfekt** tense and 
 ## جدول خلاصه
 
 | نوع | قانون | مثال |
-|-----|-------|------|
+| ----- | ------- | ------ |
 | منظم | ge- + ریشه + -t | gemacht |
 | افعال -ieren | ریشه + -t (بدون ge-) | studiert |
 | نامنظم | ge- + ریشه تغییر یافته + -en | gegangen |

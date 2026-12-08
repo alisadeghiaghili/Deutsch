@@ -1,4 +1,5 @@
 # B2 Alltagsphrasen — Bilingual English + Persian
+
 # عبارات روزمره سطح B2 — دوزبانه انگلیسی و فارسی
 
 ---
@@ -6,7 +7,7 @@
 ## 1. Academic Writing | نوشتن آکادمیک
 
 | # | German | English | Persian |
-|---|--------|---------|---------|
+| --- | -------- | --------- | --------- |
 | 1 | Im Rahmen dieser Arbeit werde ich... | Within this work, I will... | در این پژوهش، من... |
 | 2 | Die vorliegende Untersuchung befasst sich mit... | This study deals with... | این تحقیق به... می‌پردازد |
 | 3 | Es gibt unterschiedliche Standpunkte zu... | There are different viewpoints on... | دیدگاه‌های متفاوتی درباره... وجود دارد |
@@ -23,7 +24,7 @@
 ## 2. Job Interview | مصاحبه شغلی
 
 | # | German | English | Persian |
-|---|--------|---------|---------|
+| --- | -------- | --------- | --------- |
 | 1 | Ich bringe Erfahrung in der Bereich... mit | I bring experience in the area of... | تجربه‌ای در زمینه... دارم |
 | 2 | Meine Stärken liegen in... | My strengths lie in... | نقاط قوت من در... است |
 | 3 | Ich bin teamfähig und eigenverantwortlich | I am a team player and work independently | من کار تیمی بلدم و مستقل کار می‌کنم |
@@ -38,7 +39,7 @@
 ## 3. Business Meeting | جلسه کاری
 
 | # | German | English | Persian |
-|---|--------|---------|---------|
+| --- | -------- | --------- | --------- |
 | 1 | Ich möchte den heutigen Tagesordnungspunkt einleiten | I would like to introduce today's agenda item | می‌خواهم دستور جلسه امروز را شروع کنم |
 | 2 | Können wir zum nächsten Punkt kommen? | Can we move on to the next point? | می‌توانیم به نکته بعدی بپردازیم؟ |
 | 3 | Ich möchte hierzu kurz Stellung nehmen | I would like to briefly comment on this | می‌خواهم در این مورد مختصر نظر بدهم |
@@ -53,7 +54,7 @@
 ## 4. Negotiation | مذاکره
 
 | # | German | English | Persian |
-|---|--------|---------|---------|
+| --- | -------- | --------- | --------- |
 | 1 | Können wir uns auf einen Kompromiss einigen? | Can we agree on a compromise? | می‌توانیم به یک سازش برسیم؟ |
 | 2 | Das Angebot klingt interessant, aber... | The offer sounds interesting, but... | پیشنهاد جالب به نظر می‌رسد، اما... |
 | 3 | Ich bin bereit, entgegenzukommen | I am willing to make concessions | حاضرم کوتاه بیایم |
@@ -66,7 +67,7 @@
 ## 5. Presentations | ارائه
 
 | # | German | English | Persian |
-|---|--------|---------|---------|
+| --- | -------- | --------- | --------- |
 | 1 | Guten Tag, meine Damen und Herren. Thema meines Vortrags ist... | Good day, ladies and gentlemen. The topic of my presentation is... | سلام خانم‌ها و آقایان. موضوع ارائه من... است |
 | 2 | Ich möchte zunächst auf... eingehen | I would like to start by discussing... | ابتدا می‌خواهم به... بپردازم |
 | 3 | Lassen Sie mich ein Beispiel nennen | Let me give you an example | اجازه دهید یک مثال بدهم |
@@ -81,7 +82,7 @@
 ## 6. Formal Correspondence | مکاتبات رسمی
 
 | # | German | English | Persian |
-|---|--------|---------|---------|
+| --- | -------- | --------- | --------- |
 | 1 | Sehr geehrte Damen und Herren, | Dear Sir or Madam, | با سلام و احترام، |
 | 2 | Ich möchte mich für... bedanken | I would like to thank you for... | می‌خواهم بابت... از شما تشکر کنم |
 | 3 | Ich bitte um eine schriftliche Bestätigung | I kindly request written confirmation | خواهشمندم تأیید کتبی بفرمایید |

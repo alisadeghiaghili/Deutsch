@@ -13,7 +13,7 @@
 ### Tense Table | جدول زمان‌ها
 
 | Tense | Structure | Example | Translation |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | **Präsens** | werden + Partizip II | Das Haus **wird gebaut**. | The house is being built. |
 | **Präteritum** | wurden + Partizip II | Das Haus **wurde gebaut**. | The house was built. |
 | **Perfekt** | ist worden + Partizip II | Das Haus **ist gebaut worden**. | The house has been built. |
@@ -43,7 +43,7 @@ Futur II:      Das Buch wird gelesen worden sein. (The book will have been read.
 ### Structure | ساختار
 
 | Modal | Tense | Structure | Example |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | **müssen** | Präsens | modal + Partizip II + werden | Das muss **gemacht werden**. |
 | **müssen** | Präteritum | modal + Partizip II + werden | Das musste **gemacht werden**. |
 | **können** | Präsens | modal + Partizip II + werden | Das kann **gemacht werden**. |
@@ -74,7 +74,7 @@ Das Projekt soll bis Montag fertig sein. (The project is to be finished by Monda
 ### Transformation Table | جدول تبدیل
 
 | Aktiv | Passiv (Nominativ) | Agent (von + Dativ) |
-|---|---|---|
+| --- | --- | --- |
 | Der Arzt **untersucht** den Patienten. | Der Patient **wird untersucht**. | **vom Arzt** |
 | Die Lehrerin **korrigiert** die Klausur. | Die Klausur **wird korrigiert**. | **von der Lehrerin** |
 | Man **öffnet** die Tür. | Die Tür **wird geöffnet**. | **(von niemandem)** |
@@ -101,7 +101,7 @@ Von wem wird das gemacht? → Das wird vom Chef gemacht.
 ### Es + werden + Partizip II
 
 | Example | Translation |
-|---|---|
+| --- | --- |
 | **Es wird** hier viel **geredet**. | There is a lot of talking here. |
 | **Es wird** getanzt und gesungen. | People are dancing and singing. |
 | **Es wird** um Hilfe **gerufen**. | Someone is calling for help. |
@@ -110,7 +110,7 @@ Von wem wird das gemacht? → Das wird vom Chef gemacht.
 ### Without "es" (Formal)
 
 | Example | Translation |
-|---|---|
+| --- | --- |
 | **Wird** hier gearbeitet? | Is work being done here? |
 | **Wurde** gestern gefeiert? | Was there celebrating yesterday? |
 | Hier **wird** nicht **geredet**! | No talking here! |
@@ -127,7 +127,7 @@ Von wem wird das gemacht? → Das wird vom Chef gemacht.
 ### Werden-Passiv vs. Sein-Passiv
 
 | Werden-Passiv (Process) | Sein-Passiv (State) |
-|---|---|
+| --- | --- |
 | Die Tür **wird** geöffnet. | Die Tür **ist** geöffnet. |
 | (The door is being opened.) | (The door is open.) |
 | Das Fenster **wurde** zerbrochen. | Das Fenster **ist** zerbrochen. |
@@ -159,7 +159,7 @@ Die Fehler wurden korrigiert. (The errors were corrected.)
 ## 7. Complete Examples | مثال‌های کامل
 
 | German | English | Persian |
-|---|---|---|
+| --- | --- | --- |
 | Das Buch **wird** von vielen Menschen **gelesen**. | The book is read by many people. | کتاب توسط بسیاری از مردم خوانده می‌شود. |
 | Die Stadt **wurde** im Krieg **zerstört**. | The city was destroyed in the war. | شهر در جنگ ویران شد. |
 | Das Essen **muss** bis 12 Uhr **fertig sein**. | The food must be ready by 12. | غذا باید تا ساعت 12 آماده باشد. |

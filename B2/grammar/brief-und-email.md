@@ -13,7 +13,7 @@
 ### Structure | ساختار
 
 | Part | Content | Example |
-|---|---|---|
+| --- | --- | --- |
 | **Absender** (Sender) | Your name and address | Ali Sadeghi, Musterstraße 1, 12345 Berlin |
 | **Empfänger** (Recipient) | Company/Person name and address | Firma Müller GmbH, Hauptstraße 10, 10115 Berlin |
 | **Ort und Datum** (Place and Date) | City and date | Berlin, den 15. März 2024 |
@@ -71,7 +71,7 @@ Anlage: Lebenslauf, Zeugnisse
 ### Structure | ساختار
 
 | Part | Content | Example |
-|---|---|---|
+| --- | --- | --- |
 | **Ort und Datum** | Place and date | Berlin, den 15. März 2024 |
 | **Anrede** | Informal greeting | Liebe Anna, / Hallo Thomas! |
 | **Textkörper** | Main content | See below |
@@ -109,7 +109,7 @@ Dein Ali
 ### Email Structure | ساختار ایمیل
 
 | Part | Content | Example |
-|---|---|---|
+| --- | --- | --- |
 | **Betreff** (Subject) | Clear, specific | Bewerbung als Softwareentwickler – Ali Sadeghi |
 | **Anrede** | Formal or informal | Sehr geehrte Damen und Herren, / Hallo Herr Müller, |
 | **Textkörper** | Concise, structured | See below |
@@ -146,7 +146,7 @@ E-Mail: ali.sadeghi@email.de
 ### Common Business Letters | نامه‌های تجاری رایج
 
 | Type | German | Purpose |
-|---|---|---|
+| --- | --- | --- |
 | **Bewerbung** | Application | Job application |
 | **Anfrage** | Inquiry | Requesting information |
 | **Bestellung** | Order | Placing an order |
@@ -158,7 +158,7 @@ E-Mail: ali.sadeghi@email.de
 ### Business Phrases | عبارات تجاری
 
 | German | English | Persian |
-|---|---|---|
+| --- | --- | --- |
 | Hiermit... | Herewith... | بدین وسیله... |
 | Ich bitte um... | I request... | درخواست... |
 | Ich bestätige... | I confirm... | تأیید می‌کنم... |
@@ -179,7 +179,7 @@ E-Mail: ali.sadeghi@email.de
 ### Structure | ساختار
 
 | Part | Content |
-|---|---|
+| --- | --- |
 | **Opening** | Why you're writing |
 | **Qualifications** | Your skills and experience |
 | **Motivation** | Why this company/position |
@@ -216,7 +216,7 @@ Ali Sadeghi
 ## 6. Comparison Table | جدول مقایسه
 
 | Feature | Formal Letter | Informal Letter | Email |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | **Greeting** | Sehr geehrte Damen und Herren | Liebe Anna, / Hallo! | Sehr geehrte... / Hallo..., |
 | **Closing** | Mit freundlichen Grüßen | Liebe Grüße / Tschüss | Mit freundlichen Grüßen |
 | **Language** | Very formal | Casual, friendly | Formal or semi-formal |
@@ -228,7 +228,7 @@ Ali Sadeghi
 ## 7. Useful Phrases Summary | خلاصه عبارات مفید
 
 | Situation | German | English |
-|---|---|---|
+| --- | --- | --- |
 | **Opening** | Hiermit bewerbe ich mich um... | Herewith I apply for... |
 | **Asking** | Können Sie mir bitte...? | Can you please...? |
 | **Thanking** | Vielen Dank für Ihre Nachricht. | Many thanks for your message. |

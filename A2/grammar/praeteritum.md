@@ -19,7 +19,7 @@ Präteritum زمان گذشته ساده در آلمانی است. این زما
 **ساختار:** بن فعل + **-te** + پایان شخصی
 
 | Person | Endings | English | فارسی |
-|--------|---------|---------|-------|
+| -------- | --------- | --------- | ------- |
 | ich | -te | I | من |
 | du | -test | you (singular) | تو |
 | er/sie/es | -te | he/she/it | او |
@@ -30,7 +30,7 @@ Präteritum زمان گذشته ساده در آلمانی است. این زما
 ### Example: machen (to do/make) / انجام دادن
 
 | Person | Conjugation | English | فارسی |
-|--------|-------------|---------|-------|
+| -------- | ------------- | --------- | ------- |
 | ich | mach**te** | I did/made | من انجام دادم |
 | du | mach**test** | you did/made | تو انجام دادی |
 | er/sie/es | mach**te** | he/she/it did/made | او انجام داد |
@@ -41,7 +41,7 @@ Präteritum زمان گذشته ساده در آلمانی است. این زما
 ### More regular verb examples:
 
 | Verb | Meaning | فارسی | Präteritum (ich) | Example |
-|------|---------|-------|-------------------|---------|
+| ------ | --------- | ------- | ------------------- | --------- |
 | spielen | to play | بازی کردن | spielte | Ich spielte Fußball. / من فوتبال بازی کردم. |
 | lernen | to learn | یاد گرفتن | lernte | Ich lernte Deutsch. / من آلمانی یاد گرفتم. |
 | wohnen | to live | زندگی کردن | wohnte | Ich wohnte in Berlin. / من در برلین زندگی می‌کردم. |
@@ -68,7 +68,7 @@ Präteritum زمان گذشته ساده در آلمانی است. این زما
 ### sein (to be) / بودن
 
 | Person | Präteritum | English | فارسی |
-|--------|------------|---------|-------|
+| -------- | ------------ | --------- | ------- |
 | ich | **war** | I was | من بودم |
 | du | **warst** | you were | تو بودی |
 | er/sie/es | **war** | he/she/it was | او بود |
@@ -77,6 +77,7 @@ Präteritum زمان گذشته ساده در آلمانی است. این زما
 | sie/Sie | **waren** | they were | آنها بودند |
 
 **Examples / مثال‌ها:**
+
 - Ich **war** gestern im Kino. / من دیروز در سینما بودم.
 - Wir **waren** sehr müde. / ما خیلی خسته بودیم.
 - **Warst** du zu Hause? / آیا تو در خانه بودی؟
@@ -86,7 +87,7 @@ Präteritum زمان گذشته ساده در آلمانی است. این زما
 ### haben (to have) / داشتن
 
 | Person | Präteritum | English | فارسی |
-|--------|------------|---------|-------|
+| -------- | ------------ | --------- | ------- |
 | ich | **hatte** | I had | من داشتم |
 | du | **hattest** | you had | تو داشتی |
 | er/sie/es | **hatte** | he/she/it had | او داشت |
@@ -95,6 +96,7 @@ Präteritum زمان گذشته ساده در آلمانی است. این زما
 | sie/Sie | **hatten** | they had | آنها داشتند |
 
 **Examples / مثال‌ها:**
+
 - Ich **hatte** viel Glück. / من خیلی خوش‌شانس بودم.
 - Er **hatte** keine Zeit. / او وقت نداشت.
 - **Hattet** ihr Hunger? / آیا شما گرسنه بودید؟
@@ -104,7 +106,7 @@ Präteritum زمان گذشته ساده در آلمانی است. این زما
 ### werden (to become) / شدن
 
 | Person | Präteritum | English | فارسی |
-|--------|------------|---------|-------|
+| -------- | ------------ | --------- | ------- |
 | ich | **wurde** | I became | من شدم |
 | du | **wurdest** | you became | تو شدی |
 | er/sie/es | **wurde** | he/she/it became | او شد |
@@ -113,6 +115,7 @@ Präteritum زمان گذشته ساده در آلمانی است. این زما
 | sie/Sie | **wurden** | they became | آنها شدند |
 
 **Examples / مثال‌ها:**
+
 - Es **wurde** kalt. / هوا سرد شد.
 - Ich **wurde** Arzt. / من پزشک شدم.
 - Sie **wurden** Freunde. / آنها دوست شدند.
@@ -124,7 +127,7 @@ Präteritum زمان گذشته ساده در آلمانی است. این زما
 ### fahren (to drive/go) / راندن/رفتن
 
 | Person | Präteritum | English | فارسی |
-|--------|------------|---------|-------|
+| -------- | ------------ | --------- | ------- |
 | ich | **fuhr** | I drove | من راندم |
 | du | **fuhrst** | you drove | تو راندی |
 | er/sie/es | **fuhr** | he/she/it drove | او راند |
@@ -139,7 +142,7 @@ Präteritum زمان گذشته ساده در آلمانی است. این زما
 ### geben (to give) / دادن
 
 | Person | Präteritum | English | فارسی |
-|--------|------------|---------|-------|
+| -------- | ------------ | --------- | ------- |
 | ich | **gab** | I gave | من دادم |
 | du | **gabst** | you gave | تو دادی |
 | er/sie/es | **gab** | he/she/it gave | او داد |
@@ -154,7 +157,7 @@ Präteritum زمان گذشته ساده در آلمانی است. این زما
 ### sehen (to see) / دیدن
 
 | Person | Präteritum | English | فارسی |
-|--------|------------|---------|-------|
+| -------- | ------------ | --------- | ------- |
 | ich | **sah** | I saw | من دیدم |
 | du | **sahst** | you saw | تو دیدی |
 | er/sie/es | **sah** | he/she/it saw | او دید |
@@ -169,7 +172,7 @@ Präteritum زمان گذشته ساده در آلمانی است. این زما
 ### lesen (to read) / خواندن
 
 | Person | Präteritum | English | فارسی |
-|--------|------------|---------|-------|
+| -------- | ------------ | --------- | ------- |
 | ich | **las** | I read | من خواندم |
 | du | **lasst** | you read | تو خواندی |
 | er/sie/es | **las** | he/she/it read | او خواند |
@@ -184,7 +187,7 @@ Präteritum زمان گذشته ساده در آلمانی است. این زما
 ### sprechen (to speak) / صحبت کردن
 
 | Person | Präteritum | English | فارسی |
-|--------|------------|---------|-------|
+| -------- | ------------ | --------- | ------- |
 | ich | **sprach** | I spoke | من صحبت کردم |
 | du | **sprachst** | you spoke | تو صحبت کردی |
 | er/sie/es | **sprach** | he/she/it spoke | او صحبت کرد |
@@ -199,7 +202,7 @@ Präteritum زمان گذشته ساده در آلمانی است. این زما
 ### nehmen (to take) / گرفتن
 
 | Person | Präteritum | English | فارسی |
-|--------|------------|---------|-------|
+| -------- | ------------ | --------- | ------- |
 | ich | **nahm** | I took | من گرفتم |
 | du | **nahmst** | you took | تو گرفتی |
 | er/sie/es | **nahm** | he/she/it took | او گرفت |
@@ -214,7 +217,7 @@ Präteritum زمان گذشته ساده در آلمانی است. این زما
 ### finden (to find) / پیدا کردن
 
 | Person | Präteritum | English | فارسی |
-|--------|------------|---------|-------|
+| -------- | ------------ | --------- | ------- |
 | ich | **fand** | I found | من پیدا کردم |
 | du | **fandest** | you found | تو پیدا کردی |
 | er/sie/es | **fand** | he/she/it found | او پیدا کرد |
@@ -229,7 +232,7 @@ Präteritum زمان گذشته ساده در آلمانی است. این زما
 ### schreiben (to write) / نوشتن
 
 | Person | Präteritum | English | فارسی |
-|--------|------------|---------|-------|
+| -------- | ------------ | --------- | ------- |
 | ich | **schrieb** | I wrote | من نوشتم |
 | du | **schriebst** | you wrote | تو نوشتی |
 | er/sie/es | **schrieb** | he/she/it wrote | او نوشت |
@@ -244,7 +247,7 @@ Präteritum زمان گذشته ساده در آلمانی است. این زما
 ### laufen (to run) / دویدن
 
 | Person | Präteritum | English | فارسی |
-|--------|------------|---------|-------|
+| -------- | ------------ | --------- | ------- |
 | ich | **lief** | I ran | من دویدم |
 | du | **liefst** | you ran | تو دویدی |
 | er/sie/es | **lief** | he/she/it ran | او دوید |
@@ -259,7 +262,7 @@ Präteritum زمان گذشته ساده در آلمانی است. این زما
 ### fallen (to fall) / افتادن
 
 | Person | Präteritum | English | فارسی |
-|--------|------------|---------|-------|
+| -------- | ------------ | --------- | ------- |
 | ich | **fiel** | I fell | من افتادم |
 | du | **fielst** | you fell | تو افتادی |
 | er/sie/es | **fiel** | he/she/it fell | او افتاد |
@@ -274,7 +277,7 @@ Präteritum زمان گذشته ساده در آلمانی است. این زما
 ### trinken (to drink) / نوشیدن
 
 | Person | Präteritum | English | فارسی |
-|--------|------------|---------|-------|
+| -------- | ------------ | --------- | ------- |
 | ich | **trank** | I drank | من نوشیدم |
 | du | **trankst** | you drank | تو نوشیدی |
 | er/sie/es | **trank** | he/she/it drank | او نوشید |
@@ -289,7 +292,7 @@ Präteritum زمان گذشته ساده در آلمانی است. این زما
 ### essen (to eat) / خوردن
 
 | Person | Präteritum | English | فارسی |
-|--------|------------|---------|-------|
+| -------- | ------------ | --------- | ------- |
 | ich | **aß** | I ate | من خوردم |
 | du | **aßt** | you ate | تو خوردی |
 | er/sie/es | **aß** | he/she/it ate | او خورد |
@@ -304,7 +307,7 @@ Präteritum زمان گذشته ساده در آلمانی است. این زما
 ### schlafen (to sleep) / خوابیدن
 
 | Person | Präteritum | English | فارسی |
-|--------|------------|---------|-------|
+| -------- | ------------ | --------- | ------- |
 | ich | **schlief** | I slept | من خوابیدم |
 | du | **schliefst** | you slept | تو خوابیدی |
 | er/sie/es | **schlief** | he/she/it slept | او خوابید |
@@ -319,7 +322,7 @@ Präteritum زمان گذشته ساده در آلمانی است. این زما
 ### beginnen (to begin) / شروع کردن
 
 | Person | Präteritum | English | فارسی |
-|--------|------------|---------|-------|
+| -------- | ------------ | --------- | ------- |
 | ich | **begann** | I began | من شروع کردم |
 | du | **begannst** | you began | تو شروع کردی |
 | er/sie/es | **begann** | he/she/it began | او شروع کرد |
@@ -334,17 +337,21 @@ Präteritum زمان گذشته ساده در آلمانی است. این زما
 ## 5. Usage — When to Use Präteritum / کاربرد — کی از Präteritum استفاده کنیم
 
 ### In written language / در زبان نوشتاری
+
 - News articles: **Es gab** einen Unfall. / یک تصادف رخ داد.
 - Novels: Sie **ging** nach Hause. / او به خانه رفت.
 
 ### In fairy tales / در قصه‌های پریان
+
 - **Es war** einmal... / روزی روزگاری...
 - Der Prinz **fand** eine Prinzessin. / شاهزاده یک شاهزاده خانم پیدا کرد.
 
 ### In formal reports / در گزارش‌های رسمی
+
 - Das Unternehmen **erreichte** seine Ziele. / شرکت به اهدافش رسید.
 
 ### With auxiliary/modal verbs (also in speech) / با فعل‌های کمکی/.modal (حتی در صحبت)
+
 - Ich **hatte** keine Zeit. / من وقت نداشتم.
 - Er **wollte** gehen. / او می‌خواست برود.
 
@@ -353,7 +360,7 @@ Präteritum زمان گذشته ساده در آلمانی است. این زما
 ## 6. Summary Table: Präteritum Overview / جدول خلاصه
 
 | Type | Stem Change | Example (ich) | Meaning | فارسی |
-|------|-------------|---------------|---------|-------|
+| ------ | ------------- | --------------- | --------- | ------- |
 | Regular | stem + -te | machte | did | انجام دادم |
 | Irregular | vowel change + -en | fuhr | drove | راندم |
 | sein | war | war | was | بودم |
@@ -365,7 +372,7 @@ Präteritum زمان گذشته ساده در آلمانی است. این زما
 ## Quick Reference: Stem Changes / مرجع سریع: تغییرات بن
 
 | Infinitive | Meaning | فارسی | Stem Change | Präteritum (ich) |
-|------------|---------|-------|-------------|-------------------|
+| ------------ | --------- | ------- | ------------- | ------------------- |
 | fahren | to drive | راندن | a → u | fuhr |
 | geben | to give | دادن | e → a | gab |
 | sehen | to see | دیدن | e → a | sah |

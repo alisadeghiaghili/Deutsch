@@ -5,7 +5,7 @@ Builds on A1. Goal: Präteritum control, Nebensätze, everyday fluency.
 ## Coursebooks
 
 | Book | Publisher | Use at A2 |
-|------|-----------|-----------|
+| ------ | ----------- | ----------- |
 | **Netzwerk neu A2** (Kursbuch + Arbeitsbuch) | Hueber | Continue the same series for continuity |
 | **Menschen A2** | Hueber | Alternative A2 spine |
 | **Grammatik aktiv A1–B1** — A2 chapters | Hueber | Nebensätze, Relativsätze, adjective declension |
@@ -13,7 +13,7 @@ Builds on A1. Goal: Präteritum control, Nebensätze, everyday fluency.
 ## Deutsche Welle
 
 | Resource | Level fit | URL | Why |
-|----------|-----------|-----|-----|
+| ---------- | ----------- | ----- | ----- |
 | **Nicos Weg** (A2 track) | A2 | https://learngerman.dw.com/en/nicos-weg/c-36519789 | Same series; move to A2 chapters after A1 |
 | **Deine Band** | A2 | https://learngerman.dw.com/en/deine-band/s-60652486 | Pop songs with subtitles and exercises |
 | **Kurz und leicht** (news) | A2 | https://learngerman.dw.com/de/kurz-und-leicht/s-69137519 | Daily short news at beginner pace |
@@ -22,7 +22,7 @@ Builds on A1. Goal: Präteritum control, Nebensätze, everyday fluency.
 ## YouTube
 
 | Series | Host | URL | A2 use |
-|--------|------|-----|--------|
+| -------- | ------ | ----- | -------- |
 | **Easy German street interviews** (Advanced Beginners filter) | Easy German | https://www.easygerman.org/ | Real speed with dual subtitles |
 | **Super Easy German** | Easy German | https://www.youtube.com/@EasyGerman | Still useful when a topic feels hard |
 | **DW Learn German** | Deutsche Welle | https://www.youtube.com/@dwlearngerman | Parallel to Deine Band / Nicos Weg A2 |
@@ -31,7 +31,7 @@ Builds on A1. Goal: Präteritum control, Nebensätze, everyday fluency.
 ## Podcasts / audio
 
 | Show | URL | A2 use |
-|------|-----|--------|
+| ------ | ----- | -------- |
 | **Coffee Break German** Season 2 | https://coffeebreakacademy.com/courses/coffee-break-german | Past tenses, travel, health |
 | **Easy German Podcast** | https://www.easygerman.org/ (Podcast section) | Start after ~800 words; read episode pages |
 | **Slow German** | https://slowgerman.com/ | Full-speed monologues + transcripts |
@@ -39,7 +39,7 @@ Builds on A1. Goal: Präteritum control, Nebensätze, everyday fluency.
 ## In-repo practice
 
 | File | Use |
-|------|-----|
+| ------ | ----- |
 | [`vocabulary/words.md`](vocabulary/words.md) | A2 themes (work, health, media…) |
 | [`vocabulary/verbs.md`](vocabulary/verbs.md) | Prefix verbs and preposition frames |
 | [`grammar/praeteritum.md`](grammar/praeteritum.md) | Written past |

@@ -13,7 +13,7 @@
 ### Present Counterfactual | خلاف واقع در زمان حال
 
 | Structure | Example |
-|---|---|
+| --- | --- |
 | **Wenn + Konj. II, … Konj. II** | Wenn ich reich **wäre**, **würde** ich ein Haus **kaufen**. |
 | | اگر من پولدار بودم، یک خانه می‌خریدم. |
 | **Falls + Konj. II, …** | Falls er mehr Zeit **hätte**, **würde** er reisen. |
@@ -22,14 +22,14 @@
 ### Past Counterfactual | خلاف واقع در گذشته
 
 | Structure | Example |
-|---|---|
+| --- | --- |
 | **Wenn + Konj. II (Perfekt), …** | Wenn ich das **gewusst hätte**, **würde** ich anders **gehandelt** haben. |
 | | اگر این را می‌دانستم، متفاوت عمل می‌کردم. |
 
 ### With Modal Verbs | با فعل‌های مدال
 
 | Modal | Example |
-|---|---|
+| --- | --- |
 | **können** | Ich **könnte** dir helfen, aber ich habe keine Zeit. |
 | **dürfen** | **Dürfte** ich bitte fragen? |
 | **müssen** | Du **müsstest** das schon wissen. |
@@ -65,7 +65,7 @@ Wenn ich mutiger wäre, hätte ich das Angebot angenommen.
 ### Summary Table | جدول خلاصه
 
 | Type | Condition Clause | Main Clause | Example |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Present unreal | Wenn + Konj. II | würde + Infinitiv | Wenn ich reich **wäre**, **würde** ich reisen. |
 | Past unreal | Wenn + Konj. II Perfekt | hätte + Partizip II | Wenn ich gelernt **hätte**, **hätte** ich bestanden. |
 | Mixed 1 | Wenn + Konj. II Perfekt | würde + Inf. Perfekt | Wenn ich gelernt **hätte**, **würde** ich jetzt arbeiten. |
@@ -82,7 +82,7 @@ Wenn ich mutiger wäre, hätte ich das Angebot angenommen.
 ### Strong Forms (Traditional) | اشکال قوی (سنتی)
 
 | Infinitiv | Konj. II (Strong) | would + Infinitiv (Alternative) |
-|---|---|---|
+| --- | --- | --- |
 | sein | **wäre** | würde sein |
 | haben | **hätte** | würde haben |
 | können | **könnte** | würde können |
@@ -95,7 +95,7 @@ Wenn ich mutiger wäre, hätte ich das Angebot angenommen.
 ### When to Use Which | کی از کدام استفاده کنیم
 
 | Situation | Recommended Form |
-|---|---|
+| --- | --- |
 | Academic paper | **würde + Infinitiv** (neutral, clear) |
 | Literary text | **Strong Konj. II** (elegant, traditional) |
 | Business letter | **würde + Infinitiv** (modern standard) |
@@ -122,7 +122,7 @@ Würde-Form: Wenn ich dich wäre, würde ich nicht so handeln.
 ### Wann würde + Infinitiv ist besser | چه زمانی würde + Infinitiv بهتر است
 
 | Case | Strong Form | would + Infinitiv | Why? |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | **Rare verbs** (erschrecken, backen, etc.) | – | würde erschrecken | No common Konj. II form exists |
 | **Ambiguous forms** | – | würde + Inf. | When Konj. II sounds like Indikativ |
 | **Long sentences** | – | würde + Inf. | Easier to process for readers |
@@ -162,7 +162,7 @@ Je reicher er wäre, desto mehr würde er geben.
 ## 6. Complete Example Table | جدول مثال کامل
 
 | Konj. II Form | Example | Translation |
-|---|---|---|
+| --- | --- | --- |
 | **wäre** | Ich wäre gern pilot. | I'd like to be a pilot. |
 | **hätte** | Hätte ich mehr Zeit! | If only I had more time! |
 | **könnte** | Ich könnte ein bier trinken. | I could drink a beer. |

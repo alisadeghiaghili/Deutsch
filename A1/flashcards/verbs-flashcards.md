@@ -1,5 +1,7 @@
 # Flashcards - Verbs
 
+<!-- markdownlint-disable MD010 -->
+
 - [Markdown Format](#markdown-flashcards)
 - [Anki Import Format](#anki-import-format)
 
@@ -10,6 +12,7 @@
 ### Regular Verbs
 
 #### Front (Test Yourself)
+
 **gehen** = to ______ | Prät: ______ | Perf: ______
 **kommen** = to ______ | Prät: ______ | Perf: ______
 **fahren** = to ______ | Prät: ______ | Perf: ______
@@ -20,6 +23,7 @@
 **spielen** = to ______ | Prät: ______ | Perf: ______
 
 #### Back (Answer)
+
 - **gehen** = رفتن (to go) | Prät: ging | Perf: ist gegangen | Auxiliary: sein | Cases: [Nom]
 - **kommen** = آمدن (to come) | Prät: kam | Perf: ist gekommen | Auxiliary: sein | Cases: [Nom]
 - **fahren** = راندن/رفتن (to drive/go) | Prät: fuhr | Perf: ist gefahren | Auxiliary: sein/haben | Cases: [Akk]
@@ -34,6 +38,7 @@
 ### Modal Verbs
 
 #### Front
+
 **können** = to ______ (can)
 **müssen** = to ______ (must)
 **wollen** = to ______ (want)
@@ -42,6 +47,7 @@
 **mögen** = to ______ (like)
 
 #### Back
+
 - **können** = می‌توانستن (can) | Prät: konnte | Perf: hat gekonnt
 - **müssen** = باید (must) | Prät: musste | Perf: hat gemusst
 - **wollen** = خواستن (want) | Prät: wollte | Perf: hat gewollt
@@ -54,6 +60,7 @@
 ### Separable Verbs
 
 #### Front
+
 **anfangen** = to ______ (begin)
 **aufstehen** = to ______ (get up)
 **einkaufen** = to ______ (shop)
@@ -62,6 +69,7 @@
 **aufhören** = to ______ (stop)
 
 #### Back
+
 - **anfangen** = شروع کردن (to begin) | Split: an + fangen | Prät: fing an | Perf: hat angefangen
 - **aufstehen** = بلند شدن (to get up) | Split: auf + stehen | Prät: stand auf | Perf: ist aufgestanden
 - **einkaufen** = خرید کردن (to shop) | Split: ein + kaufen | Prät: kaufte ein | Perf: hat eingekauft
@@ -83,7 +91,7 @@ trinken	to drink	نوشیدن	trank	hat getrunken	haben	Irregular	[Akk]	Ich trin
 schlafen	to sleep	خوابیدن	schlief	hat geschlafen	haben	Irregular		Ich schlafe 8 Stunden.
 arbeiten	to work	کار کردن	arbeitete	hat gearbeitet	haben	Regular		Ich arbeite im Büro.
 lernen	to learn	یاد گرفتن	lernte	hat gelernt	haben	Regular		Ich lerne Deutsch.
-sagen	to say	گفتن	sagte	hat gesagt	haben	Regular		Ich sage „Hallo".
+sagen	to say	گفتن	sagte	hat gesagt	haben	Regular		Ich sage „Hallo“.
 hören	to hear/hear	شنیدن	hörte	hat gehört	haben	Regular	[Akk]	Ich höre Musik.
 antworten	to answer	پاسخ دادن	antwortete	hat geantwortet	haben	Regular	[Dat]	Ich antworte auf die Frage.
 kaufen	to buy	خریدن	kaufte	hat gekauft	haben	Regular	[Akk]	Ich kaufe ein Buch.
@@ -157,12 +165,14 @@ kennenlernen	to get to know	شناختن	lernte kennen	hat kennengelernt	haben	R
 ### افعال منظم
 
 #### جلو (خودتان را آزمایش کنید)
+
 **gehen** = رفتن | Prät: ______ | Perf: ______
 **kommen** = آمدن | Prät: ______ | Perf: ______
 **fahren** = راندن | Prät: ______ | Perf: ______
 **essen** = خوردن | Prät: ______ | Perf: ______
 
 #### پشت (پاسخ)
+
 - **gehen** = رفتن (to go) | Prät: ging | Perf: ist gegangen | Auxiliary: sein
 - **kommen** = آمدن (to come) | Prät: kam | Perf: ist gekommen | Auxiliary: sein
 - **fahren** = راندن/رفتن (to drive/go) | Prät: fuhr | Perf: ist gefahren | Auxiliary: sein/haben

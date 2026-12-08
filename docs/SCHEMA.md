@@ -24,7 +24,7 @@ npm run gates
 ## Verb table (all levels)
 
 | German | English | Persian | Präteritum | Perfekt | Auxiliary | Class | Frame | Example |
-|--------|---------|---------|------------|---------|-----------|-------|-------|---------|
+| -------- | --------- | --------- | ------------ | --------- | ----------- | ------- | ------- | --------- |
 
 - **Class:** `reg.` \| `irr.` \| `reg. (sep)` \| `irr. (sep)` \| `refl.`
   Must match the Präteritum/Partizip shown. Separable prefix verbs keep `(sep)`.
@@ -35,10 +35,10 @@ npm run gates
 ### Legacy headers (pre-v0.4/v0.5, still parsed by the exporter)
 
 | Level | Old header family |
-|-------|-------------------|
-| A1/A2 (pre-v0.5) | German \| English \| Persian \| Präteritum \| Perfekt \| Auxiliary \| **Regular** \| **Cases** \| Example |
-| B1 (old) | German \| English \| Persian \| Present (ich) \| Past (ich) \| Perfect \| Separable |
-| B2 (old) | German \| English \| Persian \| Type \| Präteritum \| Perfekt (haben) \| Partizip II \| Example |
+| ------- | ------------------- |
+| A1/A2 (pre-v0.5) | German \ | English \ | Persian \ | Präteritum \ | Perfekt \ | Auxiliary \ | **Regular** \ | **Cases** \ | Example |
+| B1 (old) | German \ | English \ | Persian \ | Present (ich) \ | Past (ich) \ | Perfect \ | Separable |
+| B2 (old) | German \ | English \ | Persian \ | Type \ | Präteritum \ | Perfekt (haben) \ | Partizip II \ | Example |
 
 As of v0.5.0, A1/A2 use unified `Class` / `Frame` tokens (`reg.`, `irr.`, `(sep)`).
 B1/B2 verb files were migrated to the unified header in v0.4.0.
@@ -47,7 +47,7 @@ The exporter still accepts older `Regular`/`Irregular` values if reintroduced.
 ## Vocabulary table (all levels)
 
 | German | English | Persian | Gender | Article | Plural | Cases |
-|--------|---------|---------|--------|---------|--------|-------|
+| -------- | --------- | --------- | -------- | --------- | -------- | ------- |
 
 - **Gender:** `Maskulin` \| `Feminin` \| `Neutral` \| `Plural`
 - **Article:** `der` \| `die` \| `das` \| `—`
@@ -59,7 +59,7 @@ Exported TSV also includes an `Example` column (`—` when the Markdown table ha
 ## Flashcard files
 
 | File | Generated from |
-|------|----------------|
+| ------ | ---------------- |
 | `vocabulary-anki.tsv` | `vocabulary/words.md` |
 | `verbs-anki.tsv` | `vocabulary/verbs.md` |
 
@@ -67,4 +67,4 @@ Grammar/phrases TSV remain hand-maintained Q/A decks (2 columns: Question, Answe
 
 ## Stretch / advanced vocabulary
 
-B2 academic philosophy-science items that sit above general B2 are marked with the existing legend emoji `🔴` (new/hard). Future work should add an explicit `stretch` section rather than silently mixing C1 terms into core lists.
+B2 academic philosophy-science items that sit above general B2 are grouped under the **Stretch (C1-leaning abstracts)** banner in `B2/vocabulary/words.md`; the `🔵/🔴/🟢/🟡` emojis keep their README gender meaning (Maskulin/Feminin/Neutral/Plural-only). Moving the stretch block into its own file remains open work (ROADMAP C3).

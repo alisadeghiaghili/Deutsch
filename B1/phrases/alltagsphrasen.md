@@ -1,13 +1,15 @@
 # B1 Alltagsphrasen / B1 Everyday Phrases
+
 ## Bilingual (English + Persian) / دوزبانه (انگلیسی + فارسی)
 
 ---
 
 ## 1. Formal Writing / Schriftlich Formell
+
 ### نوشتن رسمی
 
 | German | English | Persian |
-|--------|---------|---------|
+| -------- | --------- | --------- |
 | Sehr geehrte Damen und Herren, | Dear Sir or Madam, | با سلام خدمت خانم‌ها و آقایان محترم، |
 | mit freundlichen Grüßen, | Sincerely, | با احترام، |
 | hiermit möchte ich... | I would like to... | با این نامه می‌خواهم... |
@@ -27,10 +29,11 @@
 ---
 
 ## 2. Job Interview / Vorstellungsgespräch
+
 ### مصاحبه کاری
 
 | German | English | Persian |
-|--------|---------|---------|
+| -------- | --------- | --------- |
 | Kann ich mich kurz vorstellen? | May I briefly introduce myself? | می‌توانم خودم را معرفی کنم؟ |
 | Ich habe mich auf die Stelle beworben, weil... | I applied for this position because... | برای این موقعیت درخواست دادم زیرا... |
 | Meine Stärken sind... | My strengths are... | نقاط قوت من... هستند |
@@ -50,10 +53,11 @@
 ---
 
 ## 3. Doctor Visit / Arztbesuch
+
 ### ویزیت پزشک
 
 | German | English | Persian |
-|--------|---------|---------|
+| -------- | --------- | --------- |
 | Ich möchte einen Termin vereinbaren. | I would like to make an appointment. | می‌خواهم وقت ویزیت بگیرم. |
 | Was fehlt Ihnen? | What's the matter? | چه مشکلی دارید؟ |
 | Mir tut [Körperteil] weh. | My [body part] hurts. | [عضو بدن]‌ام درد می‌کند. |
@@ -73,10 +77,11 @@
 ---
 
 ## 4. University / Universität
+
 ### دانشگاه
 
 | German | English | Persian |
-|--------|---------|---------|
+| -------- | --------- | --------- |
 | Wo ist die Vorlesung? | Where is the lecture? | کلاس سخنرانی کجاست? |
 | Wann ist die nächste Übung? | When is the next tutorial? | جلسه تمرین بعدی کی است? |
 | Ich habe eine Frage zur Hausarbeit. | I have a question about the homework. | درباره تکلیف سؤال دارم. |
@@ -96,10 +101,11 @@
 ---
 
 ## 5. Business / Geschäft
+
 ### کسب‌وکار
 
 | German | English | Persian |
-|--------|---------|---------|
+| -------- | --------- | --------- |
 | Ich möchte einen Termin mit... vereinbaren. | I would like to schedule an appointment with... | می‌خواهم با... قرار ملاقات بگذارم. |
 | Können Sie mir ein Angebot machen? | Can you give me a quote? | می‌توانید پیشنهاد قیمت بدهید? |
 | Was ist der Preis dafür? | What is the price for that? | قیمت آن چقدر است? |
@@ -119,10 +125,11 @@
 ---
 
 ## 6. Opinions / Meinungen
+
 ### نظرات
 
 | German | English | Persian |
-|--------|---------|---------|
+| -------- | --------- | --------- |
 | Meiner Meinung nach... | In my opinion... | به نظر من... |
 | Ich finde, dass... | I think that... | فکر می‌کنم که... |
 | Ich bin der Meinung, dass... | I am of the opinion that... | نظر من این است که... |
@@ -142,10 +149,11 @@
 ---
 
 ## 7. Arguing / Streiten
+
 ### بحث کردن
 
 | German | English | Persian |
-|--------|---------|---------|
+| -------- | --------- | --------- |
 | Das ist nicht fair! | That's not fair! | این منصفانه نیست! |
 | Du hast Unrecht! | You're wrong! | اشتباه می‌کنی! |
 | Ich habe recht! | I'm right! | من درست می‌گویم! |
@@ -165,10 +173,11 @@
 ---
 
 ## 8. Apologizing / Sich entschuldigen
+
 ### عذرخواهی کردن
 
 | German | English | Persian |
-|--------|---------|---------|
+| -------- | --------- | --------- |
 | Es tut mir leid. | I'm sorry. | متأسفم. |
 | Entschuldigen Sie bitte. | Please excuse me. | لطفاً ببخشید. |
 | Verzeihen Sie. | Forgive me. | ببخشید. |
@@ -188,10 +197,11 @@
 ---
 
 ## 9. Persuading / Überzeugen
+
 ### متقاعد کردن
 
 | German | English | Persian |
-|--------|---------|---------|
+| -------- | --------- | --------- |
 | Ich bin sicher, dass das die richtige Entscheidung ist. | I'm sure that's the right decision. | مطمئنم این تصمیم درست است. |
 | Das ist eine Chance, die wir nicht verpassen sollten. | That's a chance we shouldn't miss. | این فرصتی است که نباید از دست بدهیم. |
 | Denk mal darüber nach. | Think about it. | بهش فکر کن. |
@@ -215,12 +225,14 @@
 ### Formal vs. Informal / Formell vs. Informell
 
 **Use formal (Sie) when:**
+
 - Writing to strangers or superiors
 - In business situations
 - At the doctor's office
 - At university with professors
 
 **Use informal (du) when:**
+
 - Talking to friends and family
 - With children
 - In casual settings

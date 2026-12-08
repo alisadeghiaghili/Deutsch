@@ -13,17 +13,17 @@ rasieren	to shave	اصلاح کردن	rasierte	hat rasiert	haben	reg.	[Akk]	Ich 
 kämmen	to comb	شانه زدن	kämmte	hat gekämmt	haben	reg.	[Akk]	Ich kämme meine Haare.
 putzen	to clean	تمیز کردن	putzte	hat geputzt	haben	reg.	[Akk]	Ich putze die Wohnung.
 kochen	to cook	پختن	kochte	hat gekocht	haben	reg.	[Akk]	Ich koche Pasta.
-backen	to bake	نان پختن	backte	hat gebacken	haben	irr.	[Akk]	Ich backe einen Kuchen.
-sagen	to say	گفتن	sagte	hat gesagt	haben	reg.	—	Ich sage „Hallo".
+backen	to bake	نان پختن	band	hat gebacken	haben	irr.	[Akk]	Ich backe einen Kuchen.
+sagen	to say	گفتن	sagte	hat gesagt	haben	reg.	—	Ich sage „Hallo“.
 hören	to hear	شنیدن	hörte	hat gehört	haben	reg.	[Akk]	Ich höre Musik.
-antworten	to answer	پاسخ دادن	antwortete	hat geantwortet	haben	reg.	[Dat]	Ich antworte auf die Frage.
+antworten	to answer	پاسخ دادن	antwortete	hat geantwortet	haben	reg.	[Dat] [Präp: auf+Akk]	Ich antworte auf die Frage.
 fragen	to ask	پرسیدن	fragte	hat gefragt	haben	reg.	[Akk]	Ich frage meinen Lehrer.
 erzählen	to tell	تعریف کردن	erzählte	hat erzählt	haben	reg.	[Akk] [Dat]	Ich erzähle dir eine Geschichte.
 sprechen	to speak	صحبت کردن	sprach	hat gesprochen	haben	irr.	—	Ich spreche Deutsch.
 verstehen	to understand	فهمیدن	verstand	hat verstanden	haben	irr.	[Akk]	Ich verstehe dich nicht.
 wissen	to know	دانستن	wusste	hat gewusst	haben	irr.	—	Ich weiß es nicht.
 glauben	to believe	باور کردن	glaubte	hat geglaubt	haben	reg.	[Akk] [Dat]	Ich glaube dir.
-hoffen	to hope	امیدوار بودن	hoffte	hat gehofft	haben	reg.	[Präp: auf+Dat]	Ich hoffe auf besseres Wetter.
+hoffen	to hope	امیدوار بودن	hoffte	hat gehofft	haben	reg.	[Präp: auf+Akk]	Ich hoffe auf besseres Wetter.
 erinnern	to remember	به یاد آوردن	erinnerte	hat erinnert	haben	refl.	[Präp: an+Akk]	Ich erinnere mich an dich.
 vergessen	to forget	فراموش کردن	vergaß	hat vergessen	haben	irr.	[Akk]	Ich vergesse meinen Schlüssel.
 gratulieren	to congratulate	تبریک گفتن	gratulierte	hat gratuliert	haben	reg.	[Dat]	Ich gratuliere dir zum Geburtstag.
@@ -54,7 +54,7 @@ ankommen	to arrive	رسیدن	kam an	ist angekommen	sein	irr. (sep)	—	Ich komm
 abfahren	to depart	حرکت کردن	fuhr ab	ist abgefahren	sein	irr. (sep)	—	Der Zug fährt ab.
 einsteigen	to get in	سوار شدن	stieg ein	ist eingestiegen	sein	irr. (sep)	—	Ich steige in den Bus ein.
 aussteigen	to get out	پیاده شدن	stieg aus	ist ausgestiegen	sein	irr. (sep)	—	Ich steige an der Haltestelle aus.
-umsteigen	to transfer	جا به جا شدن	stieg um	ist umgestiegen	sein	irr. (sep)	—	Ich muss in der Mitte umsteigen.
+umsteigen	to transfer	جا به جا شدن	stieg um	ist umgestiegen	sein	irr. (sep)	—	Ich muss zweimal umsteigen.
 ausgehen	to go out	بیرون رفتن	ging aus	ist ausgegangen	sein	irr. (sep)	—	Wir gehen heute Abend aus.
 zurückkommen	to come back	برگشتن	kam zurück	ist zurückgekommen	sein	irr. (sep)	—	Ich komme morgen zurück.
 kaufen	to buy	خرید کردن	kaufte	hat gekauft	haben	reg.	[Akk]	Ich kaufe Brot.
@@ -72,7 +72,7 @@ legen	to lay	قرار دادن	legte	hat gelegt	haben	reg.	[Akk]	Ich lege das Bu
 stellen	to place	قرار دادن	stellte	hat gestellt	haben	reg.	[Akk]	Ich stelle die Tasse hin.
 halten	to hold	نگه داشتن	hielt	hat gehalten	haben	irr.	[Akk]	Ich halte die Tür auf.
 sitzen	to sit	نشستن	saß	hat gesessen	haben	irr.	—	Ich sitze auf dem Stuhl.
-liegen	to lie down	خوابیدن	lag	hat gelegen	haben	irr.	—	Das Buch liegt auf dem Tisch.
+liegen	to lie down	دراز کشیدن	lag	hat gelegen	haben	irr.	—	Das Buch liegt auf dem Tisch.
 stehen	to stand	ایستادن	stand	hat gestanden	haben	irr.	—	Ich stehe an der Bushaltestelle.
 gehören	to belong	تعلق داشتن	gehörte	hat gehört	haben	reg.	[Dat]	Das Buch gehört mir.
 fehlen	to be missing	نبودن	fehlte	hat gefehlt	haben	reg.	[Dat]	Es fehlt mir an Zeit.

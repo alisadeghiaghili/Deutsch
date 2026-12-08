@@ -1,5 +1,7 @@
 # A2 Complete Anki Deck
 
+<!-- markdownlint-disable MD010 -->
+
 ## A2 Vocabulary
 
 der Beruf	d Occupation / شغل

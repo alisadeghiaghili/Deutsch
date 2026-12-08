@@ -1,4 +1,5 @@
 # Nebensätze Extended – Advanced Subordinate Clauses
+
 # جملات وابسته پیشرفته
 
 ## Overview / مرور کلی
@@ -14,7 +15,7 @@ Subordinate clauses (Nebensätze) are dependent clauses that cannot stand alone.
 ### damit + Konjunktiv II (Indirect Purpose)
 
 | German | English | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | Er kommt, **damit** er mir **helfe**. | He comes so that he may help me. | او می‌آید تا به من کمک کند. |
 | Sie ruft an, **damit** ich Bescheid **wisse**. | She calls so that I may know. | او زنگ می‌زند تا من خبر داشته باشم. |
 | Ich gehe zum Arzt, **damit** er mich **untersuche**. | I go to the doctor so that he may examine me. | پیش دکتر می‌روم تا معاینه‌ام کند. |
@@ -22,7 +23,7 @@ Subordinate clauses (Nebensätze) are dependent clauses that cannot stand alone.
 ### um...zu + Infinitiv (Direct Purpose)
 
 | German | English | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | Ich lerne Deutsch, **um** in Deutschland **zu** arbeiten. | I learn German in order to work in Germany. | آلمانی یاد می‌گیرم تا در آلمان کار کنم. |
 | Er spart Geld, **um** ein Auto **zu** kaufen. | He saves money in order to buy a car. | او پول پس‌انداز می‌کند تا ماشین بخرد. |
 | Sie geht zum Kurs, **um** besser **zu** lernen. | She goes to the course in order to learn better. | او به کلاس می‌رود تا بهتر یاد بگیرد. |
@@ -30,7 +31,7 @@ Subordinate clauses (Nebensätze) are dependent clauses that cannot stand alone.
 ### Comparison: damit vs. um...zu
 
 | damit | um...zu |
-|-------|---------|
+| ------- | --------- |
 | Different subjects | Same subject |
 | uses Konjunktiv I/II | uses Infinitiv with zu |
 | More formal | More common |
@@ -43,7 +44,7 @@ Subordinate clauses (Nebensätze) are dependent clauses that cannot stand alone.
 ### so...dass
 
 | German | English | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | Es ist **so** kalt, **dass** ich friere. | It is so cold that I'm freezing. | آنقدر سرد است که یخ می‌زنم. |
 | Er spricht **so** schnell, **dass** ich nichts verstehe. | He speaks so fast that I don't understand. | آنقدر سریع صحبت می‌کند که هیچ چیز نمی‌فهمم. |
 | Das Buch ist **so** spannend, **dass** ich es nicht weglegen kann. | The book is so exciting that I can't put it down. | کتاب آنقدر هیجان‌انگیز است که نمی‌توانم آن را کنار بگذارم. |
@@ -51,7 +52,7 @@ Subordinate clauses (Nebensätze) are dependent clauses that cannot stand alone.
 ### so...wie (Comparison)
 
 | German | English | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | Er ist **so** groß **wie** sein Vater. | He is as tall as his father. | او به بلندی پدرش است. |
 | Das ist **so** gut **wie** das andere. | That is as good as the other. | آن به خوبی دیگری است. |
 | Sie singt **so** schön **wie** eine Profi. | She sings as beautifully as a professional. | او به زیبایی یک حرفه‌ای می‌خواند. |
@@ -61,7 +62,7 @@ Subordinate clauses (Nebensätze) are dependent clauses that cannot stand alone.
 ## Kausalsätze – Reason Clauses / جملات علت
 
 | Conjunction | Example | English | فارسی |
-|-------------|---------|---------|-------|
+| ------------- | --------- | --------- | ------- |
 | **weil** | Ich bleibe, **weil** ich müde bin. | I stay because I'm tired. | می‌مانم چون خسته‌ام. |
 | **da** | **Da** es regnet, nehme ich einen Regenschirm. | Since it rains, I take an umbrella. | چون باران می‌بارد، چتر می‌برم. |
 | **denn** | Ich bleibe, **denn** ich bin müde. | I stay, for I am tired. | می‌مانم، زیرا خسته‌ام. |
@@ -69,7 +70,7 @@ Subordinate clauses (Nebensätze) are dependent clauses that cannot stand alone.
 ### Comparison of reason conjunctions:
 
 | Conjunction | Position | Formality | Note |
-|-------------|----------|-----------|------|
+| ------------- | ---------- | ----------- | ------ |
 | weil | End of main clause | Neutral | Most common |
 | da | Beginning of main clause | Formal | Often in written German |
 | denn | Middle of main clause | Formal/literary | Never at beginning |
@@ -79,7 +80,7 @@ Subordinate clauses (Nebensätze) are dependent clauses that cannot stand alone.
 ## Konzessivsätze – Concessive Clauses / جملات تمکینی
 
 | Conjunction | Example | English | فارسی |
-|-------------|---------|---------|-------|
+| ------------- | --------- | --------- | ------- |
 | **obwohl** | **Obwohl** ich müde bin, arbeite ich weiter. | Although I'm tired, I keep working. | با اینکه خسته‌ام، به کار ادامه می‌دهم. |
 | **obgleich** | **Obgleich** es regnet, gehe ich spazieren. | Although it rains, I go for a walk. | با اینکه باران می‌بارد، قدم می‌زنم. |
 | **trotzdem** | Ich bin müde. **Trotzdem** arbeite ich weiter. | I'm tired. Nevertheless, I keep working. | خسته‌ام. با این حال به کار ادامه می‌دهم. |
@@ -90,7 +91,7 @@ Subordinate clauses (Nebensätze) are dependent clauses that cannot stand alone.
 ## Temporalsätze – Time Clauses / جملات زمانی
 
 | Conjunction | Example | English | فارسی |
-|-------------|---------|---------|-------|
+| ------------- | --------- | --------- | ------- |
 | **wenn** | **Wenn** ich Zeit habe, komme ich. | When I have time, I come. | وقتی وقت داشته باشم، می‌آیم. |
 | **als** | **Als** ich jung war, spielte ich viel. | When I was young, I played a lot. | وقتی جوان بودم، زیاد بازی می‌کردم. |
 | **bevor** | **Bevor** ich gehe, rufe ich an. | Before I go, I call. | قبل از رفتم، زنگ می‌زنم. |
@@ -102,7 +103,7 @@ Subordinate clauses (Nebensätze) are dependent clauses that cannot stand alone.
 ### When vs. als – Important distinction:
 
 | wenn | als |
-|------|-----|
+| ------ | ----- |
 | Repeated/general time | One specific time in the past |
 | Present and Future | Past only |
 | زمان تکراری/عمومی | یک زمان خاص در گذشته |
@@ -112,7 +113,7 @@ Subordinate clauses (Nebensätze) are dependent clauses that cannot stand alone.
 ## Modalalsätze – Manner Clauses / جملات وجهی
 
 | Conjunction | Example | English | فارسی |
-|-------------|---------|---------|-------|
+| ------------- | --------- | --------- | ------- |
 | **indem** | Man lernt, **indem** man übt. | One learns by practicing. | آدم با تمرین یاد می‌گیرد. |
 | **ohne...zu** | Er ging, **ohne sich zu** verabschieden. | He left without saying goodbye. | بدون خداحافظی رفت. |
 | **statt...zu** | **Statt zu** arbeiten, spielt er. | Instead of working, he plays. | به جای کار کردن، بازی می‌کند. |
@@ -140,17 +141,17 @@ Subordinate clauses (Nebensätze) are dependent clauses that cannot stand alone.
 ### Fill in the correct conjunction:
 
 | # | German | Answer | English |
-|---|--------|--------|---------|
+| --- | -------- | -------- | --------- |
 | 1 | ___ ich müde bin, arbeite ich weiter. | Obwohl | Although I'm tired, I keep working. |
 | 2 | Ich lerne Deutsch, ___ in Deutschland zu arbeiten. | um...zu | I learn German in order to work in Germany. |
 | 3 | ___ es regnet, nehme ich einen Schirm. | Da | Since it rains, I take an umbrella. |
-| 4 | Er kommt, ___ er mir helfen ___. | damit...könne | He comes so that he may help me. |
+| 4 | Er kommt, ___ er mir helfen könne. | damit | He comes so that he may help me. |
 | 5 | Ich bleibe, ___ du kommst. | bis | I stay until you come. |
 
 ### Translate to German:
 
 | English | German | فارسی |
-|---------|--------|-------|
+| --------- | -------- | ------- |
 | Although I'm tired, I keep working. | Obwohl ich müde bin, arbeite ich weiter. | با اینکه خسته‌ام، به کار ادامه می‌دهم. |
 | I learn German in order to work in Germany. | Ich lerne Deutsch, um in Deutschland zu arbeiten. | آلمانی یاد می‌گیرم تا در آلمان کار کنم. |
 | Since it rains, I take an umbrella. | Da es regnet, nehme ich einen Schirm. | چون باران می‌بارد، چتر می‌برم. |
@@ -169,6 +170,7 @@ Subordinate clauses (Nebensätze) are dependent clauses that cannot stand alone.
 7. **indem** = "by doing"; **ohne...zu** = "without doing"; **statt...zu** = "instead of doing"
 
 **نکات کلیدی:**
+
 1. **فعل به انتهای جمله** در تمام جملات وابسته می‌رود
 2. **damit** = فاعل‌های متفاوت؛ **um...zu** = فاعل یکسان
 3. **weil** رایج‌ترین برای دلیل است؛ **da** رسمی‌تر است

@@ -1,5 +1,7 @@
 # Anki Flashcards - Complete A1 Deck
 
+<!-- markdownlint-disable MD010 -->
+
 This file contains all flashcards in Anki-importable tab-separated format.
 Copy the content between the ``` markers into a .txt file and import into Anki.
 
@@ -17,10 +19,10 @@ Copy the content between the ``` markers into a .txt file and import into Anki.
 ## VOCABULARY FLASHCARDS (Front → Back)
 
 ```
-der Mann	der Mann = مرد (man) | Plural: die Männer | Cases: [Nom][Akk][Dat][Gen] | Example: Der Mann liest.
-die Frau	die Frau = زن (woman) | Plural: die Frauen | Cases: [Nom][Akk][Dat][Gen] | Example: Die Frau arbeitet.
-das Kind	das Kind = کودک (child) | Plural: die Kinder | Cases: [Nom][Akk][Dat][Gen] | Example: Das Kind spielt.
-der Junge	der Junge = پسر (boy) | Plural: die Jungen | Cases: [Nom][Akk][Dat][Gen] | Example: Der Junge läuft.
+der Mann	der Mann = مرد (man) | Plural: die Männer | Example: Der Mann liest.
+die Frau	die Frau = زن (woman) | Plural: die Frauen | Example: Die Frau arbeitet.
+das Kind	das Kind = کودک (child) | Plural: die Kinder | Example: Das Kind spielt.
+der Junge	der Junge = پسر (boy) | Plural: die Jungen | Example: Der Junge läuft.
 der Lehrer	der Lehrer = معلم مرد (male teacher) | Plural: die Lehrer | Example: Der Lehrer unterrichtet.
 die Lehrerin	die Lehrerin = معلم زن (female teacher) | Plural: die Lehrerinnen | Example: Die Lehrerin unterrichtet.
 die Mutter	die Mutter = مادر (mother) | Plural: die Mütter | Example: Die Mutter kocht.
@@ -103,7 +105,7 @@ trinken	trinken = نوشیدن (to drink) | Prät: trank | Perf: hat getrunken |
 schlafen	schlafen = خوابیدن (to sleep) | Prät: schlief | Perf: hat geschlafen | Auxiliary: haben | Example: Ich schlafe 8 Stunden.
 arbeiten	arbeiten = کار کردن (to work) | Prät: arbeitete | Perf: hat gearbeitet | Auxiliary: haben | Example: Ich arbeite im Büro.
 lernen	lernen = یاد گرفتن (to learn) | Prät: lernte | Perf: hat gelernt | Auxiliary: haben | Example: Ich lerne Deutsch.
-sagen	sagen = گفتن (to say) | Prät: sagte | Perf: hat gesagt | Auxiliary: haben | Example: Ich sage „Hallo".
+sagen	sagen = گفتن (to say) | Prät: sagte | Perf: hat gesagt | Auxiliary: haben | Example: Ich sage „Hallo“.
 hören	hören = شنیدن (to hear) | Prät: hörte | Perf: hat gehört | Auxiliary: haben | Example: Ich höre Musik.
 fragen	fragen = پرسیدن (to ask) | Prät: fragte | Perf: hat gefragt | Auxiliary: haben | Example: Ich frage meinen Lehrer.
 antworten	antworten = پاسخ دادن (to answer) | Prät: antwortete | Perf: hat geantwortet | Auxiliary: haben | Example: Ich antworte auf die Frage.

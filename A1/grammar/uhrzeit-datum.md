@@ -10,7 +10,7 @@
 ### Basic Time Expressions
 
 | German | English | Persian |
-|--------|---------|---------|
+| -------- | --------- | --------- |
 | Es ist **drei** Uhr. | It is 3 o'clock. | ساعت ۳ است. |
 | Es ist **halb vier**. | It is half past three (3:30). | ساعت ۳ و نیم است. |
 | Es ist **Viertel nach drei**. | It is quarter past three (3:15). | ساعت ۳ و ربع است. |
@@ -19,7 +19,7 @@
 ### Time with nach/vor
 
 | German | English | Persian |
-|--------|---------|---------|
+| -------- | --------- | --------- |
 | Es ist **5 Minuten nach** 3. | It is 5 minutes past 3. | ساعت ۵ دقیقه بعد از ۳ است. |
 | Es ist **10 Minuten vor** 4. | It is 10 minutes to 4. | ساعت ۱۰ دقیقه به ۴ است. |
 | Es ist **5 nach** 3. | It is 5 past 3. | ساعت ۵ بعد از ۳ است. |
@@ -28,7 +28,7 @@
 ### Time with "Uhr"
 
 | German | English | Persian |
-|--------|---------|---------|
+| -------- | --------- | --------- |
 | Um **8 Uhr** | At 8 o'clock | ساعت ۸ |
 | Um **8 Uhr 15** | At 8:15 | ساعت ۸ و ۱۵ |
 | Um **8 Uhr 30** | At 8:30 | ساعت ۸ و ۳۰ |
@@ -37,7 +37,7 @@
 ### Common Time Questions
 
 | German | English | Persian |
-|--------|---------|---------|
+| -------- | --------- | --------- |
 | **Wie spät** ist es? | What time is it? | ساعت چند است؟ |
 | **Um wie viel** Uhr? | At what time? | ساعت چند؟ |
 | Wann kommst du? | When are you coming? | کی می‌آیی؟ |
@@ -45,7 +45,7 @@
 ## Days of the Week (Wochentage)
 
 | German | English | Persian |
-|--------|---------|---------|
+| -------- | --------- | --------- |
 | **Montag** | Monday | دوشنبه |
 | **Dienstag** | Tuesday | سه‌شنبه |
 | **Mittwoch** | Wednesday | چهارشنبه |
@@ -57,7 +57,7 @@
 ### Days with Prepositions
 
 | German | English | Persian |
-|--------|---------|---------|
+| -------- | --------- | --------- |
 | **am Montag** | on Monday | دوشنبه |
 | **jeden Montag** | every Monday | هر دوشنبه |
 | **montags** | on Mondays (regularly) | دوشنبه‌ها |
@@ -65,7 +65,7 @@
 ## Months (Monate)
 
 | German | English | Persian |
-|--------|---------|---------|
+| -------- | --------- | --------- |
 | **Januar** | January | ژانویه |
 | **Februar** | February | فوریه |
 | **März** | March | مارس |
@@ -82,14 +82,14 @@
 ### Months with Prepositions
 
 | German | English | Persian |
-|--------|---------|---------|
+| -------- | --------- | --------- |
 | **im Januar** | in January | در ژانویه |
 | **im Juli** | in July | در ژوئیه |
 
 ## Seasons (Jahreszeiten)
 
 | German | English | Persian |
-|--------|---------|---------|
+| -------- | --------- | --------- |
 | **der Frühling** | spring | بهار |
 | **der Sommer** | summer | تابستان |
 | **der Herbst** | autumn | پاییز |
@@ -98,7 +98,7 @@
 ### Seasons with Prepositions
 
 | German | English | Persian |
-|--------|---------|---------|
+| -------- | --------- | --------- |
 | **im Frühling** | in spring | در بهار |
 | **im Sommer** | in summer | در تابستان |
 | **im Herbst** | in autumn | در پاییز |
@@ -109,7 +109,7 @@
 ### Date Format
 
 | German | English | Persian |
-|--------|---------|---------|
+| -------- | --------- | --------- |
 | Heute ist der **24. Juli 2026**. | Today is July 24, 2026. | امروز ۲۴ ژوئیه ۲۰۲۶ است. |
 | Mein Geburtstag ist am **5. Mai**. | My birthday is on May 5th. | تولد من ۵ مه است. |
 | Am **1. Januar** ist Neujahr. | January 1st is New Year. | ۱ ژانویه سال نو است. |
@@ -117,7 +117,7 @@
 ### Date Questions
 
 | German | English | Persian |
-|--------|---------|---------|
+| -------- | --------- | --------- |
 | **Welches Datum** ist heute? | What date is today? | امروز چند است؟ |
 | **Wann** ist dein Geburtstag? | When is your birthday? | تولد شما کِی است؟ |
 | **Am wievielten** ist es heute? | What's today's date? | امروز چندم است؟ |
@@ -125,7 +125,7 @@
 ### Ordinal Numbers in Dates
 
 | Number | German | English | Persian |
-|--------|--------|---------|---------|
+| -------- | -------- | --------- | --------- |
 | 1. | **erste** | first | اول |
 | 2. | **zweite** | second | دوم |
 | 3. | **dritte** | third | سوم |
@@ -139,7 +139,7 @@
 ## Time Prepositions
 
 | Preposition | English | Persian | Example |
-|-------------|---------|---------|---------|
+| ------------- | --------- | --------- | --------- |
 | **am** | on (day) | در (روز) | am Montag |
 | **am** | on (date) | در (تاریخ) | am 5. Mai |
 | **im** | in (month) | در (ماه) | im Januar |
@@ -153,7 +153,7 @@
 ## Example Sentences
 
 | German | English | Persian |
-|--------|---------|---------|
+| -------- | --------- | --------- |
 | **Um wie viel** Uhr beginnt der Kurs? | What time does the course start? | دوره ساعت چند شروع می‌شود؟ |
 | Der Kurs beginnt **um 9 Uhr**. | The course starts at 9 o'clock. | دوره ساعت ۹ شروع می‌شود. |
 | **Am Montag** habe ich Deutsch. | On Monday I have German. | دوشنبه آلمانی دارم. |
@@ -172,7 +172,7 @@
 ### عبارات زمان پایه
 
 | آلمانی | انگلیسی | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | Es ist **drei** Uhr. | It is 3 o'clock. | ساعت ۳ است. |
 | Es ist **halb vier**. | It is half past three (3:30). | ساعت ۳ و نیم است. |
 | Es ist **Viertel nach drei**. | It is quarter past three (3:15). | ساعت ۳ و ربع است. |
@@ -181,7 +181,7 @@
 ## روزهای هفته
 
 | آلمانی | انگلیسی | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | **Montag** | Monday | دوشنبه |
 | **Dienstag** | Tuesday | سه‌شنبه |
 | **Mittwoch** | Wednesday | چهارشنبه |
@@ -193,7 +193,7 @@
 ## ماه‌ها
 
 | آلمانی | انگلیسی | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | **Januar** | January | ژانویه |
 | **Februar** | February | فوریه |
 | **März** | March | مارس |
@@ -210,7 +210,7 @@
 ## فصل‌ها
 
 | آلمانی | انگلیسی | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | **der Frühling** | spring | بهار |
 | **der Sommer** | summer | تابستان |
 | **der Herbst** | autumn | پاییز |
@@ -221,14 +221,14 @@
 ### فرمت تاریخ
 
 | آلمانی | انگلیسی | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | Heute ist der **24. Juli 2026**. | Today is July 24, 2026. | امروز ۲۴ ژوئیه ۲۰۲۶ است. |
 | Mein Geburtstag ist am **5. Mai**. | My birthday is on May 5th. | تولد من ۵ مه است. |
 
 ## حروف اضافه زمانی
 
 | حرف اضافه | انگلیسی | فارسی | مثال |
-|-----------|---------|-------|------|
+| ----------- | --------- | ------- | ------ |
 | **am** | on (day/date) | در (روز/تاریخ) | am Montag, am 5. Mai |
 | **im** | in (month/season/year) | در (ماه/فصل/سال) | im Januar, im Sommer |
 | **um** | at (time) | در (ساعت) | um 8 Uhr |

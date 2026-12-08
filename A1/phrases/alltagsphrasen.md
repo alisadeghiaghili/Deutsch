@@ -10,7 +10,7 @@
 ### Greetings (Begrüßungen)
 
 | German | English | Persian | When to Use |
-|--------|---------|---------|-------------|
+| -------- | --------- | --------- | ------------- |
 | **Guten Morgen!** | Good morning! | صبح بخیر! | Morning (until ~10am) |
 | **Guten Tag!** | Good day! | روز بخیر! | Daytime (formal) |
 | **Guten Abend!** | Good evening! | عصر بخیر! | Evening |
@@ -29,7 +29,7 @@
 ### Goodbyes (Verabschiedungen)
 
 | German | English | Persian | When to Use |
-|--------|---------|---------|-------------|
+| -------- | --------- | --------- | ------------- |
 | **Tschüss!** | Bye! | خداحافظ! | Informal |
 | **Tschüssi!** | Bye bye! | خداحافظ! | Very informal/cute |
 | **Auf Wiedersehen!** | Goodbye! | خداحافظ! | Formal |
@@ -44,7 +44,7 @@
 ## Polite Expressions (Höflichkeitsformeln)
 
 | German | English | Persian |
-|--------|---------|---------|
+| -------- | --------- | --------- |
 | **Bitte.** | Please. / You're welcome. | لطفاً. / خواهش می‌کنم. |
 | **Danke.** | Thank you. | ممنون. |
 | **Danke schön.** | Thank you very much. | خیلی ممنون. |
@@ -61,7 +61,7 @@
 ## Common Expressions (Redewendungen)
 
 | German | English | Persian |
-|--------|---------|---------|
+| -------- | --------- | --------- |
 | **Natürlich!** | Of course! | البته! |
 | **Selbstverständlich!** | Of course! | البته! |
 | **Kein Wunder!** | No wonder! | جای تعجب نیست! |
@@ -85,7 +85,7 @@
 ## Reactions (Reaktionen)
 
 | German | English | Persian |
-|--------|---------|---------|
+| -------- | --------- | --------- |
 | **Super!** | Super! | عالی! |
 | **Toll!** | Great! | عالی! |
 | **Wunderbar!** | Wonderful! | فوق‌العاده! |
@@ -106,7 +106,7 @@
 ### سلام‌ها (Begrüßungen)
 
 | آلمانی | انگلیسی | فارسی | زمان استفاده |
-|--------|---------|-------|-------------|
+| -------- | --------- | ------- | ------------- |
 | **Guten Morgen!** | Good morning! | صبح بخیر! | صبح (تا ~۱۰ صبح) |
 | **Guten Tag!** | Good day! | روز بخیر! | روز (رسمی) |
 | **Guten Abend!** | Good evening! | عصر بخیر! | عصر |
@@ -118,7 +118,7 @@
 ### خداحافظی‌ها (Verabschiedungen)
 
 | آلمانی | انگلیسی | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | **Tschüss!** | Bye! | خداحافظ! |
 | **Auf Wiedersehen!** | Goodbye! | خداحافظ! (رسمی) |
 | **Bis bald!** | See you soon! | تا به زودی! |
@@ -130,7 +130,7 @@
 ## عبارات مؤدبانه
 
 | آلمانی | انگلیسی | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | **Bitte.** | Please. / You're welcome. | لطفاً. / خواهش می‌کنم. |
 | **Danke.** | Thank you. | ممنون. |
 | **Danke schön.** | Thank you very much. | خیلی ممنون. |
@@ -142,7 +142,7 @@
 ## عبارات رایج
 
 | آلمانی | انگلیسی | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | **Natürlich!** | Of course! | البته! |
 | **Genau!** | Exactly! | دقیقاً! |
 | **Echt?** | Really? | واقعاً؟ |
@@ -158,7 +158,7 @@
 ## واکنش‌ها
 
 | آلمانی | انگلیسی | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | **Super!** | Super! | عالی! |
 | **Toll!** | Great! | عالی! |
 | **Wunderbar!** | Wonderful! | فوق‌العاده! |

@@ -1,10 +1,11 @@
 # Alltagsphrasen A2 - Bilingual Phrasebook
+
 # عبارات روزمره سطح A2 - کتاب عبارات دوزبانه
 
 ## Opinion / نظر
 
 | English | German | Persian |
-|---------|--------|---------|
+| --------- | -------- | --------- |
 | In my opinion... | Meiner Meinung nach... | به نظر من... |
 | I think that... | Ich denke, dass... | فکر میکنم که... |
 | I believe that... | Ich glaube, dass... | باور دارم که... |
@@ -19,7 +20,7 @@
 ## Agreement / موافقت
 
 | English | German | Persian |
-|---------|--------|---------|
+| --------- | -------- | --------- |
 | I agree with you. | Ich stimme Ihnen zu. | موافقم. |
 | You're right. | Sie haben recht. | حق با شماست. |
 | That's true. | Das stimmt. | درسته. |
@@ -34,7 +35,7 @@
 ## Disagreement / مخالفت
 
 | English | German | Persian |
-|---------|--------|---------|
+| --------- | -------- | --------- |
 | I don't agree. | Ich bin nicht einverstanden. | موافق نیستم. |
 | I don't think so. | Ich denke nicht. | فکر نمیکنم. |
 | That's not right. | Das stimmt nicht. | درست نیست. |
@@ -49,7 +50,7 @@
 ## Apology / عذرخواهی
 
 | English | German | Persian |
-|---------|--------|---------|
+| --------- | -------- | --------- |
 | I'm sorry. | Es tut mir leid. | متأسفم. |
 | I apologize. | Ich entschidy mich. | عذرخواهی میکنم. |
 | I'm terribly sorry. | Es tut mir sehr leid. | خیلی متأسفم. |
@@ -64,7 +65,7 @@
 ## Complaints / شکایت
 
 | English | German | Persian |
-|---------|--------|---------|
+| --------- | -------- | --------- |
 | I have a complaint. | Ich habe eine Beschwerde. | یک شکایت دارم. |
 | I'm not satisfied. | Ich bin nicht zufrieden. | راضی نیستم. |
 | This is unacceptable. | Das ist inakzeptable. | این غیرقابل قبول است. |
@@ -79,7 +80,7 @@
 ## Suggestions / پیشنهادات
 
 | English | German | Persian |
-|---------|--------|---------|
+| --------- | -------- | --------- |
 | How about...? | Wie wäre es mit...? | چطور است اگر...؟ |
 | What do you think about...? | Was halten Sie von...? | نظرتان درباره ... چیست؟ |
 | I suggest that we... | Ich schlage vor, dass wir... | پیشنهاد میکنم که... |
@@ -94,7 +95,7 @@
 ## Travel / سفر
 
 | English | German | Persian |
-|---------|--------|---------|
+| --------- | -------- | --------- |
 | I'd like to book a room. | Ich möchte ein Zimmer reservieren. | میخواهم یک اتاق رزرو کنم. |
 | What time is check-out? | Wann ist der Checkout? | ساعت چک‌اوت چقدر است؟ |
 | Is breakfast included? | Ist das Frühstück inbegriffen? | صبحانه شامل میشود؟ |
@@ -109,7 +110,7 @@
 ## Restaurant / رستوران
 
 | English | German | Persian |
-|---------|--------|---------|
+| --------- | -------- | --------- |
 | A table for two, please. | Einen Tisch für zwei, bitte. | یک میز برای دو نفر، لطفاً. |
 | Can I see the menu? | Kann ich die Speisekarte sehen؟ | میتوانم منو را ببینم؟ |
 | I'm vegetarian. | Ich bin Vegetarier. | من گیاهخوار هستم. |
@@ -124,7 +125,7 @@
 ## Shopping / خرید
 
 | English | German | Persian |
-|---------|--------|---------|
+| --------- | -------- | --------- |
 | I'm just looking. | Ich schaue mich nur um. | فقط نگاه میکنم. |
 | How much does this cost? | Wie viel kostet das؟ | این چقدر هزینه دارد؟ |
 | That's too expensive. | Das ist zu teuer. | این خیلی گران است. |
@@ -139,7 +140,7 @@
 ## Phone / تلفن
 
 | English | German | Persian |
-|---------|--------|---------|
+| --------- | -------- | --------- |
 | Hello, this is... | Hallo, hier spricht... | سلام، من ... هستم. |
 | May I speak to...? | Kann ich mit... sprechen؟ | میتوانم با ... صحبت کنم؟ |
 | He's not available right now. | Er ist gerade nicht da. | الان در دسترس نیست. |
@@ -154,7 +155,7 @@
 ## Email / ایمیل
 
 | English | German | Persian |
-|---------|--------|---------|
+| --------- | -------- | --------- |
 | Dear Sir or Madam, | Sehr geehrte Damen und Herren, | جناب آقای محترم / سرکار خانم محترم، |
 | Dear Mr./Mrs. ..., | Sehr geehrte Frau/Herr ..., | جناب آقای/سرکار خانم ...، |
 | I'm writing to... | Ich schreibe Ihnen, um... | مینویسم تا... |

@@ -18,7 +18,7 @@ The **Nominativ** case is used for the **subject** of a sentence — the person 
 ## Articles in Nominativ
 
 | Gender | Article | Example |
-|--------|---------|---------|
+| -------- | --------- | --------- |
 | Maskulin | **der** | **Der** Mann liest. (The man reads.) |
 | Feminin | **die** | **Die** Frau liest. (The woman reads.) |
 | Neutral | **das** | **Das** Kind liest. (The child reads.) |
@@ -27,7 +27,7 @@ The **Nominativ** case is used for the **subject** of a sentence — the person 
 ## Personal Pronouns in Nominativ
 
 | Pronoun | English | Persian | Example |
-|---------|---------|---------|---------|
+| --------- | --------- | --------- | --------- |
 | ich | I | من | **Ich** bin Student. |
 | du | you (informal) | تو | **Du** bist Lehrer. |
 | er | he | او (مذکر) | **Er** ist Arzt. |
@@ -41,7 +41,7 @@ The **Nominativ** case is used for the **subject** of a sentence — the person 
 ## Example Sentences
 
 | German | English | Persian | Subject |
-|--------|---------|---------|---------|
+| -------- | --------- | --------- | --------- |
 | **Der Hund** bellt. | The dog barks. | سگ پارس می‌کند. | der Hund |
 | **Die Katze** schläft. | The cat sleeps. | گربه می‌خوابد. | die Katze |
 | **Das Buch** ist dick. | The book is thick. | کتاب ضخیم است. | das Buch |
@@ -52,7 +52,7 @@ The **Nominativ** case is used for the **subject** of a sentence — the person 
 ## Nominativ with "sein" and "werden"
 
 | German | English | Persian |
-|--------|---------|---------|
+| -------- | --------- | --------- |
 | Das **ist** ein Mann. | That is a man. | آن یک مرد است. |
 | Das **ist** eine Frau. | That is a woman. | آن یک زن است. |
 | Das **ist** ein Kind. | That is a child. | آن یک کودک است. |
@@ -62,12 +62,13 @@ The **Nominativ** case is used for the **subject** of a sentence — the person 
 ## Nominativ vs. Akkusativ Comparison
 
 | Nominativ (Subject) | Akkusativ (Object) |
-|---------------------|-------------------|
+| --------------------- | ------------------- |
 | **Der Mann** liest. | Ich sehe **den Mann**. |
 | **Die Frau** arbeitet. | Ich sehe **die Frau**. |
 | **Das Kind** spielt. | Ich sehe **das Kind**. |
 
 **Key Difference:**
+
 - Nominativ = who does the action
 - Akkusativ = who/what receives the action
 
@@ -88,7 +89,7 @@ The **Nominativ** case is used for the **subject** of a sentence — the person 
 ## حروف تعریف در نومیناتیو
 
 | جنسیت | حرف تعریف | مثال |
-|--------|-----------|------|
+| -------- | ----------- | ------ |
 | مذکر | **der** | **Der** Mann liest. (مرد می‌خواند.) |
 | مؤنث | **die** | **Die** Frau liest. (زن می‌خواند.) |
 | خنثی | **das** | **Das** Kind liest. (کودک می‌خواند.) |
@@ -97,7 +98,7 @@ The **Nominativ** case is used for the **subject** of a sentence — the person 
 ## ضمایر فاعلی در نومیناتیو
 
 | ضمیر | انگلیسی | فارسی | مثال |
-|------|---------|-------|------|
+| ------ | --------- | ------- | ------ |
 | ich | I | من | **Ich** bin Student. |
 | du | you (informal) | تو | **Du** bist Lehrer. |
 | er | he | او (مذکر) | **Er** ist Arzt. |
@@ -111,7 +112,7 @@ The **Nominativ** case is used for the **subject** of a sentence — the person 
 ## مثال‌های جمله
 
 | آلمانی | انگلیسی | فارسی | فاعل |
-|--------|---------|-------|------|
+| -------- | --------- | ------- | ------ |
 | **Der Hund** bellt. | The dog barks. | سگ پارس می‌کند. | der Hund |
 | **Die Katze** schläft. | The cat sleeps. | گربه می‌خوابد. | die Katze |
 | **Das Buch** ist dick. | The book is thick. | کتاب ضخیم است. | das Buch |
@@ -122,7 +123,7 @@ The **Nominativ** case is used for the **subject** of a sentence — the person 
 ## نومیناتیو با "sein" و "werden"
 
 | آلمانی | انگلیسی | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | Das **ist** ein Mann. | That is a man. | آن یک مرد است. |
 | Das **ist** eine Frau. | That is a woman. | آن یک زن است. |
 | Das **ist** ein Kind. | That is a child. | آن یک کودک است. |
@@ -132,11 +133,12 @@ The **Nominativ** case is used for the **subject** of a sentence — the person 
 ## مقایسه نومیناتیو و آکوزاتیو
 
 | نومیناتیو (فاعل) | آکوزاتیو (مفعول) |
-|------------------|------------------|
+| ------------------ | ------------------ |
 | **Der Mann** liest. | Ich sehe **den Mann**. |
 | **Die Frau** arbeitet. | Ich sehe **die Frau**. |
 | **Das Kind** spielt. | Ich sehe **das Kind**. |
 
 **تفاوت کلیدی:**
+
 - نومیناتیو = چه کسی عمل را انجام می‌دهد
 - آکوزاتیو = چه کسی/چه چیزی عمل را دریافت می‌کند

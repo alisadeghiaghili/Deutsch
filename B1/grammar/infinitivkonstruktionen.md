@@ -1,4 +1,5 @@
 # Infinitivkonstruktionen – Infinitive Constructions
+
 # ساختارهای مصدری
 
 ## What are Infinitive Constructions? / ساختارهای مصدری چیست؟
@@ -14,7 +15,7 @@ Infinitive constructions use the infinitive form of a verb (with or without "zu"
 ### Structure: zu + Infinitiv
 
 | German | English | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | Ich habe vor, **zu reisen**. | I plan to travel. | قصد دارم سفر کنم. |
 | Er beginnt **zu arbeiten**. | He starts to work. | او شروع به کار کردن می‌کند. |
 | Sie versucht **zu lernen**. | She tries to learn. | او سعی می‌کند یاد بگیرد. |
@@ -23,7 +24,7 @@ Infinitive constructions use the infinitive form of a verb (with or without "zu"
 ### Verbs that take Infinitiv mit zu:
 
 | Verb | Example | فارسی |
-|------|---------|-------|
+| ------ | --------- | ------- |
 | anfangen | Ich fange an **zu lernen**. | شروع به یاد گرفتن می‌کنم. |
 | aufhören | Hör auf **zu rauchen**! | دست از سیگار کشیدن بردار! |
 | vergessen | Vergiss nicht **anzurufen**! | فراموش نکن زنگ بزنی! |
@@ -40,7 +41,7 @@ Infinitive constructions use the infinitive form of a verb (with or without "zu"
 ### Structure: um + Infinitiv + zu
 
 | German | English | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | Ich lerne, **um** besser **zu** kommunizieren. | I learn in order to communicate better. | یاد می‌گیرم تا بهتر ارتباط برقرار کنم. |
 | Er spart, **um** ein Auto **zu** kaufen. | He saves in order to buy a car. | پس‌انداز می‌کند تا ماشین بخرد. |
 | Sie geht zum Arzt, **um** sich **zu** untersuchen. | She goes to the doctor in order to get examined. | پیش دکتر می‌رود تا معاینه شود. |
@@ -49,7 +50,7 @@ Infinitive constructions use the infinitive form of a verb (with or without "zu"
 ### When to use um...zu:
 
 | Situation | Example | فارسی |
-|-----------|---------|-------|
+| ----------- | --------- | ------- |
 | Purpose/Goal | Ich reise, **um** die Welt **zu** sehen. | سفر می‌کنم تا دنیا را ببینم. |
 | Purpose/Goal | Er lernt, **um** Arzt **zu** werden. | یاد می‌گیرد تا دکتر شود. |
 | Purpose/Goal | Sie arbeitet, **um** Geld **zu** verdienen. | کار می‌کند تا پول درآورد. |
@@ -61,7 +62,7 @@ Infinitive constructions use the infinitive form of a verb (with or without "zu"
 ### Structure: ohne + Infinitiv + zu
 
 | German | English | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | Er ging, **ohne sich zu** verabschieden. | He left without saying goodbye. | بدون خداحافظی رفت. |
 | Sie aß, **ohne zu** bezahlen. | She ate without paying. | بدون پرداخت غذا خورد. |
 | Er kam, **ohne zu** klopfen. | He came without knocking. | بدون در زدن آمد. |
@@ -70,7 +71,7 @@ Infinitive constructions use the infinitive form of a verb (with or without "zu"
 ### More examples:
 
 | German | English | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | Ich ging nach Hause, **ohne etwas zu** kaufen. | I went home without buying anything. | بدون خرید چیزی به خانه رفتم. |
 | Er sprach, **ohne zu** überlegen. | He spoke without thinking. | بدون فکر کردن صحبت کرد. |
 | Sie ging zur Tür, **ohne mich zu** grüßen. | She went to the door without greeting me. | بدون سلام کردن به سمت در رفت. |
@@ -82,7 +83,7 @@ Infinitive constructions use the infinitive form of a verb (with or without "zu"
 ### Structure: statt/Anstatt + Infinitiv + zu
 
 | German | English | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | **Statt zu** arbeiten, spielt er. | Instead of working, he plays. | به جای کار کردن، بازی می‌کند. |
 | **Statt zu** lernen, schaut er fern. | Instead of studying, he watches TV. | به جای درس خواندن، تلویزیون تماشا می‌کند. |
 | **Anstatt zu** lernen, spielt sie. | Instead of studying, she plays. | به جای درس خواندن، بازی می‌کند. |
@@ -91,7 +92,7 @@ Infinitive constructions use the infinitive form of a verb (with or without "zu"
 ### statt vs. anstatt:
 
 | statt | anstatt |
-|-------|---------|
+| ------- | --------- |
 | More common | More formal |
 | Shorter | Longer |
 | رایج‌تر | رسمی‌تر |
@@ -103,7 +104,7 @@ Infinitive constructions use the infinitive form of a verb (with or without "zu"
 ### Without zu (after certain verbs):
 
 | Verb | Example | فارسی |
-|------|---------|-------|
+| ------ | --------- | ------- |
 | modal verbs | Ich **kann** schwimmen. | می‌توانم شنا کنم. |
 | lassen | Ich **lasse** das Auto reparieren. | ماشین را تعمیر می‌کنم. |
 | helfen | Er **hilft** mir **tragen**. | او کمک می‌کند حمل کنم. |
@@ -134,7 +135,7 @@ Infinitive constructions use the infinitive form of a verb (with or without "zu"
 ### Fill in the blanks:
 
 | # | German | Answer | English |
-|---|--------|--------|---------|
+| --- | -------- | -------- | --------- |
 | 1 | Ich lerne, ___ besser zu kommunizieren. | um | I learn in order to communicate better. |
 | 2 | Er ging, ___ sich zu verabschieden. | ohne | He left without saying goodbye. |
 | 3 | ___ zu arbeiten, spielt er. | Statt | Instead of working, he plays. |
@@ -144,7 +145,7 @@ Infinitive constructions use the infinitive form of a verb (with or without "zu"
 ### Translate to German:
 
 | English | German | فارسی |
-|---------|--------|-------|
+| --------- | -------- | ------- |
 | I learn in order to communicate better. | Ich lerne, um besser zu kommunizieren. | یاد می‌گیرم تا بهتر ارتباط برقرار کنم. |
 | He left without saying goodbye. | Er ging, ohne sich zu verabschieden. | بدون خداحافظی رفت. |
 | Instead of working, he plays. | Statt zu arbeiten, spielt er. | به جای کار کردن، بازی می‌کند. |
@@ -163,6 +164,7 @@ Infinitive constructions use the infinitive form of a verb (with or without "zu"
 7. The infinitive goes to the **end** of the sentence
 
 **نکات کلیدی:**
+
 1. **zu + مصدر** ساده‌ترین ساختار مصدری است
 2. **um...zu** هدف را بیان می‌کند (نیاز به فاعل یکسان دارد)
 3. **ohne...zu** "بدون انجام دادن" را بیان می‌کند

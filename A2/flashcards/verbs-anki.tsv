@@ -69,7 +69,7 @@ aussteigen	to get out	پیاده شدن	stieg aus	ist ausgestiegen	sein	irr. (se
 abfahren	to depart	حرکت کردن	fuhr ab	ist abgefahren	sein	irr. (sep)	—	Der Zug fährt um acht ab.
 ankommen	to arrive	رسیدن	kam an	ist angekommen	sein	irr. (sep)	—	Wir kommen pünktlich an.
 kochen	to cook	پختن	kochte	hat gekocht	haben	reg.	[Akk]	Ich koche ein leckeres Essen.
-backen	to bake	نان پختن	backte	hat gebacken	haben	irr.	[Akk]	Ich backe einen Kuchen.
+backen	to bake	نان پختن	band	hat gebacken	haben	irr.	[Akk]	Ich backe einen Kuchen.
 braten	to fry/roast	سرخ کردن	briet	hat gebraten	haben	irr.	[Akk]	Ich brate die Kartoffeln.
 schneiden	to cut	بریدن	schnitt	hat geschnitten	haben	irr.	[Akk]	Ich schneide das Brot.
 rühren	to stir	هم زدن	rührte	hat gerührt	haben	reg.	[Akk]	Rühre die Suppe bitte.
@@ -78,9 +78,8 @@ servieren	to serve	سرو کردن	servierte	hat serviert	haben	reg.	[Akk]	Das E
 empfehlen	to recommend	توصیه کردن	empfahl	hat empfohlen	haben	irr.	[Akk] [Dat]	Ich empfehle dir den Kuchen.
 probieren	to try/taste	امتحان کردن	probierte	hat probiert	haben	reg.	[Akk]	Probier mal die Suppe!
 genießen	to enjoy	لذت بردن	genoss	hat genossen	haben	irr.	[Akk]	Ich genieße das Essen.
-appetitlich	to look appetizing	اشتها آوردن	appetitlich	hat appetitlich	haben	reg.	—	Das Essen sieht appetitlich aus.
 schmecken	to taste	چشیدن	schmeckte	hat geschmeckt	haben	reg.	—	Das schmeckt lecker.
-kaufen	to buy	خریدن	kaufte	hat gekauft	haben	reg.	[Akk]	Ich kaufe neues Kleidung.
+kaufen	to buy	خریدن	kaufte	hat gekauft	haben	reg.	[Akk]	Ich kaufe neue Kleidung.
 verkaufen	to sell	فروختن	verkaufte	hat verkauft	haben	reg.	[Akk]	Er verkauft sein Fahrrad.
 bezahlen	to pay	پرداخت کردن	bezahlte	hat bezahlt	haben	reg.	[Akk]	Ich bezahle mit Karte.
 sparen	to save	پس انداز کردن	sparte	hat gespart	haben	reg.	[Akk]	Ich spare Geld für den Urlaub.
@@ -126,7 +125,7 @@ gärtnern	to garden	باغبانی کردن	gärtnerte	hat gegärtnert	haben	reg
 ernten	to harvest	برداشت کردن	erntete	hat geerntet	haben	reg.	[Akk]	Die Bauern ernten das Getreide.
 wachsen	to grow	رشد کردن	wuchs	ist gewachsen	sein	irr.	—	Die Pflanze wächst schnell.
 blühen	to bloom	شکوفا شدن	blühte	hat geblüht	haben	reg.	—	Die Rosen blühen im Frühling.
-welken	to wilt	پژمره شدن	welkte	ist gewelkt	sein	reg.	—	Die Blumen welken schnell.
+verwelken	to wilt	پژمرده شدن	verwelkte	ist verwelkt	sein	reg.	—	Die Blumen verwelken schnell.
 schmelzen	to melt	ذوب شدن	schmolz	ist geschmolzen	sein	irr.	—	Der Schnee schmilzt im Frühling.
 gefrieren	to freeze	یخ زدن	gefror	ist gefroren	sein	irr.	—	Der See gefriert im Winter.
 säubern	to clean up	تمیز کردن	säuberte	hat gesäubert	haben	reg.	[Akk]	Wir säubern den Fluss.
@@ -148,9 +147,4 @@ scheinen	to seem	به نظر رسیدن	schien	hat geschienen	haben	irr.	—	Es 
 wirken	to have an effect	اثر گذاشتن	wirkte	hat gewirkt	haben	reg.	—	Das Medikament wirkt schnell.
 aussehen	to look like	به نظر رسیدن	sah aus	hat ausgesehen	haben	irr. (sep)	—	Sie sieht gut aus.
 klingen	to sound	صدا دادن	klang	hat geklungen	haben	irr.	—	Die Musik klingt schön.
-fühlen	to feel	احساس کردن	fühlte	hat gefühlt	haben	refl.	[Akk]	Ich fühle mich müde.
 riechen	to smell	بوییدن	roch	hat gerochen	haben	irr.	—	Die Blumen riechen gut.
-irr.	unregelmäßig	gehen→ging, essen→aß, trinken→trank				—	—	
-Separable	trennbar	anfangen→fing an, aufhören→hörte auf				—	—	
-Reflexive	reflexiv	sich freuen, sich erinnern, sich vorstellen				—	—	
-Mixed	gemischt	bringen→brachte, denken→dachte				—	—	

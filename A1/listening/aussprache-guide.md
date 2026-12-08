@@ -8,7 +8,7 @@
 ## German Alphabet
 
 | Letter | Name | Pronunciation | Example |
-|--------|------|---------------|---------|
+| -------- | ------ | --------------- | --------- |
 | A a | ah | like "a" in "father" | Apfel (سیب) |
 | B b | beh | like "b" in "bed" | Buch (کتاب) |
 | C c | tseh | like "ts" in "cats" | Computer (رایانه) |
@@ -41,17 +41,19 @@
 ### Umlauts (Umlaute)
 
 | Letter | Pronunciation | Example |
-|--------|---------------|---------|
+| -------- | --------------- | --------- |
 | **ä** | like "e" in "bed" or "æ" | Mädchen (دختر) |
 | **ö** | like "eu" in French "peu" (rounded "ö") | Schöffel (قاشق) |
 | **ü** | like French "u" (rounded "ü") | über (بالای) |
 
 **How to pronounce ö:**
+
 1. Say "ee" as in "see"
 2. Round your lips as if saying "oo"
 3. The sound between "ee" and "oo" is ö
 
 **How to pronounce ü:**
+
 1. Say "ee" as in "see"
 2. Round your lips tightly
 3. The sound is ü
@@ -59,13 +61,13 @@
 ### Eszett (ß)
 
 | Letter | Name | Pronunciation | Example |
-|--------|------|---------------|---------|
+| -------- | ------ | --------------- | --------- |
 | **ß** | Eszett / sharp s | like "ss" in "glass" | Straße (خیابان) |
 
 ## Vowel Sounds
 
 | Vowel | Sound | Example |
-|-------|-------|---------|
+| ------- | ------- | --------- |
 | **a** | "ah" as in "father" | Vater (پدر) |
 | **e** | "eh" as in "bed" | Bett (تخت) |
 | **i** | "ee" as in "see" | Kindle (بچه) |
@@ -75,7 +77,7 @@
 ## Diphthongs
 
 | Diphthong | Sound | Example |
-|-----------|-------|---------|
+| ----------- | ------- | --------- |
 | **ei/ai** | like "eye" in "eye" | Eins (یک), MAINZ |
 | **au** | like "ow" in "cow" | Auto (ماشین) |
 | **eu/äu** | like "oy" in "boy" | neu (جدید), Häuser (خانه‌ها) |
@@ -83,7 +85,7 @@
 ## Consonant Clusters
 
 | Cluster | Sound | Example |
-|---------|-------|---------|
+| --------- | ------- | --------- |
 | **sch** | like "sh" in "shoe" | Schule (مدرسه) |
 | **ch** | soft "h" (after e/i) or harsh (after a/o/u) | ich (من), Buch (کتاب) |
 | **pf** | like "pf" in "pfeffer" | Pferd (اسب) |
@@ -93,7 +95,7 @@
 ## Common Pronunciation Mistakes
 
 | Mistake | Correct | Explanation |
-|---------|---------|-------------|
+| --------- | --------- | ------------- |
 | Pronouncing "w" as "w" in English | "v" sound | Wasser = "Vasser" |
 | Pronouncing "v" as "v" in English | "f" sound | Vater = "Fater" |
 | Pronouncing "j" as "j" in English | "y" sound | Ja = "Ya" |
@@ -108,7 +110,7 @@
 ## الفبای آلمانی
 
 | حرف | تلفظ | مثال |
-|------|-------|------|
+| ------ | ------- | ------ |
 | **A a** | مانند "a" در "father" | Apfel (سیب) |
 | **B b** | مانند "b" در "bed" | Buch (کتاب) |
 | **C c** | مانند "ts" در "cats" | Computer (رایانه) |
@@ -138,12 +140,13 @@
 ### اوملاوت‌ها (Umlaute)
 
 | حرف | تلفظ | مثال |
-|------|-------|------|
+| ------ | ------- | ------ |
 | **ä** | مانند "e" در "bed" | Mädchen (دختر) |
 | **ö** | مانند "eu" در فرانسوی "peu" | Schöffel (قاشق) |
 | **ü** | مانند "u" فرانسوی | über (بالای) |
 
 **نحوه تلفظ ö:**
+
 1. "ee" بگویید مانند "see"
 2. لب‌های خود را گرد کنید مانند "oo"
 3. صدا بین "ee" و "oo" است
@@ -151,13 +154,13 @@
 ### اِس‌زت (ß)
 
 | حرف | تلفظ | مثال |
-|------|-------|------|
+| ------ | ------- | ------ |
 | **ß** | مانند "ss" در "glass" | Straße (خیابان) |
 
 ## دیفتونگ‌ها
 
 | دیفتونگ | صدا | مثال |
-|---------|-----|------|
+| --------- | ----- | ------ |
 | **ei/ai** | مانند "eye" | Eins (یک) |
 | **au** | مانند "ow" در "cow" | Auto (ماشین) |
 | **eu/äu** | مانند "oy" در "boy" | neu (جدید) |
@@ -165,7 +168,7 @@
 ## اشتباهات رایج تلفظ
 
 | اشتباه | صحیح | توضیح |
-|--------|------|-------|
+| -------- | ------ | ------- |
 | تلفظ "w" مانند انگلیسی | صدای "v" | Wasser = "Vasser" |
 | تلفظ "v" مانند انگلیسی | صدای "f" | Vater = "Fater" |
 | تلفظ "j" مانند انگلیسی | صدای "y" | Ja = "Ya" |

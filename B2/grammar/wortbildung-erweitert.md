@@ -13,7 +13,7 @@
 ### Inseparable Prefixes | پیشوندهای غیرقابل جداسازی
 
 | Prefix | Meaning | Examples |
-|---|---|---|
+| --- | --- | --- |
 | **miss-** | wrong, bad | miss**verstehen** (misunderstand), miss**achten** (disregard) |
 | **ent-** | un-, de-, dis- | ent**decken** (discover), ent**lassen** (dismiss), ent**scheiden** (decide) |
 | **zer-** | apart, to pieces | zer**brechen** (break), zer**stören** (destroy), zer**legen** (disassemble) |
@@ -28,7 +28,7 @@
 ### Separable Prefixes | پیشوندهای جداشدنی
 
 | Prefix | Meaning | Examples |
-|---|---|---|
+| --- | --- | --- |
 | **ab-** | off, away | ab**fahren** (depart), ab**geben** (give away) |
 | **an-** | on, to | an**kommen** (arrive), an**fangen** (begin) |
 | **auf-** | up, open | auf**stehen** (get up), auf**machen** (open) |
@@ -43,7 +43,7 @@
 ### Verb + Suffix = Noun | فعل + پسوند = اسم
 
 | Verb | Suffix | Noun |
-|---|---|---|
+| --- | --- | --- |
 | regnen | -er | der **Regner** (rainfall) |
 | lesen | -ung | die **Lesung** (reading) |
 | hören | -er | der **Hörer** (listener) |
@@ -59,7 +59,7 @@
 ### Noun Suffixes | پسوندهای اسم
 
 | Suffix | Gender | Meaning | Examples |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | **-keit** | die (f.) | -ness, -ty | die Schön**heit** (beauty) — actually -heit |
 | **-heit** | die (f.) | -ness, -ty | die Frei**heit** (freedom), die Gesund**heit** (health) |
 | **-schaft** | die (f.) | -ship, -hood | die Freund**schaft** (friendship), die Wissenschaft (science) |
@@ -72,7 +72,7 @@
 ### Adjective → Noun | صفت → اسم
 
 | Suffix | Gender | Examples |
-|---|---|---|
+| --- | --- | --- |
 | **-er** | der (m.) | der Reich**er** (the rich one) |
 | **-ling** | der (m.) | der Deutsche → der Deutsch**ling** |
 | **-nis** | die (f.) | die Kenntnis (the known) |
@@ -84,7 +84,7 @@
 ### Adjective Suffixes | پسوندهای صفت
 
 | Suffix | Meaning | Examples |
-|---|---|---|
+| --- | --- | --- |
 | **-lich** | -ly, -ful | freund**lich** (friendly), köst**lich** (delicious) |
 | **-bar** | -able, -ible | mög**lich** (possible), trink**bar** (drinkable) |
 | **-sam** | -some, -ful | lang**sam** (slow), aufrich**tig** — actually -ig |
@@ -114,7 +114,7 @@ Linkselement + Grundwort = Kompositum
 ### Examples | مثال‌ها
 
 | Compound | Breakdown | Gender |
-|---|---|---|
+| --- | --- | --- |
 | **Handschuh** | Hand + Schuh | der (m.) — because of Schuh |
 | **Kühlschrank** | kühl + Schrank | der (m.) — because of Schrank |
 | **Staubsauger** | Staub + Sauger | der (m.) — because of Sauger |
@@ -126,7 +126,7 @@ Linkselement + Grundwort = Kompositum
 ### Complex Compounds | اسم‌های مرکب پیچیده
 
 | Compound | Breakdown | Meaning |
-|---|---|---|
+| --- | --- | --- |
 | **Geschwindigkeitsbeschränkung** | Geschwindigkeit + Beschränkung | speed limit |
 | **Arbeitsunfähigkeitsversicherung** | Arbeitsunfähigkeit + Versicherung | disability insurance |
 | **Donaudampfschifffahrtsgesellschaft** | Donau + Dampf + Schifffahrt + Gesellschaft | Danube steamship company |
@@ -137,7 +137,7 @@ Linkselement + Grundwort = Kompositum
 ## 5. Verb Derivation from Nouns | اشتقاق فعل از اسم
 
 | Noun | Verb | Meaning |
-|---|---|---|
+| --- | --- | --- |
 | die Arbeit | arbeit**en** | to work |
 | das Wasser | wasser**n** | to water |
 | die Bahn | bahn**en** | to pave |
@@ -152,7 +152,7 @@ Linkselement + Grundwort = Kompositum
 ## 6. Noun Derivation from Verbs | اشتقاق اسم از فعل
 
 | Verb | Noun | Suffix |
-|---|---|---|
+| --- | --- | --- |
 | lernen | die Lern**ung** | -ung |
 | fahren | die Fahr**t** | -t |
 | lesen | die Le**sung** | -ung |
@@ -167,7 +167,7 @@ Linkselement + Grundwort = Kompositum
 ## 7. Adjective Derivation | اشتقاق صفت
 
 | Source | Adjective | Suffix |
-|---|---|---|
+| --- | --- | --- |
 | Natur | natur**lich** | -lich |
 | Freundschaft | freundschaft**lich** | -lich |
 | Hoffnung | hoffnungs**los** | -los |
@@ -180,7 +180,7 @@ Linkselement + Grundwort = Kompositum
 ## 8. Complete Example Table | جدول مثال کامل
 
 | German | English | Persian |
-|---|---|---|
+| --- | --- | --- |
 | Die **Freundschaft** ist wichtig. | Friendship is important. | دوستی مهم است. |
 | Das ist **möglich**. | That is possible. | این ممکن است. |
 | Er ist **freundlich**. | He is friendly. | او دوستانه است. |

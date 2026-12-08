@@ -19,7 +19,7 @@ In German, adjectives change their endings depending on the **case** (Nominativ,
 **الگو:** **-e** (مفرد فاعلی) / **-en** (بقیه)
 
 | Case | Maskulin | Feminin | Neutral | Plural | فارسی |
-|------|----------|---------|---------|--------|-------|
+| ------ | ---------- | --------- | --------- | -------- | ------- |
 | Nominativ | der groß**e** Mann | die groß**e** Frau | das groß**e** Kind | die groß**en** Kinder | فاعلی |
 | Akkusativ | den groß**en** Mann | die groß**e** Frau | das groß**e** Kind | die groß**en** Kinder | مفعولی |
 | Dativ | dem groß**en** Mann | der groß**en** Frau | dem groß**en** Kind | den groß**en** Kindern | مفعول به |
@@ -28,7 +28,7 @@ In German, adjectives change their endings depending on the **case** (Nominativ,
 ### Examples / مثال‌ها:
 
 | German | English | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | **Der alte Mann** liest ein Buch. | The old man reads a book. | **مرد پیر** کتاب می‌خواند. |
 | Ich sehe **die junge Frau**. | I see the young woman. | من **زن جوان** را می‌بینم. |
 | Das ist **das neue Buch**. | That is the new book. | آن **کتاب جدید** است. |
@@ -44,7 +44,7 @@ In German, adjectives change their endings depending on the **case** (Nominativ,
 **الگو:** **-er** (مذکر فاعلی) / **-e** (مؤنث فاعلی + خنثی فاعلی/مفعولی) / **-en** (بقیه)
 
 | Case | Maskulin (ein) | Feminin (eine) | Neutral (ein) | فارسی |
-|------|----------------|----------------|---------------|-------|
+| ------ | ---------------- | ---------------- | --------------- | ------- |
 | Nominativ | ein groß**er** Mann | eine groß**e** Frau | ein groß**es** Kind | فاعلی |
 | Akkusativ | einen groß**en** Mann | eine groß**e** Frau | ein groß**es** Kind | مفعولی |
 | Dativ | einem groß**en** Mann | einer groß**en** Frau | einem groß**en** Kind | مفعول به |
@@ -53,7 +53,7 @@ In German, adjectives change their endings depending on the **case** (Nominativ,
 ### Examples / مثال‌ها:
 
 | German | English | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | Das ist **ein alter Mann**. | That is an old man. | آن **یک مرد پیر** است. |
 | Ich sehe **eine junge Frau**. | I see a young woman. | من **یک زن جوان** را می‌بینم. |
 | Das ist **ein neues Buch**. | That is a new book. | آن **یک کتاب جدید** است. |
@@ -69,7 +69,7 @@ In German, adjectives change their endings depending on the **case** (Nominativ,
 "kein" از **الگوی "ein"** پیروی می‌کند اما به جمع نیز اعمال می‌شود (جایگزین مقاله می‌شود).
 
 | Case | Maskulin | Feminin | Neutral | Plural | فارسی |
-|------|----------|---------|---------|--------|-------|
+| ------ | ---------- | --------- | --------- | -------- | ------- |
 | Nominativ | kein groß**er** Mann | kein groß**e** Frau | kein groß**es** Kind | kein**en** groß**en** Kindern | فاعلی |
 | Akkusativ | kein**en** groß**en** Mann | kein groß**e** Frau | kein groß**es** Kind | kein**en** groß**en** Kindern | مفعولی |
 | Dativ | kein**em** groß**en** Mann | kein**er** groß**en** Frau | kein**em** groß**en** Kind | kein**en** groß**en** Kindern | مفعول به |
@@ -78,7 +78,7 @@ In German, adjectives change their endings depending on the **case** (Nominativ,
 ### Examples / مثال‌ها:
 
 | German | English | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | Das ist **kein alter Mann**. | That is not an old man. | آن **یک مرد پیر نیست**. |
 | Ich habe **keine neue Wohnung**. | I don't have a new apartment. | من **آپارتمان جدیدی ندارم**. |
 | Das ist **kein gutes Buch**. | That is not a good book. | آن **کتاب خوبی نیست**. |
@@ -93,7 +93,7 @@ When there is no article, adjectives take special endings.
 وقتی مقاله‌ای وجود ندارد، صفت‌ها پایان‌های خاصی می‌گیرند.
 
 | Case | Maskulin | Feminin | Neutral | Plural | فارسی |
-|------|----------|---------|---------|--------|-------|
+| ------ | ---------- | --------- | --------- | -------- | ------- |
 | Nominativ | groß**er** Mann | groß**e** Frau | groß**es** Kind | groß**e** Kinder | فاعلی |
 | Akkusativ | groß**en** Mann | groß**e** Frau | groß**es** Kind | groß**e** Kinder | مفعولی |
 | Dativ | groß**em** Mann | groß**er** Frau | groß**em** Kind | groß**en** Kindern | مفعول به |
@@ -102,7 +102,7 @@ When there is no article, adjectives take special endings.
 ### Examples / مثال‌ها:
 
 | German | English | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | **Alter Mann** liest ein Buch. | Old man reads a book. | **مرد پیر** کتاب می‌خواند. |
 | Ich liebe **große Städte**. | I love big cities. | من **شهرهای بزرگ** را دوست دارم. |
 | Das ist **guter Kaffee**. | That is good coffee. | آن **قهوه خوب** است. |
@@ -120,7 +120,7 @@ When there is no article, adjectives take special endings.
 **ساختار:** صفت + **-er** + مقایسه
 
 | Positive | Comparative | English | فارسی |
-|----------|-------------|---------|-------|
+| ---------- | ------------- | --------- | ------- |
 | groß | groß**er** | bigger | بزرگ‌تر |
 | klein | klein**er** | smaller | کوچک‌تر |
 | schnell | schnell**er** | faster | سریع‌تر |
@@ -133,7 +133,7 @@ When there is no article, adjectives take special endings.
 ### Examples / مثال‌ها:
 
 | German | English | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | Berlin ist **größer** als München. | Berlin is bigger than Munich. | برلین **بزرگ‌تر** از مونیخ است. |
 | Das Auto ist **schneller** als das Fahrrad. | The car is faster than the bicycle. | ماشین **سریع‌تر** از دوچرخه است. |
 | Er ist **älter** als ich. | He is older than me. | او **پیرتر** از من است. |
@@ -146,7 +146,7 @@ When there is no article, adjectives take special endings.
 **ساختار:** am + صفت + **-sten** / صفت + **-ste** + اسم
 
 | Positive | Superlative | English | فارسی |
-|----------|-------------|---------|-------|
+| ---------- | ------------- | --------- | ------- |
 | groß | am groß**sten** | biggest | بزرگ‌ترین |
 | klein | am klein**sten** | smallest | کوچک‌ترین |
 | schnell | am schnell**sten** | fastest | سریع‌ترین |
@@ -157,7 +157,7 @@ When there is no article, adjectives take special endings.
 ### Examples / مثال‌ها:
 
 | German | English | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | Berlin ist **die größte** Stadt in Deutschland. | Berlin is the biggest city in Germany. | برلین **بزرگ‌ترین** شهر در آلمان است. |
 | Das ist **das schnellste** Auto. | That is the fastest car. | آن **سریع‌ترین** ماشین است. |
 | Er ist **der älteste** Schüler. | He is the oldest student. | او **پیرترین** دانش‌آموز است. |
@@ -173,7 +173,7 @@ Some adjectives can also be used as adverbs. They do NOT change form.
 بعضی صفت‌ها می‌توانند به عنوان قید نیز استفاده شوند. آنها **تغییر فرم نمی‌دهند**.
 
 | Adverb | English | فارسی | Example |
-|--------|---------|-------|---------|
+| -------- | --------- | ------- | --------- |
 | gut | well | خوب | Er spricht **gut** Deutsch. / او خوب آلمانی صحبت می‌کند. |
 | schnell | fast | سریع | Er läuft **schnell**. / او سریع می‌دود. |
 | oft | often | اغلب | Ich gehe **oft** ins Kino. / من اغلب به سینما می‌روم. |
@@ -188,7 +188,7 @@ Some adjectives can also be used as adverbs. They do NOT change form.
 ### After definite article (der/die/das):
 
 | Case | Pattern | فارسی |
-|------|---------|-------|
+| ------ | --------- | ------- |
 | Nominativ | **-e** | فاعلی |
 | Akkusativ | **-en** (m.) / **-e** (f./n.) | مفعولی |
 | Dativ | **-en** | مفعول به |
@@ -197,7 +197,7 @@ Some adjectives can also be used as adverbs. They do NOT change form.
 ### After indefinite article (ein/eine):
 
 | Case | Pattern | فارسی |
-|------|---------|-------|
+| ------ | --------- | ------- |
 | Nominativ | **-er** (m.) / **-e** (f./n.) | فاعلی |
 | Akkusativ | **-en** (m.) / **-e** (f./n.) | مفعولی |
 | Dativ | **-en** | مفعول به |
@@ -206,7 +206,7 @@ Some adjectives can also be used as adverbs. They do NOT change form.
 ### Without article:
 
 | Case | Pattern | فارسی |
-|------|---------|-------|
+| ------ | --------- | ------- |
 | Nominativ | **-er** (m.) / **-e** (f./n./pl.) | فاعلی |
 | Akkusativ | **-en** (m.) / **-e** (f./n./pl.) | مفعولی |
 | Dativ | **-em** (m./n.) / **-er** (f.) / **-en** (pl.) | مفعول به |

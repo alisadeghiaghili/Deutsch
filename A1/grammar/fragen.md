@@ -12,7 +12,7 @@
 These questions can be answered with **ja** (yes) or **nein** (no). The verb is in **position 1**.
 
 | German | English | Persian |
-|--------|---------|---------|
+| -------- | --------- | --------- |
 | **Kommst** du aus Iran? | Do you come from Iran? | از ایران آمده‌ای؟ |
 | **Ist** er Lehrer? | Is he a teacher? | او معلم است؟ |
 | **Spielen** die Kinder? | Are the children playing? | بچه‌ها بازی می‌کنند؟ |
@@ -25,7 +25,7 @@ These questions use a **question word** (Wort) and require a detailed answer. Th
 ## Question Words (W-Wörter)
 
 | Question Word | English | Persian | Example |
-|---------------|---------|---------|---------|
+| --------------- | --------- | --------- | --------- |
 | **wer** | who | چه کسی | **Wer** ist das? (آن چه کسی است؟) |
 | **was** | what | چه | **Was** machst du? (چه کار می‌کنی؟) |
 | **wo** | where | کجا | **Wo** wohnst du? (کجا زندگی می‌کنی؟) |
@@ -45,7 +45,7 @@ These questions use a **question word** (Wort) and require a detailed answer. Th
 ## Examples with Question Words
 
 | German | English | Persian |
-|--------|---------|---------|
+| -------- | --------- | --------- |
 | **Wer** ist der Mann? | Who is the man? | آن مرد کیست؟ |
 | **Was** ist das? | What is that? | آن چیست؟ |
 | **Wo** ist der Bahnhof? | Where is the station? | ایستگاه قطار کجاست؟ |
@@ -60,7 +60,7 @@ These questions use a **question word** (Wort) and require a detailed answer. Th
 ## Question Words with Prepositions
 
 | German | English | Persian |
-|--------|---------|---------|
+| -------- | --------- | --------- |
 | **Wovon** sprichst du? | What are you talking about? | درباره چه صحبت می‌کنی؟ |
 | **Woran** denkst du? | What are you thinking about? | به چه فکر می‌کنی？ |
 | **Wofür** lernst du Deutsch? | What are you learning German for? | برای چه آلمانی یاد می‌گیری؟ |
@@ -79,7 +79,7 @@ These questions use a **question word** (Wort) and require a detailed answer. Th
 این سوالات با **ja** (بله) یا **nein** (خیر) قابل پاسخ هستند. فعل در **جایگاه اول** قرار می‌گیرد.
 
 | آلمانی | انگلیسی | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | **Kommst** du aus Iran? | Do you come from Iran? | از ایران آمده‌ای؟ |
 | **Ist** er Lehrer? | Is he a teacher? | او معلم است؟ |
 
@@ -90,7 +90,7 @@ These questions use a **question word** (Wort) and require a detailed answer. Th
 ## کلمات سؤالی
 
 | کلمه سؤالی | انگلیسی | فارسی | مثال |
-|------------|---------|-------|------|
+| ------------ | --------- | ------- | ------ |
 | **wer** | who | چه کسی | **Wer** ist das? |
 | **was** | what | چه | **Was** machst du? |
 | **wo** | where | کجا | **Wo** wohnst du? |
@@ -108,7 +108,7 @@ These questions use a **question word** (Wort) and require a detailed answer. Th
 ## مثال‌ها
 
 | آلمانی | انگلیسی | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | **Wer** ist der Mann? | Who is the man? | آن مرد کیست؟ |
 | **Was** ist das? | What is that? | آن چیست؟ |
 | **Wo** ist der Bahnhof? | Where is the station? | ایستگاه قطار کجاست؟ |

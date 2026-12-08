@@ -6,7 +6,7 @@ Accuracy beats volume. A wrong gender or verb form is worse than a missing entry
 ## 1. Versioning
 
 | Field | Rule |
-|-------|------|
+| ------- | ------ |
 | Scheme | SemVer `MAJOR.MINOR.PATCH` |
 | `MINOR` | New level folders, schema changes, large verified vocabulary batches, resource packs |
 | `PATCH` | Linguistic corrections, renames, docs, CI, tooling |
@@ -29,7 +29,7 @@ Accuracy beats volume. A wrong gender or verb form is worse than a missing entry
 ### Vocabulary table (`vocabulary/words.md`)
 
 | German | English | Persian | Gender | Article | Plural | Cases |
-|--------|---------|---------|--------|---------|--------|-------|
+| -------- | --------- | --------- | -------- | --------- | -------- | ------- |
 
 - `Gender`: `Maskulin` \| `Feminin` \| `Neutral` \| `Plural` (German words, not `m./f./n.`).
 - `Article`: `der` \| `die` \| `das` \| `—`.
@@ -40,7 +40,7 @@ Accuracy beats volume. A wrong gender or verb form is worse than a missing entry
 ### Verb table (`vocabulary/verbs.md`)
 
 | German | English | Persian | Präteritum | Perfekt | Auxiliary | Class | Frame | Example |
-|--------|---------|---------|------------|---------|-----------|-------|-------|---------|
+| -------- | --------- | --------- | ------------ | --------- | ----------- | ------- | ------- | --------- |
 
 - `Class`: `reg.` \| `irr.` \| `reg. (sep)` \| `irr. (sep)` \| `refl.` — **must match** the Präteritum/Partizip shown.
 - `Frame`: e.g. `[Akk]`, `[Dat]`, `[Präp: auf+Akk]`, `—`.
@@ -55,11 +55,13 @@ Accuracy beats volume. A wrong gender or verb form is worse than a missing entry
 ## 4. Level placement (CEFR)
 
 | Topic | Default level |
-|-------|----------------|
-| Present, cases, articles, Perfekt, modals, trennbar, basic questions | A1 |
-| Präteritum of common verbs, Nebensätze, Relativsätze, adjective declension | A2 |
-| Passiv, Konjunktiv II (wishes/politeness), Konjunktiv I (Indirekte Rede), Wortbildung, Idiome | B1 |
+| ------- | ---------------- |
+| Present, cases (Nom/Akk/Dat; Genitiv intro), articles, Perfekt, modals, trennbar, basic questions, Adjektivdeklination (basic) | A1 |
+| Präteritum of common verbs, Nebensätze, Relativsätze, Wechselpräpositionen, Adjektivdeklination (erweitert), Passiv (intro), Konjunktiv II (intro: wishes/politeness), Infinitiv mit zu | A2 |
+| N-Deklination, Zeitformen incl. Futur II, Konjunktiv I (Indirekte Rede), Konjunktiv II (extended/irreal past), Passiv (extended), Wortbildung, Idiome | B1 |
 | Complex Passiv, extended Konjunktiv I/II, Stilistik, Textstrukturen, formal correspondence | B2 |
+
+- A topic may appear at several levels (intro → extended); the table names the level where it is **introduced**. Introductory files may sit one folder below the default level; extended files sit at or above it.
 
 - Content **far above** the folder level (e.g. Epistemologie, Ontologie in B2 general lists) is out of scope unless marked as `stretch`.
 - Flashcards for a level must match that level, not A1 survival phrases under B1.

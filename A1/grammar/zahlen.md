@@ -8,7 +8,7 @@
 ## Numbers 0-20
 
 | Number | German | Persian |
-|--------|--------|---------|
+| -------- | -------- | --------- |
 | 0 | **null** | صفر |
 | 1 | **eins** | یک |
 | 2 | **zwei** | دو |
@@ -34,6 +34,7 @@
 ## Numbers 21-99 (Compound)
 
 Format: **unit + und + ten**
+
 - 21 = **einundzwanzig** (یک و بیست)
 - 32 = **zweiunddreißig** (دو و سی)
 - 45 = **fünfundvierzig** (پنج و چهل)
@@ -43,7 +44,7 @@ Format: **unit + und + ten**
 ## Tens
 
 | Number | German | Persian |
-|--------|--------|---------|
+| -------- | -------- | --------- |
 | 10 | zehn | ده |
 | 20 | zwanzig | بیست |
 | 30 | dreißig | سی |
@@ -57,7 +58,7 @@ Format: **unit + und + ten**
 ## Hundreds
 
 | Number | German | Persian |
-|--------|--------|---------|
+| -------- | -------- | --------- |
 | 100 | **hundert** | صد |
 | 200 | **zweihundert** | دویست |
 | 300 | **dreihundert** | سیصد |
@@ -72,7 +73,7 @@ Format: **unit + und + ten**
 ## Ordinal Numbers (Ordinalzahlen)
 
 | Number | German | English | Persian |
-|--------|--------|---------|---------|
+| -------- | -------- | --------- | --------- |
 | 1. | **erste** | first | اول |
 | 2. | **zweite** | second | دوم |
 | 3. | **dritte** | third | سوم |
@@ -95,7 +96,7 @@ Format: **unit + und + ten**
 ## Rules for Ordinals
 
 | Rule | Example |
-|------|---------|
+| ------ | --------- |
 | 1.-19: add **-te** | dritte, vierte, fünfte |
 | 20+: add **-ste** | zwanzigste, dreißigste |
 | Exceptions: erste (1st), dritte (3rd), siebte (7th), achte (8th) | irregular forms |
@@ -103,7 +104,7 @@ Format: **unit + und + ten**
 ## Example Sentences
 
 | German | English | Persian |
-|--------|---------|---------|
+| -------- | --------- | --------- |
 | Ich bin **25** Jahre alt. | I am 25 years old. | من ۲۵ ساله هستم. |
 | Er kommt aus dem **12.** Stock. | He comes from the 12th floor. | او از طبقه ۱۲ آمده. |
 | Das kostet **30** Euro. | That costs 30 euros. | آن ۳۰ یورو هزینه دارد. |
@@ -118,7 +119,7 @@ Format: **unit + und + ten**
 ## اعداد ۰ تا ۲۰
 
 | عدد | آلمانی | فارسی |
-|------|--------|-------|
+| ------ | -------- | ------- |
 | 0 | **null** | صفر |
 | 1 | **eins** | یک |
 | 2 | **zwei** | دو |
@@ -144,6 +145,7 @@ Format: **unit + und + ten**
 ## اعداد ۲۱ تا ۹۹ (ترکیبی)
 
 قالب: **یکان + und + ده‌ها**
+
 - 21 = **einundzwanzig** (یک و بیست)
 - 32 = **zweiunddreißig** (دو و سی)
 - 45 = **fünfundvierzig** (پنج و چهل)
@@ -151,7 +153,7 @@ Format: **unit + und + ten**
 ## ده‌ها
 
 | عدد | آلمانی | فارسی |
-|------|--------|-------|
+| ------ | -------- | ------- |
 | 10 | zehn | ده |
 | 20 | zwanzig | بیست |
 | 30 | dreißig | سی |
@@ -165,7 +167,7 @@ Format: **unit + und + ten**
 ## صدها
 
 | عدد | آلمانی | فارسی |
-|------|--------|-------|
+| ------ | -------- | ------- |
 | 100 | **hundert** | صد |
 | 200 | **zweihundert** | دویست |
 | 300 | **dreihundert** | سیصد |
@@ -175,7 +177,7 @@ Format: **unit + und + ten**
 ## اعداد ترتیبی
 
 | عدد | آلمانی | انگلیسی | فارسی |
-|------|--------|---------|-------|
+| ------ | -------- | --------- | ------- |
 | 1. | **erste** | first | اول |
 | 2. | **zweite** | second | دوم |
 | 3. | **dritte** | third | سوم |
@@ -188,7 +190,7 @@ Format: **unit + und + ten**
 ## قوانین اعداد ترتیبی
 
 | قانون | مثال |
-|--------|------|
+| -------- | ------ |
 | ۱-۱۹: **-te** اضافه کنید | dritte, vierte, fünfte |
 | ۲۰+: **-ste** اضافه کنید | zwanzigste, dreißigste |
 | استثناها: erste (اول)، dritte (سوم)، siebte (هفتم)، achte (هشتم) | فرم‌های نامنظم |
@@ -196,7 +198,7 @@ Format: **unit + und + ten**
 ## مثال‌ها
 
 | آلمانی | انگلیسی | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | Ich bin **25** Jahre alt. | I am 25 years old. | من ۲۵ ساله هستم. |
 | Das kostet **30** Euro. | That costs 30 euros. | آن ۳۰ یورو هزینه دارد. |
 | Ich wohne im **dritten** Stock. | I live on the third floor. | در طبقه سوم زندگی می‌کنم. |

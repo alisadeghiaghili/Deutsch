@@ -26,22 +26,22 @@ With separable prefix verbs, "zu" goes **between** the prefix and the stem.
 با فعل‌های پیشوندی جداشدنی، "zu" بین پیشوند و بن قرار می‌گیرد.
 
 | Verb | Meaning | فارسی | Infinitiv mit zu |
-|------|---------|-------|------------------|
+| ------ | --------- | ------- | ------------------ |
 | anfangen | to start | شروع کردن | **anzufangen** |
 | aufhören | to stop | متوقف شدن | **aufzuhören** |
 | anrufen | to call | زنگ زدن | **anzurufen** |
 | ausmachen | to turn off | خاموش کردن | **auszumachen** |
 | einkaufen | to shop | خرید کردن | **einzukaufen** |
 | fernsehen | to watch TV | تلویزیون دیدن | **fernzusehen** |
-|回头回头回头**回头** |回头 | | |
-|回头**回头** |回头 | | |
-|回头**回头** |回头 | | |
-|回头**回头** |回头 | | |
+| 回头回头回头**回头** | 回头 | | |
+| 回头**回头** | 回头 | | |
+| 回头**回头** | 回头 | | |
+| 回头**回头** | 回头 | | |
 
 ### Examples / مثال‌ها:
 
 | German | English | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | Ich fange **anzufangen** an. | I am starting to start. | من دارم شروع می‌کنم. |
 | Er hört **aufzuhören** auf. | He is stopping to stop. | او دارد متوقف می‌شود. |
 | Ich versuche, Deutsch **zu lernen**. | I am trying to learn German. | من دارم تلاش می‌کنم آلمانی یاد بگیرم. |
@@ -49,7 +49,7 @@ With separable prefix verbs, "zu" goes **between** the prefix and the stem.
 **Full sentences with separable prefix verbs:**
 
 | German | English | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | Ich fange **an**, Deutsch **zu lernen**. | I am starting to learn German. | من دارم شروع می‌کنم آلمانی یاد بگیرم. |
 | Er hört **auf**, zu rauchen. | He stops smoking. | او سیگار کشیدن را متوقف می‌کند. |
 | Ich rufe **an**, um nachzufragen. | I call to ask. | من زنگ می‌زنم تا بپرسم. |
@@ -65,7 +65,7 @@ With inseparable prefix verbs, "zu" goes **before** the entire verb.
 با فعل‌های پیشوندی جدا نشدنی، "zu" **قبل** از کل فعل قرار می‌گیرد.
 
 | Verb | Meaning | فارسی | Infinitiv mit zu |
-|------|---------|-------|------------------|
+| ------ | --------- | ------- | ------------------ |
 | beginnen | to begin | شروع کردن | **zu beginnen** |
 | bekommen | to receive | دریافت کردن | **zu bekommen** |
 | erklären | to explain | توضیح دادن | **zu erklären** |
@@ -77,7 +77,7 @@ With inseparable prefix verbs, "zu" goes **before** the entire verb.
 ### Examples / مثال‌ها:
 
 | German | English | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | Ich versuche, das **zu verstehen**. | I'm trying to understand that. | من دارم تلاش می‌کنم آن را بفهمم. |
 | Er fängt **zu reden** an. | He starts talking. | او شروع به صحبت کردن می‌کند. |
 | Kannst du mir **zu erklären**, was passiert ist? | Can you explain to me what happened? | می‌توانی به من توضیح دهی چه اتفاقی افتاد؟ |
@@ -93,7 +93,7 @@ When an adjective describes a situation, we can use "zu + Infinitiv."
 ### Common patterns / الگوهای رایج:
 
 | Pattern | English | فارسی | Example |
-|---------|---------|-------|---------|
+| --------- | --------- | ------- | --------- |
 | Es ist wichtig, zu... | It is important to... | مهم است که... | Es ist wichtig, Deutsch **zu lernen**. |
 | Es ist schwierig, zu... | It is difficult to... | سخت است که... | Es ist schwierig, früh **aufzustehen**. |
 | Es ist leicht, zu... | It is easy to... | آسان است که... | Es ist leicht, das **zu verstehen**. |
@@ -105,7 +105,7 @@ When an adjective describes a situation, we can use "zu + Infinitiv."
 ### Examples / مثال‌ها:
 
 | German | English | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | Es ist wichtig, früh **aufzustehen**. | It is important to get up early. | مهم است زود بیدار شوی. |
 | Es ist schwierig, Deutsch **zu lernen**. | It is difficult to learn German. | یادگیری آلمانی سخت است. |
 | Es ist schön, Sie **zu sehen**. | It is nice to see you. | دیدنتان خوب است. |
@@ -121,7 +121,7 @@ Some expressions use "haben" + "zu" to express obligation.
 بعضی عبارات از "haben" + "zu" برای بیان الزام استفاده می‌کنند.
 
 | German | English | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | Ich habe viel **zu tun**. | I have a lot to do. | من کار زیادی دارم. |
 | Ich habe nichts **zu sagen**. | I have nothing to say. | من چیزی برای گفتن ندارم. |
 | Ich habe viel **zu lernen**. | I have a lot to learn. | من چیز زیادی برای یاد گرفتن دارم. |
@@ -137,7 +137,7 @@ Some verbs express intention and are followed by "zu + Infinitiv."
 بعضی فعل‌ها قصد را بیان می‌کنند و با "zu + مصدر" دنبال می‌شوند.
 
 | Verb | Meaning | فارسی | Example |
-|------|---------|-------|---------|
+| ------ | --------- | ------- | --------- |
 | versuchen | to try | تلاش کردن | Ich versuche, Deutsch **zu lernen**. |
 | vergessen | to forget | فراموش کردن | Ich vergesse, dich **anzurufen**. |
 | aufhören | to stop | متوقف شدن | Er hört auf, zu rauchen. |
@@ -147,7 +147,7 @@ Some verbs express intention and are followed by "zu + Infinitiv."
 ### Examples / مثال‌ها:
 
 | German | English | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | Ich versuche, pünktlich **zu sein**. | I try to be on time. | من تلاش می‌کنم سروقت باشم. |
 | Er vergisst, sein Buch **mitzunehmen**. | He forgets to take his book. | او فراموش می‌کند کتابش را ببرد. |
 | Ich höre auf, zu rauchen. | I stop smoking. | من سیگار کشیدن را متوقف می‌کنم. |
@@ -162,7 +162,7 @@ Some verbs express intention and are followed by "zu + Infinitiv."
 **"um...zu"** **هدف** را بیان می‌کند (چرا کاری را انجام می‌دهید). همیشه دو فاعل متفاوت نیاز دارد.
 
 | German | English | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | Ich gehe früh, **um** pünktlich **zu** sein. | I go early in order to be on time. | زود می‌روم به منظور سروقت بودن. |
 | Sie lernt Deutsch, **um** in Deutschland **zu** arbeiten. | She learns German in order to work in Germany. | او آلمانی یاد می‌گیرد به منظور کار کردن در آلمان. |
 | Er spart Geld, **um** ein Auto **zu** kaufen. | He saves money in order to buy a car. | او پول پس‌انداز می‌کند به منظور خریدن ماشین. |
@@ -172,14 +172,14 @@ Some verbs express intention and are followed by "zu + Infinitiv."
 ## 7. Sentence Structure with Infinitiv mit zu / ترتیب جمله با مصدر با zu
 
 | Component | Position | Example |
-|-----------|----------|---------|
+| ----------- | ---------- | --------- |
 | Main clause | Position 2 (verb) | Ich **versuche**,... |
 | Infinitiv mit zu | End of sentence | ...Deutsch **zu lernen**. |
 
 ### Full examples / مثال‌های کامل:
 
 | German | English | فارسی |
-|--------|---------|-------|
+| -------- | --------- | ------- |
 | Ich **habe** vor, nächstes Jahr nach Deutschland **zu fahren**. | I plan to go to Germany next year. | من قصد دارم سال بعد به آلمان بروم. |
 | Er **möchte** gerne Englisch **sprechen**. | He would like to speak English. | او دوست دارد انگلیسی صحبت کند. |
 | Sie **hat** keine Zeit, ins Kino **zu gehen**. | She has no time to go to the cinema. | او وقت ندارد به سینما برود. |
@@ -191,7 +191,7 @@ Some verbs express intention and are followed by "zu + Infinitiv."
 ## 8. Summary / خلاصه
 
 | Usage | Structure | Example | فارسی |
-|-------|-----------|---------|-------|
+| ------- | ----------- | --------- | ------- |
 | After separable verbs | prefix + zu + stem | anzufangen | شروع کردن |
 | After inseparable verbs | zu + verb | zu beginnen | شروع کردن |
 | After adjectives | Es ist + Adj., zu... | Es ist wichtig, zu lernen. | مهم است یاد بگیری. |

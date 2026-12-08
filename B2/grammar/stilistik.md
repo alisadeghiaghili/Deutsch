@@ -13,7 +13,7 @@
 ### Comparison Table | جدول مقایسه
 
 | Feature | Formal (RFormell) | Informal (Umgangssprache) |
-|---|---|---|
+| --- | --- | --- |
 | **Pronoun** | Sie | du / ihr |
 | **Verb position** | Standard (V2) | Flexible, sometimes V-final |
 | **Vocabulary** | Hochdeutsch | Dialekt, slang |
@@ -47,7 +47,7 @@ Informal:  Hallo Herr Müller, ich schreibe wegen...
 ### Key Features | ویژگی‌های کلیدی
 
 | Feature | Example |
-|---|---|
+| --- | --- |
 | **Passive voice** | Die Ergebnisse **wurden analysiert**. |
 | **Nominalization** | Die **Untersuchung** der Daten ergab... |
 | **Complex sentence** | Im Rahmen dieser Studie, die sich mit der Frage beschäftigt, ob... |
@@ -58,7 +58,7 @@ Informal:  Hallo Herr Müller, ich schreibe wegen...
 ### Academic Phrases | عبارات دانشگاهی
 
 | German | English | Persian |
-|---|---|---|
+| --- | --- | --- |
 | Es ist davon auszugehen, dass... | It is to be assumed that... | فرض بر این است که... |
 | Die Ergebnisse zeigen, dass... | The results show that... | نتایج نشان می‌دهد که... |
 | Im Vergleich zu... | In comparison to... | در مقایسه با... |
@@ -76,7 +76,7 @@ Informal:  Hallo Herr Müller, ich schreibe wegen...
 ### Key Features | ویژگی‌های کلیدی
 
 | Feature | Example |
-|---|---|
+| --- | --- |
 | **Short sentences** | Die Regierung handelt. Sofort. |
 | **Present tense** | Der Minister **sagt**, er **sei** unschuldig. |
 | **Konjunktiv I** | Er sagt, er **habe** nichts gewusst. |
@@ -87,7 +87,7 @@ Informal:  Hallo Herr Müller, ich schreibe wegen...
 ### Journalistic Phrases | عبارات روزنامه‌نگاری
 
 | German | English | Persian |
-|---|---|---|
+| --- | --- | --- |
 | Laut Augenzeugen... | According to eyewitnesses... | طبق شاهدان عینی... |
 | Wie die Zeitung berichtet... | As the newspaper reports... | طبق گزارش روزنامه... |
 | Der Minister teilte mit... | The minister announced... | وزیر اعلام کرد... |
@@ -104,7 +104,7 @@ Informal:  Hallo Herr Müller, ich schreibe wegen...
 ### Key Features | ویژگی‌های کلیدی
 
 | Feature | Example |
-|---|---|
+| --- | --- |
 | **Konjunktiv II** | Wenn ich ein Vöglein wär'... |
 | **Metaphor** | Das Leben ist ein Traum. |
 | **Inversion** | Groß war der Garten. |
@@ -114,7 +114,7 @@ Informal:  Hallo Herr Müller, ich schreibe wegen...
 ### Literary Phrases | عبارات ادبی
 
 | German | English | Persian |
-|---|---|---|
+| --- | --- | --- |
 | Es war einmal... | Once upon a time... | روزی روزگاری... |
 | Der Sommer neigte sich dem Ende zu. | Summer was drawing to a close. | تابستان به پایان خود نزدیک می‌شد. |
 | Stille durchdrang den Raum. | Silence pervaded the room. | سکوت فضا را فرا گرفته بود. |
@@ -131,7 +131,7 @@ Informal:  Hallo Herr Müller, ich schreibe wegen...
 ### When to Switch | چه زمانی تغییر دهیم
 
 | Situation | Register | Example |
-|---|---|---|
+| --- | --- | --- |
 | Job interview | Very formal | Ich bewerbe mich um die Stelle als... |
 | Business meeting | Formal | Ich möchte Ihnen die Ergebnisse vorstellen. |
 | Talking to colleagues | Semi-formal | Ich wollte euch kurz über die Ergebnisse informieren. |
@@ -144,7 +144,7 @@ Informal:  Hallo Herr Müller, ich schreibe wegen...
 ### Signal Words for Each Register | کلمات سیگنال هر سبک
 
 | Register | Signal Words |
-|---|---|
+| --- | --- |
 | **Very formal** | sehr geehrte, hiermit, beabsichtigen, gestatten Sie |
 | **Formal** | gerne, möchte, können Sie, bitte |
 | **Semi-formal** | ich wollte, kurz, mal, obwohl |
@@ -157,7 +157,7 @@ Informal:  Hallo Herr Müller, ich schreibe wegen...
 ## 6. Summary Table | جدول خلاصه
 
 | Style | Key Feature | Example Sentence |
-|---|---|---|
+| --- | --- | --- |
 | **Formal** | Sie, complete sentences | Ich möchte Sie bitten, das Dokument zu prüfen. |
 | **Informal** | du, contractions | Kannst du mal das Dokument anschauen? |
 | **Academic** | Passive, nominalization | Die Daten wurden im Rahmen einer Studie analysiert. |

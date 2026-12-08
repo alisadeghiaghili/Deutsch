@@ -1,13 +1,15 @@
 # B2 Anki Complete Deck — Comprehensive German B2 Flashcards
+
 # این فایل شامل تمام فلش‌کارت‌های B2 آلمانی است
 
 ---
 
 ## 📚 B2 Vocabulary Categories
+
 ### موضوعات واژگان B2
 
 | # | German | English | Persian | Category |
-|---|--------|---------|---------|----------|
+| --- | -------- | --------- | --------- | ---------- |
 | 1 | die Auswirkung | effect, impact | تأثیر، پیامد | Abstract |
 | 2 | die Verantwortung | responsibility | مسئولیت | Abstract |
 | 3 | die Entwicklung | development | توسعه، پیشرفت | Abstract |
@@ -27,11 +29,13 @@
 ---
 
 ## 🔄 B2 Verb Conjugations
+
 ### صرف افعال B2
 
 ### Modal Verbs (Past & Present)
+
 | Verb | Meaning | Persian | Präteritum | Perfekt |
-|------|---------|---------|------------|---------|
+| ------ | --------- | --------- | ------------ | --------- |
 | müssen | must, have to | باید | musste | hat gemusst |
 | können | can, be able to | می‌توانم | konnte | hat gekonnt |
 | dürfen | may, be allowed to | اجازه داشتن | durfte | hat gedurft |
@@ -40,8 +44,9 @@
 | mögen | like to | دوست داشتن | mochte | hat gemocht |
 
 ### Separable Verbs (Advanced)
+
 | Verb | Meaning | Persian | Präteritum | Perfekt |
-|------|---------|---------|------------|---------|
+| ------ | --------- | --------- | ------------ | --------- |
 | teilnehmen | participate | شرکت کردن | nahm teil | hat teilgenommen |
 | stattfinden | take place | برگزار شدن | fand statt | hat stattgefunden |
 | zurückkehren | return | بازگشتن | kehrte zurück | ist zurückgekehrt |
@@ -50,8 +55,9 @@
 | auslösen | trigger | ایجاد کردن | löste aus | hat ausgelöst |
 
 ### Inseparable Verbs
+
 | Verb | Meaning | Persian | Präteritum | Perfekt |
-|------|---------|---------|------------|---------|
+| ------ | --------- | --------- | ------------ | --------- |
 | entscheiden | decide | تصمیم گرفتن | entschied | hat entschieden |
 | beginnen | begin | شروع کردن | begann | hat begonnen |
 | gehören | belong | تعلق داشتن | gehörte | hat gehört |
@@ -61,11 +67,13 @@
 ---
 
 ## 📝 B2 Grammar Rules
+
 ### قواعد دستوری B2
 
 ### Konjunktiv II (Advanced)
+
 | Rule | Example | Persian |
-|------|---------|---------|
+| ------ | --------- | --------- |
 | Würde + Infinitiv (substitute for Präteritum) | Ich würde reisen, wenn... | سفر می‌کردم اگر... |
 | Hätte + Partizip II (irreal past) | Ich hätte das gemacht | آن را انجام داده بودم |
 | Könnte + Infinitiv (possibility) | Das könnte stimmen | ممکن است درست باشد |
@@ -73,8 +81,9 @@
 | conditional sentences | Wenn ich Zeit hätte, würde ich lesen | اگر وقت داشتم، می‌خواندم |
 
 ### Passiv (Complex)
+
 | Rule | Example | Persian |
-|------|---------|---------|
+| ------ | --------- | --------- |
 | Passiv Präsens | Das Buch wird gelesen | کتاب خوانده می‌شود |
 | Passiv Perfekt | Das Buch ist gelesen worden | کتاب خوانده شده است |
 | Passiv Futur | Das Buch wird gelesen werden | کتاب خوانده خواهد شد |
@@ -82,8 +91,9 @@
 | Zustandspassiv (stative) | Die Stadt ist gebaut | شهر ساخته شده است |
 
 ### Word Formation
+
 | Rule | Example | Persian |
-|------|---------|---------|
+| ------ | --------- | --------- |
 | Verben → Nomen (nominalization) | die Entwicklung (from entwickeln) | توسعه (از توسعه دادن) |
 | Adjektiv → Nomen | die Größe (from groß) | بزرگی (از بزرگ) |
 | Verben → Adjektiv | lesbar (from lesen) | خواندنی (از خواندن) |
@@ -93,11 +103,13 @@
 ---
 
 ## 💬 B2 Phrases
+
 ### عبارات B2
 
 ### Academic Writing
+
 | # | German | English | Persian |
-|---|--------|---------|---------|
+| --- | -------- | --------- | --------- |
 | 1 | Es ist erwähnenswert, dass... | It is worth mentioning that... | ارزش ذکر کردن دارد که... |
 | 2 | Im Vergleich zu... | In comparison with... | در مقایسه با... |
 | 3 | Daraus lässt sich schließen, dass... | It can be concluded that... | می‌توان نتیجه گرفت که... |
@@ -105,8 +117,9 @@
 | 5 | Die Ergebnisse deuten darauf hin, dass... | The results indicate that... | نتایج نشان می‌دهد که... |
 
 ### Job Interview
+
 | # | German | English | Persian |
-|---|--------|---------|---------|
+| --- | -------- | --------- | --------- |
 | 1 | Ich bringe Erfahrung in... mit | I bring experience in... | تجربه‌ای در... دارم |
 | 2 | Meine Stärken sind... | My strengths are... | نقاط قوت من... هستند |
 | 3 | Ich bin teamfähig | I am a team player | من یک بازیکن تیمی هستم |
@@ -116,10 +129,11 @@
 ---
 
 ## 🔢 Numbers & Quantities (B2)
+
 ### اعداد و مقادیر B2
 
 | German | English | Persian |
-|--------|---------|---------|
+| -------- | --------- | --------- |
 | die Mehrheit | majority | اکثریت |
 | die Minderheit | minority | اقلیت |
 | der Durchschnitt | average | میانگین |
@@ -136,10 +150,11 @@
 ---
 
 ## 🎯 B2 Text Structure Markers
+
 ### نشانگرهای ساختار متن B2
 
 | German | English | Persian |
-|--------|---------|---------|
+| -------- | --------- | --------- |
 | Einerseits... andererseits... | On the one hand... on the other hand... | از یک سو... از سوی دیگر... |
 | Zwar... aber... | Granted... but... | البته... اما... |
 | Nachdem... | After... | بعد از اینکه... |
@@ -154,10 +169,11 @@
 ---
 
 ## 📊 B2 Collocations (Fixed Expressions)
+
 ### ترکیب‌های ثابت B2
 
 | German | English | Persian |
-|--------|---------|---------|
+| -------- | --------- | --------- |
 | eine Entscheidung treffen | make a decision | تصمیم گرفتن |
 | eine Frage stellen | ask a question | سؤال پرسیدن |
 | Fortschritte machen | make progress | پیشرفت کردن |
@@ -177,10 +193,11 @@
 ---
 
 ## 🎭 B2 Register & Style Markers
+
 ### نشانگرهای سبک B2
 
 | German | English | Persian |
-|--------|---------|---------|
+| -------- | --------- | --------- |
 | man (impersonal) | one (impersonal) | آدم، انسان |
 | es sei denn... | unless... | مگر اینکه... |
 | es sei denn, dass... | unless... | مگر اینکه... |
@@ -196,11 +213,13 @@
 ---
 
 ## 🔤 B2 Suffixes & Prefixes
+
 ### پیشوندها و پسوندهای B2
 
 ### Common Noun Suffixes
+
 | Suffix | Meaning | Example | Persian |
-|--------|---------|---------|---------|
+| -------- | --------- | --------- | --------- |
 | -keit | quality/state | die Möglichkeit | امکان |
 | -heit | quality/state | die Gesundheit | سلامتی |
 | -ung | action/result | die Entwicklung | توسعه |
@@ -210,8 +229,9 @@
 | -ling | person (diminutive) | der Findling | یافته |
 
 ### Common Verb Prefixes
+
 | Prefix | Meaning | Example | Persian |
-|--------|---------|---------|---------|
+| -------- | --------- | --------- | --------- |
 | ent- | removal/release | entfernen | حذف کردن |
 | ver- | change/intensify | verändern | تغییر دادن |
 | er- | achievement | erreichen | رسیدن به |
@@ -223,10 +243,11 @@
 ---
 
 ## 📋 B2 Reading Strategies
+
 ### راهکارهای خواندن B2
 
 | Strategy | English | Persian |
-|----------|---------|---------|
+| ---------- | --------- | --------- |
 | Lesen Sie zuerst die Überschrift | Read the title first | ابتدا عنوان را بخوانید |
 | Identifizieren Sie das Hauptthema | Identify the main topic | موضوع اصلی را شناسایی کنید |
 | Achten Sie auf Signalwörter | Pay attention to signal words | به کلمات سیگنال توجه کنید |
@@ -238,10 +259,11 @@
 ---
 
 ## 🗣️ B2 Speaking Strategies
+
 ### راهکارهای مکالمه B2
 
 | Strategy | German | English | Persian |
-|----------|--------|---------|---------|
+| ---------- | -------- | --------- | --------- |
 | Agreeing | Ich stimme Ihnen vollkommen zu | I completely agree | کاملاً موافقم |
 | Disagreeing | Ich bin anderer Meinung | I have a different opinion | نظر متفاوتی دارم |
 | Clarifying | Meinen Sie...? | Do you mean...? | منظور شما... است؟ |
@@ -254,6 +276,7 @@
 ---
 
 ## 📊 B2 Statistics
+
 - Total Flashcards: 150+
 - Vocabulary Items: 60+
 - Verb Conjugations: 40+
@@ -263,6 +286,7 @@
 ---
 
 ## 🎯 Study Recommendations
+
 ### پیشنهادات مطالعه
 
 1. **Daily Practice**: Review 10-15 flashcards daily

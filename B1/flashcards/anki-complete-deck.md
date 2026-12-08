@@ -3,6 +3,7 @@
 ## How to Use This Deck / Wie man dieses Deck verwendet
 
 This deck is designed for Anki import. Use the corresponding TSV files:
+
 - `vocabulary-anki.tsv` - Nouns and vocabulary
 - `verbs-anki.tsv` - Verbs with conjugations
 - `grammar-anki.tsv` - Grammar rules
@@ -15,8 +16,9 @@ This deck is designed for Anki import. Use the corresponding TSV files:
 ### Topic Areas / Themengebiete
 
 #### 1. Work & Career / Beruf und Karriere
+
 | German | English | Persian |
-|--------|---------|---------|
+| -------- | --------- | --------- |
 | der Bewerber | applicant | متقاضی |
 | die Bewerbung | application | درخواست |
 | der Lebenslauf | CV / resume | رزومه |
@@ -29,8 +31,9 @@ This deck is designed for Anki import. Use the corresponding TSV files:
 | die Vollzeit | full-time | تمام وقت |
 
 #### 2. Health & Body / Gesundheit und Körper
+
 | German | English | Persian |
-|--------|---------|---------|
+| -------- | --------- | --------- |
 | die Untersuchung | examination | معاینه |
 | die Diagnose | diagnosis | تشخیص |
 | die Behandlung | treatment | درمان |
@@ -43,8 +46,9 @@ This deck is designed for Anki import. Use the corresponding TSV files:
 | die Nebenwirkung | side effect | عارضه جانبی |
 
 #### 3. Education & University / Bildung und Universität
+
 | German | English | Persian |
-|--------|---------|---------|
+| -------- | --------- | --------- |
 | die Vorlesung | lecture | سخنرانی / درس |
 | die Übung | exercise / tutorial | تمرین |
 | die Klausur | exam | امتحان |
@@ -57,8 +61,9 @@ This deck is designed for Anki import. Use the corresponding TSV files:
 | die Frist | deadline | مهلت |
 
 #### 4. Travel & Culture / Reisen und Kultur
+
 | German | English | Persian |
-|--------|---------|---------|
+| -------- | --------- | --------- |
 | die Sehenswürdigkeit | sightseeing attraction | جاذبه گردشگری |
 | die Übernachtung | overnight stay | اقامت شبانه |
 | die Reiseleitung | travel guide | راهنمای سفر |
@@ -71,8 +76,9 @@ This deck is designed for Anki import. Use the corresponding TSV files:
 | die Einreise | entry | ورود |
 
 #### 5. Technology & Media / Technologie und Medien
+
 | German | English | Persian |
-|--------|---------|---------|
+| -------- | --------- | --------- |
 | das Smartphone | smartphone | گوشی هوشمند |
 | die App | application | اپلیکیشن |
 | das Internet | internet | اینترنت |
@@ -85,8 +91,9 @@ This deck is designed for Anki import. Use the corresponding TSV files:
 | die Verbindung | connection | اتصال |
 
 #### 6. Environment & Nature / Umwelt und Natur
+
 | German | English | Persian |
-|--------|---------|---------|
+| -------- | --------- | --------- |
 | die Umweltverschmutzung | pollution | آلودگی |
 | die Erderwärmung | global warming | گرمایش جهانی |
 | die Wiederverwertung | recycling | بازیافت |
@@ -99,8 +106,9 @@ This deck is designed for Anki import. Use the corresponding TSV files:
 | die Überschwemmung | flood | سیل |
 
 #### 7. Relationships & Feelings / Beziehungen und Gefühle
+
 | German | English | Persian |
-|--------|---------|---------|
+| -------- | --------- | --------- |
 | die Beziehung | relationship | رابطه |
 | die Vertrauen | trust | اعتماد |
 | die Eifersucht | jealousy | حسادت |
@@ -113,8 +121,9 @@ This deck is designed for Anki import. Use the corresponding TSV files:
 | die Hoffnung | hope | امید |
 
 #### 8. Society & Politics / Gesellschaft und Politik
+
 | German | English | Persian |
-|--------|---------|---------|
+| -------- | --------- | --------- |
 | die Demokratie | democracy | دموکراسی |
 | die Wahl | election | انتخابات |
 | die Partei | party | حزب |
@@ -133,7 +142,7 @@ This deck is designed for Anki import. Use the corresponding TSV files:
 ### Modal Verbs at B1 / Modalverben auf B1
 
 | German | English | Persian | Präteritum | Perfekt |
-|--------|---------|---------|------------|---------|
+| -------- | --------- | --------- | ------------ | --------- |
 | müssen | must | باید | musste | hat gemusst |
 | können | can | می‌توانم | konnte | hat gekonnt |
 | dürfen | may | مجازم | durfte | hat gedurft |
@@ -144,7 +153,7 @@ This deck is designed for Anki import. Use the corresponding TSV files:
 ### Separable Verbs at B1 / Trennbare Verben auf B1
 
 | German | English | Persian |
-|--------|---------|---------|
+| -------- | --------- | --------- |
 | anrufen | to call | زنگ زدن |
 | ausgeben | to spend | خرج کردن |
 | einladen | to invite | دعوت کردن |
@@ -159,7 +168,7 @@ This deck is designed for Anki import. Use the corresponding TSV files:
 ### Reflexive Verbs at B1 / Reflexive Verben auf B1
 
 | German | English | Persian |
-|--------|---------|---------|
+| -------- | --------- | --------- |
 | sich freuen | to be happy | خوشحال بودن |
 | sich ärgern | to be annoyed | عصبانی بودن |
 | sich erinnern | to remember | به یاد آوردن |
@@ -174,15 +183,18 @@ This deck is designed for Anki import. Use the corresponding TSV files:
 ### 1. Konjunktiv II (Subjunctive II) / Konjunktiv II (شرطی)
 
 **Formation:**
+
 - Regular: würde + Infinitiv
 - Irregular: special forms (hätte, wäre, könnte, etc.)
 
 **Examples:**
+
 - Wenn ich reich wäre, würde ich reisen. (If I were rich, I would travel.)
 - Ich hätte gern ein Auto. (I would like a car.)
 - Er könnte uns helfen. (He could help us.)
 
 **Usage:**
+
 - Wishes (Wenn ich... hätte/wäre...)
 - Polite requests (Könnten Sie mir helfen?)
 - Hypothetical situations
@@ -191,14 +203,17 @@ This deck is designed for Anki import. Use the corresponding TSV files:
 ### 2. Passiv (Passive Voice) / Passiv (Voice)
 
 **Formation:**
+
 - werden + Partizip II
 
 **Tenses:**
+
 - Present: Das Buch wird gelesen. (The book is being read.)
 - Past: Das Buch wurde gelesen. (The book was read.)
 - Perfect: Das Buch ist gelesen worden. (The book has been read.)
 
 **Examples:**
+
 - Die Brücke wurde 1990 gebaut. (The bridge was built in 1990.)
 - Hier wird Deutsch gesprochen. (German is spoken here.)
 - Das Auto wird repariert. (The car is being repaired.)
@@ -206,12 +221,14 @@ This deck is designed for Anki import. Use the corresponding TSV files:
 ### 3. Relativsätze (Relative Clauses) / Relativsätze
 
 **Relative Pronouns:**
+
 - der, die, das (nominative)
 - den, die, das (accusative)
 - dem, der, dem (dative)
 - dessen, deren (genitive)
 
 **Examples:**
+
 - Der Mann, der dort steht, ist mein Vater. (The man who is standing there is my father.)
 - Das Buch, das ich lese, ist interessant. (The book that I'm reading is interesting.)
 - Die Frau, der ich geholfen habe, ist nett. (The woman I helped is nice.)
@@ -219,6 +236,7 @@ This deck is designed for Anki import. Use the corresponding TSV files:
 ### 4. Nebensätze (Subordinate Clauses) / Nebensätze
 
 **Types:**
+
 - dass-Sätze (that-clauses): Ich glaube, dass er kommt.
 - weil-Sätze (because): Ich bleibe, weil es regnet.
 - obwohl-Sätze (although): Obwohl es regnet, gehe ich.
@@ -231,6 +249,7 @@ This deck is designed for Anki import. Use the corresponding TSV files:
 ### 5. Wortbildung (Word Formation) / Wortbildung
 
 **Prefixes:**
+
 - ver- (verändern, verstehen)
 - ent- (entdecken, entfernen)
 - be- (beginnen, bekommen)
@@ -239,6 +258,7 @@ This deck is designed for Anki import. Use the corresponding TSV files:
 - miss- (missverstehen, missbrauchen)
 
 **Suffixes:**
+
 - -ung (die Hilfe → die Hilfeleistung)
 - -keit (die Frei → die Freiheit)
 - -heit (die Gesund → die Gesundheit)
@@ -250,12 +270,15 @@ This deck is designed for Anki import. Use the corresponding TSV files:
 ### 6. Konnektoren (Connectors) / Konnektoren
 
 **Coordinating (Hauptsatz + Hauptsatz):**
+
 - und, oder, aber, denn, sondern
 
 **Subordinating (Nebensatz):**
+
 - dass, weil, obwohl, wenn, als, damit, damit, ohne, um
 
 **Adverbial connectors:**
+
 - trotzdem (nevertheless)
 - deshalb (therefore)
 - außerdem (furthermore)
@@ -268,42 +291,51 @@ This deck is designed for Anki import. Use the corresponding TSV files:
 ### 7. Plusquamperfekt (Past Perfect) / Plusquamperfekt
 
 **Formation:**
+
 - sein/haben (im Perfekt) + Partizip II
 
 **Examples:**
+
 - Ich hatte schon gegessen, als er kam. (I had already eaten when he came.)
 - Sie war schon gegangen, als ich ankam. (She had already left when I arrived.)
 
 **Usage:**
+
 - Actions completed before another past action
 - Reported speech about past events
 
 ### 8. Futur I and II / Futur I und II
 
 **Futur I:**
+
 - werden + Infinitiv
 - Ich werde morgen anrufen. (I will call tomorrow.)
 
 **Futur II:**
+
 - werden + Partizip II + haben/sein
 - Er wird das Buch gelesen haben. (He will have read the book.)
 
 ### 9. Indirekte Rede (Reported Speech) / Indirekte Rede
 
 **With Konjunktiv I:**
+
 - Er sagt, er sei krank. (He says he is sick.)
 - Sie meinte, sie hätte keine Zeit. (She said she had no time.)
 
 **With dass:**
+
 - Er sagt, dass er krank ist. (He says that he is sick.)
 
 ### 10. Präteritum vs. Perfekt / Präteritum vs. Perfekt
 
 **Präteritum (written/formal):**
+
 - Ich ging, sah, aß
 - Ich war, hatte, wurde
 
 **Perfekt (spoken/informal):**
+
 - Ich bin gegangen, habe gesehen, habe gegessen
 - Ich bin gewesen, habe gehabt, bin geworden
 
@@ -318,13 +350,14 @@ This deck is designed for Anki import. Use the corresponding TSV files:
 5. **Error Tracking / Fehlerverfolgung:** Note recurring mistakes
 6. **Variety / Vielfalt:** Mix vocabulary, grammar, and phrases
 7. **Real Materials / Echte Materialien:** Use DW, podcasts, and books
-8. ** Speaking Practice / Sprechpraxis:** Find language partners
+8. **Speaking Practice / Sprechpraxis:** Find language partners
 
 ---
 
 ## Import Instructions / Importanleitung
 
 ### For TSV Files:
+
 1. Open Anki
 2. Click "File" → "Import"
 3. Select the .tsv file
@@ -333,6 +366,7 @@ This deck is designed for Anki import. Use the corresponding TSV files:
 6. Click "Import"
 
 ### For Markdown Files:
+
 - Use as reference material
 - Create cards manually from content
 - Review regularly
