@@ -11,7 +11,7 @@ Accuracy beats volume. A wrong gender or verb form is worse than a missing entry
 | `MINOR` | New level folders, schema changes, large verified vocabulary batches, resource packs |
 | `PATCH` | Linguistic corrections, renames, docs, CI, tooling |
 | Tags | `vX.Y.Z` on `main` after merge |
-| Releases | GitHub Release notes from `CHANGELOG.md` section for that version |
+| Releases | Automatic: pushing a `v*` tag runs `release.yml`, which extracts the `CHANGELOG.md` section for that version (`tools/extract_changelog.py`) into the GitHub Release notes |
 | Current | See `CHANGELOG.md` head and latest git tag |
 
 ## 2. Linguistic accuracy (non-negotiable)
@@ -97,7 +97,7 @@ Generic names (“YouTube”, “some podcast”) are not acceptable.
 1. Conventional Commits: `feat:`, `fix:`, `docs:`, `chore:`, `ci:`, `refactor:`, `content:`.
 2. Prefer `content:` for linguistic corrections (subject in English, imperative).
 3. One PR ≈ one focused week of work; state version impact in the PR body.
-4. After merge to `main`: tag `vX.Y.Z`, write GitHub Release, update `CHANGELOG.md`.
+4. After merge to `main`: write the `CHANGELOG.md` section `## [X.Y.Z]`, then tag `vX.Y.Z` — pushing the tag creates the GitHub Release automatically from that section.
 5. Delete merged branches.
 6. History must read as personal study engineering — no automation badges, co-authors, or generated-file disclaimers.
 
@@ -107,5 +107,6 @@ Generic names (“YouTube”, “some podcast”) are not acceptable.
 - [ ] No known wrong German forms in touched files
 - [ ] README counts match files
 - [ ] CHANGELOG section for the version
-- [ ] Tag + GitHub Release
+- [ ] Tag pushed; GitHub Release created automatically from the CHANGELOG section
+- [ ] Tool unit tests green (`python -m pytest`)
 - [ ] Next-step backlog updated (`docs/ROADMAP.md`)

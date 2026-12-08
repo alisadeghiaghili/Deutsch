@@ -24,18 +24,20 @@ Requirements: **Python 3.12+**, **Node 20+**, git.
 ```bash
 git clone https://github.com/alisadeghiaghili/Deutsch.git
 cd Deutsch
-npm install
+npm ci                              # locked Node dependencies (package-lock.json is committed)
+python -m pip install -e ".[dev]"   # pytest for the tool tests
 python tools/validate_corpus.py --root .
 ```
 
 ## Quality gates (all must pass)
 
 ```bash
-npm run gates   # validate_corpus + find_duplicates + check_tsv_drift
-npm run lint    # markdownlint (CI resolves markdownlint-cli 0.49.x)
+npm run gates   # validate_corpus + find_duplicates + check_tsv_drift + pytest
+npm run lint    # markdownlint (locked via package-lock.json)
+npm test        # just the pytest tool suite
 ```
 
-CI runs the same gates plus an offline internal-link check (lychee). A pull request with a failing gate will not be merged.
+CI runs the same gates (including the `tests/` pytest suite), markdownlint, and an offline internal-link check (lychee). A pull request with a failing gate will not be merged.
 
 ### Common gate failures
 
@@ -46,6 +48,7 @@ CI runs the same gates plus an offline internal-link check (lychee). A pull requ
 | Validator error | The message gives `file:line` and the rule; see POLICY §2 (accuracy) and §3 (schema). |
 | markdownlint error | Run `npm run lint`; fix the reported rule (usually blank lines around headings/lists/tables). |
 | Broken internal link | A relative link points at a missing file; fix the path or remove the link. |
+| pytest failure | A corpus tool regressed: run `npm test` locally; the traceback names the tool and case. Fix the tool (or its test) before touching content. |
 
 ## Workflow
 
@@ -54,7 +57,7 @@ CI runs the same gates plus an offline internal-link check (lychee). A pull requ
 3. Run `npm run gates` and `npm run lint` locally — both must be green.
 4. Open a pull request. Commits follow **Conventional Commits** (POLICY §8): `feat:`, `fix:`, `docs:`, `chore:`, `ci:`, `refactor:`, `content:`. Prefer `content:` for linguistic corrections; subject in English, imperative mood.
 5. Pull requests are merged with a **merge commit** (no squash), keeping the history readable as a sequence of focused changes.
-6. After merge to `main`: tag `vX.Y.Z`, publish a GitHub Release from the CHANGELOG section, and update `docs/ROADMAP.md` (POLICY §8–9).
+6. After merge to `main`: write the CHANGELOG section, tag `vX.Y.Z`, and update `docs/ROADMAP.md` (POLICY §8–9). Pushing the tag creates the GitHub Release automatically.
 
 ## Content conventions (quick reference — full rules in POLICY.md)
 
@@ -64,6 +67,7 @@ CI runs the same gates plus an offline internal-link check (lychee). A pull requ
 - **Class:** `reg.` \| `irr.` \| `reg. (sep)` \| `irr. (sep)` \| `refl.` — must match the Präteritum/Partizip shown.
 - **Persian glosses:** Persian script only; no Latin letters glued to Persian tokens.
 - **Cases column:** `—` unless there is an irregular note; never a full `[Nom][Akk][Dat][Gen]` stamp.
+- **Grammar cards:** edit `<level>/flashcards/grammar-qa.md` (one `### question` heading + answer paragraph), then regenerate. Phrase cards come from the German/English/Persian tables in `<level>/phrases/*.md`. No TSV is hand-maintained any more.
 - **New grammar/listening files:** follow the bilingual house style of the folder and keep them markdownlint-clean.
 
 ## Reporting issues

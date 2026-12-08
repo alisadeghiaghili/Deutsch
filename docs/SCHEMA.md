@@ -62,9 +62,21 @@ Exported TSV also includes an `Example` column (`—` when the Markdown table ha
 | ------ | ---------------- |
 | `vocabulary-anki.tsv` | `vocabulary/words.md` |
 | `verbs-anki.tsv` | `vocabulary/verbs.md` |
+| `grammar-anki.tsv` | `flashcards/grammar-qa.md` (since v0.8.0, ROADMAP P5) |
+| `phrases-anki.tsv` | `phrases/*.md` German/English/Persian tables (since v0.8.0, ROADMAP P5) |
 
-Grammar/phrases TSV remain hand-maintained Q/A decks (2 columns: Question, Answer).
+No TSV is hand-maintained any more. The grammar Q/A source uses one
+`### heading` per card question with the answer as the paragraph below it;
+the phrases source accepts German/English/Persian tables in any column order
+(with an optional leading `#` and trailing note column) and skips
+Persian-script-only tables. Regenerate with `python tools/export_tsv.py`;
+`tools/check_tsv_drift.py` gates all four decks in CI.
 
 ## Stretch / advanced vocabulary
 
-B2 academic philosophy-science items that sit above general B2 are grouped under the **Stretch (C1-leaning abstracts)** banner in `B2/vocabulary/words.md`; the `🔵/🔴/🟢/🟡` emojis keep their README gender meaning (Maskulin/Feminin/Neutral/Plural-only). Moving the stretch block into its own file remains open work (ROADMAP C3).
+B2 academic philosophy-science items that sit above general B2 live in
+`B2/vocabulary/stretch.md` (ROADMAP C3, done in v0.8.0); the core list in
+`B2/vocabulary/words.md` stays B2-general. The `🔵/🔴/🟢/🟡` emojis keep
+their README gender meaning (Maskulin/Feminin/Neutral/Plural-only). The TSV
+and JSON exporters read `words.md` first and append `stretch.md` when it
+exists, so no card is lost; the validator and dedupe gate scan both files.

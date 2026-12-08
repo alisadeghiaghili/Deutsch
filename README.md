@@ -19,8 +19,9 @@ than a missing entry, so the whole corpus is checked by automated gates on every
 
 Prefer drilling to reading? The same corpus powers a
 [live practice site](https://alisadeghiaghili.github.io/Deutsch/) with vocabulary and
-verb trainers (you type the articles, plurals, and forms yourself) and one-click
-Anki export of your misses — no account, no server, everything in the browser.
+verb trainers (you type the articles, plurals, and forms yourself), a searchable
+browser over the whole corpus, and one-click Anki export of your misses —
+no account, no server, everything in the browser.
 
 <h2 dir="rtl" align="right">راهنمای فارسی</h2>
 
@@ -39,7 +40,7 @@ Anki export of your misses — no account, no server, everything in the browser.
 
 <p dir="rtl" align="right">
 <strong>تمرین آنلاین:</strong> <a href="https://alisadeghiaghili.github.io/Deutsch/">سایت تمرین زنده</a>
-با تمرین‌های واژگان و فعل‌ها و خروجی Anki — بدون ثبت‌نام، مستقیم در مرورگر.
+با تمرین‌های واژگان و فعل‌ها، جستجو در کل واژگان و خروجی Anki — بدون ثبت‌نام، مستقیم در مرورگر.
 </p>
 
 <p dir="rtl" align="right">
@@ -96,7 +97,7 @@ Anki export of your misses — no account, no server, everything in the browser.
 ```text
 Deutsch/
 ├── A1/ … A2/ … B1/ … B2/
-│   ├── vocabulary/     # words.md + verbs.md (German · English · Persian)
+│   ├── vocabulary/     # words.md + verbs.md (+ stretch.md in B2)
 │   ├── grammar/        # topic files (A1 also has vhs-a1-zielpunkte.md)
 │   ├── flashcards/     # Markdown decks + Anki-importable TSV
 │   ├── phrases/        # everyday expressions
@@ -130,10 +131,12 @@ Approximate table data rows (vocabulary/verbs) and grammar file counts:
 | A1 | 692 | 105 | 22 |
 | A2 | 748 | 149 | 11 |
 | B1 | 1122 | 175 | 11 |
-| B2 | 378 | 167 | 10 |
+| B2 | 482 | 167 | 10 |
 
-Counts are approximate (header/separator rows excluded). Prefer the files over this
-README if they disagree after a large edit; re-run a row count before claiming new totals.
+Counts are approximate (header/separator rows excluded). The B2 figure covers the
+core list (137 rows in `words.md`) plus the stretch list (345 rows in
+`stretch.md`). Prefer the files over this README if they disagree after a large
+edit; re-run a row count before claiming new totals.
 
 ## How to study (weekly loop)
 
@@ -175,7 +178,9 @@ python tools/export_tsv.py --root .
 # or: npm run export:tsv
 ```
 
-Grammar and phrase TSV decks are hand-maintained two-column Q/A files.
+Grammar and phrase TSV decks are generated too (since v0.8.0): grammar cards
+come from `<level>/flashcards/grammar-qa.md`, phrase cards from the
+German/English/Persian tables in `<level>/phrases/`.
 Full column contracts: [`docs/SCHEMA.md`](docs/SCHEMA.md).
 
 ## Table formats
@@ -198,12 +203,13 @@ Gender colors used across the vocabulary files:
 
 ## Quality guarantees
 
-Every push and pull request runs three automated gates:
+Every push and pull request runs four automated gates:
 
 ```bash
 python tools/validate_corpus.py --root .   # corruption, script mixing, article/gender coherence, verb forms, links
 python tools/find_duplicates.py .          # no duplicate lemmas
 python tools/check_tsv_drift.py --root .   # TSV decks always match the Markdown source
+python -m pytest                           # unit tests for the corpus tools
 ```
 
 The linguistic rules behind these gates are written down in [`POLICY.md`](POLICY.md):

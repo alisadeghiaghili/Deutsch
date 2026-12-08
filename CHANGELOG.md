@@ -6,14 +6,33 @@ Versioning follows SemVer as in `POLICY.md`.
 
 ## [Unreleased]
 
+## [0.8.0] — upgrade wave: tests, generated decks, stretch split, release automation
+
 ### Added
 
+- **Tool unit tests (`tests/`, pytest):** corpus validator, TSV/JSON exporters, drift gate, dedupe gate, DWDS spot-check, changelog extractor — 100+ cases; new `unit-tests` CI job; `npm test` and `npm run gates` run pytest; `pyproject.toml` pins the dev extra and pytest config
+- **P5 — no hand-maintained decks:** `grammar-anki.tsv` is generated from `<level>/flashcards/grammar-qa.md` (migrated with `tools/migrate_qa_md.py`); `phrases-anki.tsv` is generated from the German/English/Persian tables in `<level>/phrases/*.md` (A1: 65, A2: 110, B1: 135, B2: 48 cards); the drift gate covers all four decks per level; generated decks carry the `Question/Answer` header the hand-made A2–B2 decks were missing
+- **Release automation:** `release.yml` — pushing a `v*` tag creates the GitHub Release with notes extracted from CHANGELOG (`tools/extract_changelog.py` + tests)
+- **C8 — DWDS spot-check:** `tools/dwds_spotcheck.py` + advisory report `docs/reports/dwds-spotcheck.md` (2,649 nouns with explicit plurals across A1–B2; offline check-list with DWDS links by default, optional `--live` mode with defensive response parsing — unknown shapes are never a silent pass)
+- **Practice site:** Browse page (`app/browse.md`, `WordBrowser.vue`) — corpus-wide search over German/English/Persian with flexible umlaut matching, paging, RTL Persian column; trainers gain a "Review missed only" mode and a "Reset progress" button; home page advertises the browser
 - Practice platform (MVP): `app/` VitePress site with vocabulary drills (article, plural) and verb drills (Präteritum, Perfekt) generated from the corpus tables; progress kept in `localStorage`; Anki-ready TSV export (practiced or missed-only) with deck/tag file headers
 - `tools/export_json.py` — corpus Markdown → JSON decks for the practice platform (reuses `export_tsv.py` parsers)
 - `pages.yml` workflow — builds the platform and deploys it to GitHub Pages
 - Community & contribution docs: `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `SECURITY.md`, `SUPPORT.md`
 - Pull-request template and issue templates (content correction, tool/CI issue, feature request)
 - README links to the new community docs
+
+### Changed
+
+- **C3 — B2 core list stays B2-general:** C1-leaning stretch abstracts (345 rows, 12 categories) moved to `B2/vocabulary/stretch.md`; `words.md` keeps the core list (Alltag & Beruf + connectors) and core-only study statistics; exporters/JSON read core first, then stretch; validator and dedupe gate scan both files
+- **C10 — B2 core vocabulary expansion:** Alltag & Beruf grows 33 → 137 rows (+104 verified rows across Bewerbung & Büro, Behörden & Anträge, Bildung & Lernen, Alltag & Konsum, Gesundheit & Körper, Gesellschaft & Umwelt); lemma collisions against the stretch list resolved; emoji/Gender/Article coherence enforced by the validator
+- **Reproducible build:** `package-lock.json` committed (removed from `.gitignore`); CI and Pages use `npm ci`; the markdownlint job runs the packaged `npm run lint` script (the `npx markdownlint-cli` bin call did not exist)
+- **Release process automated** (POLICY §1/§8/§9); CONTRIBUTING setup uses `npm ci` + `pip install -e ".[dev]"` and documents the pytest gate
+- README: measured content size updated (B2 378 → 482 = 137 core + 345 stretch), four-gate description, practice-site links mention the browser
+
+### Fixed
+
+- `check_tsv_drift.py` now mirrors `export_level` (words + stretch), so the drift gate cannot pass a stale stretch export
 
 ## [0.7.0] — critical audit fixes
 
