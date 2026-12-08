@@ -4,6 +4,13 @@ All notable changes to this study corpus are documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 Versioning follows SemVer as in `POLICY.md`.
 
+## [Unreleased]
+
+### Added
+- Community & contribution docs: `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `SECURITY.md`, `SUPPORT.md`
+- Pull-request template and issue templates (content correction, tool/CI issue, feature request)
+- README links to the new community docs
+
 ## [0.7.0] — critical audit fixes
 
 ### Second-pass audit (deck/phrase/grammar/fact deep-dive)

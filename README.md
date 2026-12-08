@@ -4,7 +4,8 @@ Bilingual (Persian/English) German reference organized by CEFR level (A1–B2).
 
 Accuracy rules, schema, and release process: see [`POLICY.md`](POLICY.md).  
 Planned work: [`docs/ROADMAP.md`](docs/ROADMAP.md).  
-Change history: [`CHANGELOG.md`](CHANGELOG.md).
+Change history: [`CHANGELOG.md`](CHANGELOG.md).  
+Contributing, conduct, security, and support: see [`CONTRIBUTING.md`](CONTRIBUTING.md), [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md), [`SECURITY.md`](SECURITY.md), and [`SUPPORT.md`](SUPPORT.md).
 
 ## Structure
 
