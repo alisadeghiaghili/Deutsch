@@ -5,7 +5,7 @@ export default defineConfig({
   title: 'Deutsch Practice',
   description:
     'Interactive A1-B2 drills generated from the Deutsch study corpus, with Anki export.',
-  base: '/Deutsch/',
+  base: '/learn-deutsch/',
   themeConfig: {
     nav: [
       { text: 'Home', link: '/' },

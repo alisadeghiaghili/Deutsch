@@ -1,12 +1,12 @@
 # Deutsch Lernen — German Study Notes for Persian Speakers (A1–B2)
 
 <p align="center">
-  <a href="https://github.com/alisadeghiaghili/Deutsch/actions/workflows/ci.yml"><img src="https://github.com/alisadeghiaghili/Deutsch/actions/workflows/ci.yml/badge.svg" alt="CI corpus gates"></a>
+  <a href="https://github.com/alisadeghiaghili/learn-deutsch/actions/workflows/ci.yml"><img src="https://github.com/alisadeghiaghili/learn-deutsch/actions/workflows/ci.yml/badge.svg" alt="CI corpus gates"></a>
   <img src="https://img.shields.io/badge/CEFR-A1%E2%80%93B2-blue" alt="CEFR levels A1 to B2">
   <img src="https://img.shields.io/badge/glosses-EN%C2%B7FA-lightgrey" alt="English and Persian glosses">
   <img src="https://img.shields.io/badge/Anki-ready-brightgreen" alt="Anki flashcards ready to import">
   <img src="https://img.shields.io/badge/entries-%7E3%2C500%2B-orange" alt="About 3,500 vocabulary and verb entries">
-  <a href="https://alisadeghiaghili.github.io/Deutsch/"><img src="https://img.shields.io/badge/live-practice%20site-2ea44f" alt="Live practice site"></a>
+  <a href="https://alisadeghiaghili.github.io/learn-deutsch/"><img src="https://img.shields.io/badge/live-practice%20site-2ea44f" alt="Live practice site"></a>
 </p>
 
 A complete, structured German course companion organized by CEFR level:
@@ -18,7 +18,7 @@ Built on one rule: **accuracy over volume**. A wrong article or verb form is wor
 than a missing entry, so the whole corpus is checked by automated gates on every push.
 
 Prefer drilling to reading? The same corpus powers a
-[live practice site](https://alisadeghiaghili.github.io/Deutsch/) with vocabulary and
+[live practice site](https://alisadeghiaghili.github.io/learn-deutsch/) with vocabulary and
 verb trainers (you type the articles, plurals, and forms yourself), a searchable
 browser over the whole corpus, and one-click Anki export of your misses —
 no account, no server, everything in the browser.
@@ -39,7 +39,7 @@ no account, no server, everything in the browser.
 </ul>
 
 <p dir="rtl" align="right">
-<strong>تمرین آنلاین:</strong> <a href="https://alisadeghiaghili.github.io/Deutsch/">سایت تمرین زنده</a>
+<strong>تمرین آنلاین:</strong> <a href="https://alisadeghiaghili.github.io/learn-deutsch/">سایت تمرین زنده</a>
 با تمرین‌های واژگان و فعل‌ها، جستجو در کل واژگان و خروجی Anki — بدون ثبت‌نام، مستقیم در مرورگر.
 </p>
 

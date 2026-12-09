@@ -22,8 +22,8 @@ A bilingual (English/Persian) CEFR German reference for A1–B2: vocabulary, ver
 Requirements: **Python 3.12+**, **Node 20+**, git.
 
 ```bash
-git clone https://github.com/alisadeghiaghili/Deutsch.git
-cd Deutsch
+git clone https://github.com/alisadeghiaghili/learn-deutsch.git
+cd learn-deutsch
 npm ci                              # locked Node dependencies (package-lock.json is committed)
 python -m pip install -e ".[dev]"   # pytest for the tool tests
 python tools/validate_corpus.py --root .
